@@ -1,0 +1,1307 @@
+使用天龙：
+  - shca_0 numa1
+  - shca_1 numa4
+2025-10-29 17:33:09 --> clear_sw_perfquery --> 清理射手计数器 --> start
+2025-10-29 17:33:20 --> clear_sw_perfquery --> 清理射手计数器 --> succeed
+2025-10-29 17:33:20 --> check_sw_perfquery --> 检查射手端口计数器信息 --> start
+射手端口计数器:
+  - sw P[1] SymbolErrorCounter -> 0
+  - sw P[1] LinkDownedCounter -> 0
+  - sw P[1] PortRcvErrors -> 0
+  - sw P[1] PortXmitDiscards -> 0
+  - sw P[1] LocalLinkIntegrityErrors -> 0
+  - sw P[1] ExcessiveBufferOverrunErrors -> 0
+  - sw P[1] VL15Dropped -> 0
+  - sw P[1] QP1Dropped -> 0
+  - sw P[2] SymbolErrorCounter -> 0
+  - sw P[2] LinkDownedCounter -> 0
+  - sw P[2] PortRcvErrors -> 0
+  - sw P[2] PortXmitDiscards -> 0
+  - sw P[2] LocalLinkIntegrityErrors -> 0
+  - sw P[2] ExcessiveBufferOverrunErrors -> 0
+  - sw P[2] VL15Dropped -> 0
+  - sw P[2] QP1Dropped -> 0
+  - sw P[3] SymbolErrorCounter -> 0
+  - sw P[3] LinkDownedCounter -> 0
+  - sw P[3] PortRcvErrors -> 0
+  - sw P[3] PortXmitDiscards -> 0
+  - sw P[3] LocalLinkIntegrityErrors -> 0
+  - sw P[3] ExcessiveBufferOverrunErrors -> 0
+  - sw P[3] VL15Dropped -> 0
+  - sw P[3] QP1Dropped -> 0
+  - sw P[4] SymbolErrorCounter -> 0
+  - sw P[4] LinkDownedCounter -> 0
+  - sw P[4] PortRcvErrors -> 0
+  - sw P[4] PortXmitDiscards -> 0
+  - sw P[4] LocalLinkIntegrityErrors -> 0
+  - sw P[4] ExcessiveBufferOverrunErrors -> 0
+  - sw P[4] VL15Dropped -> 0
+  - sw P[4] QP1Dropped -> 0
+  - sw P[5] SymbolErrorCounter -> 0
+  - sw P[5] LinkDownedCounter -> 0
+  - sw P[5] PortRcvErrors -> 0
+  - sw P[5] PortXmitDiscards -> 0
+  - sw P[5] LocalLinkIntegrityErrors -> 0
+  - sw P[5] ExcessiveBufferOverrunErrors -> 0
+  - sw P[5] VL15Dropped -> 0
+  - sw P[5] QP1Dropped -> 0
+  - sw P[6] SymbolErrorCounter -> 0
+  - sw P[6] LinkDownedCounter -> 0
+  - sw P[6] PortRcvErrors -> 0
+  - sw P[6] PortXmitDiscards -> 0
+  - sw P[6] LocalLinkIntegrityErrors -> 0
+  - sw P[6] ExcessiveBufferOverrunErrors -> 0
+  - sw P[6] VL15Dropped -> 0
+  - sw P[6] QP1Dropped -> 0
+  - sw P[7] SymbolErrorCounter -> 0
+  - sw P[7] LinkDownedCounter -> 0
+  - sw P[7] PortRcvErrors -> 0
+  - sw P[7] PortXmitDiscards -> 0
+  - sw P[7] LocalLinkIntegrityErrors -> 0
+  - sw P[7] ExcessiveBufferOverrunErrors -> 0
+  - sw P[7] VL15Dropped -> 0
+  - sw P[7] QP1Dropped -> 0
+  - sw P[8] SymbolErrorCounter -> 0
+  - sw P[8] LinkDownedCounter -> 0
+  - sw P[8] PortRcvErrors -> 0
+  - sw P[8] PortXmitDiscards -> 0
+  - sw P[8] LocalLinkIntegrityErrors -> 0
+  - sw P[8] ExcessiveBufferOverrunErrors -> 0
+  - sw P[8] VL15Dropped -> 0
+  - sw P[8] QP1Dropped -> 0
+  - sw P[9] SymbolErrorCounter -> 0
+  - sw P[9] LinkDownedCounter -> 0
+  - sw P[9] PortRcvErrors -> 0
+  - sw P[9] PortXmitDiscards -> 0
+  - sw P[9] LocalLinkIntegrityErrors -> 0
+  - sw P[9] ExcessiveBufferOverrunErrors -> 0
+  - sw P[9] VL15Dropped -> 0
+  - sw P[9] QP1Dropped -> 0
+  - sw P[10] SymbolErrorCounter -> 0
+  - sw P[10] LinkDownedCounter -> 0
+  - sw P[10] PortRcvErrors -> 0
+  - sw P[10] PortXmitDiscards -> 0
+  - sw P[10] LocalLinkIntegrityErrors -> 0
+  - sw P[10] ExcessiveBufferOverrunErrors -> 0
+  - sw P[10] VL15Dropped -> 0
+  - sw P[10] QP1Dropped -> 0
+  - sw P[11] SymbolErrorCounter -> 0
+  - sw P[11] LinkDownedCounter -> 0
+  - sw P[11] PortRcvErrors -> 0
+  - sw P[11] PortXmitDiscards -> 0
+  - sw P[11] LocalLinkIntegrityErrors -> 0
+  - sw P[11] ExcessiveBufferOverrunErrors -> 0
+  - sw P[11] VL15Dropped -> 0
+  - sw P[11] QP1Dropped -> 0
+  - sw P[12] SymbolErrorCounter -> 0
+  - sw P[12] LinkDownedCounter -> 0
+  - sw P[12] PortRcvErrors -> 0
+  - sw P[12] PortXmitDiscards -> 0
+  - sw P[12] LocalLinkIntegrityErrors -> 0
+  - sw P[12] ExcessiveBufferOverrunErrors -> 0
+  - sw P[12] VL15Dropped -> 0
+  - sw P[12] QP1Dropped -> 0
+  - sw P[13] SymbolErrorCounter -> 0
+  - sw P[13] LinkDownedCounter -> 0
+  - sw P[13] PortRcvErrors -> 0
+  - sw P[13] PortXmitDiscards -> 0
+  - sw P[13] LocalLinkIntegrityErrors -> 0
+  - sw P[13] ExcessiveBufferOverrunErrors -> 0
+  - sw P[13] VL15Dropped -> 0
+  - sw P[13] QP1Dropped -> 0
+  - sw P[14] SymbolErrorCounter -> 0
+  - sw P[14] LinkDownedCounter -> 0
+  - sw P[14] PortRcvErrors -> 0
+  - sw P[14] PortXmitDiscards -> 0
+  - sw P[14] LocalLinkIntegrityErrors -> 0
+  - sw P[14] ExcessiveBufferOverrunErrors -> 0
+  - sw P[14] VL15Dropped -> 0
+  - sw P[14] QP1Dropped -> 0
+  - sw P[15] SymbolErrorCounter -> 0
+  - sw P[15] LinkDownedCounter -> 0
+  - sw P[15] PortRcvErrors -> 0
+  - sw P[15] PortXmitDiscards -> 0
+  - sw P[15] LocalLinkIntegrityErrors -> 0
+  - sw P[15] ExcessiveBufferOverrunErrors -> 0
+  - sw P[15] VL15Dropped -> 0
+  - sw P[15] QP1Dropped -> 0
+  - sw P[16] SymbolErrorCounter -> 0
+  - sw P[16] LinkDownedCounter -> 0
+  - sw P[16] PortRcvErrors -> 0
+  - sw P[16] PortXmitDiscards -> 0
+  - sw P[16] LocalLinkIntegrityErrors -> 0
+  - sw P[16] ExcessiveBufferOverrunErrors -> 0
+  - sw P[16] VL15Dropped -> 0
+  - sw P[16] QP1Dropped -> 0
+  - sw P[17] SymbolErrorCounter -> 0
+  - sw P[17] LinkDownedCounter -> 0
+  - sw P[17] PortRcvErrors -> 0
+  - sw P[17] PortXmitDiscards -> 0
+  - sw P[17] LocalLinkIntegrityErrors -> 0
+  - sw P[17] ExcessiveBufferOverrunErrors -> 0
+  - sw P[17] VL15Dropped -> 0
+  - sw P[17] QP1Dropped -> 0
+  - sw P[18] SymbolErrorCounter -> 0
+  - sw P[18] LinkDownedCounter -> 0
+  - sw P[18] PortRcvErrors -> 0
+  - sw P[18] PortXmitDiscards -> 0
+  - sw P[18] LocalLinkIntegrityErrors -> 0
+  - sw P[18] ExcessiveBufferOverrunErrors -> 0
+  - sw P[18] VL15Dropped -> 0
+  - sw P[18] QP1Dropped -> 0
+  - sw P[19] SymbolErrorCounter -> 0
+  - sw P[19] LinkDownedCounter -> 0
+  - sw P[19] PortRcvErrors -> 0
+  - sw P[19] PortXmitDiscards -> 0
+  - sw P[19] LocalLinkIntegrityErrors -> 0
+  - sw P[19] ExcessiveBufferOverrunErrors -> 0
+  - sw P[19] VL15Dropped -> 0
+  - sw P[19] QP1Dropped -> 0
+  - sw P[20] SymbolErrorCounter -> 0
+  - sw P[20] LinkDownedCounter -> 0
+  - sw P[20] PortRcvErrors -> 0
+  - sw P[20] PortXmitDiscards -> 0
+  - sw P[20] LocalLinkIntegrityErrors -> 0
+  - sw P[20] ExcessiveBufferOverrunErrors -> 0
+  - sw P[20] VL15Dropped -> 0
+  - sw P[20] QP1Dropped -> 0
+  - sw P[21] SymbolErrorCounter -> 0
+  - sw P[21] LinkDownedCounter -> 0
+  - sw P[21] PortRcvErrors -> 0
+  - sw P[21] PortXmitDiscards -> 0
+  - sw P[21] LocalLinkIntegrityErrors -> 0
+  - sw P[21] ExcessiveBufferOverrunErrors -> 0
+  - sw P[21] VL15Dropped -> 0
+  - sw P[21] QP1Dropped -> 0
+  - sw P[22] SymbolErrorCounter -> 0
+  - sw P[22] LinkDownedCounter -> 0
+  - sw P[22] PortRcvErrors -> 0
+  - sw P[22] PortXmitDiscards -> 0
+  - sw P[22] LocalLinkIntegrityErrors -> 0
+  - sw P[22] ExcessiveBufferOverrunErrors -> 0
+  - sw P[22] VL15Dropped -> 0
+  - sw P[22] QP1Dropped -> 0
+  - sw P[23] SymbolErrorCounter -> 0
+  - sw P[23] LinkDownedCounter -> 0
+  - sw P[23] PortRcvErrors -> 0
+  - sw P[23] PortXmitDiscards -> 0
+  - sw P[23] LocalLinkIntegrityErrors -> 0
+  - sw P[23] ExcessiveBufferOverrunErrors -> 0
+  - sw P[23] VL15Dropped -> 0
+  - sw P[23] QP1Dropped -> 0
+  - sw P[24] SymbolErrorCounter -> 0
+  - sw P[24] LinkDownedCounter -> 0
+  - sw P[24] PortRcvErrors -> 0
+  - sw P[24] PortXmitDiscards -> 0
+  - sw P[24] LocalLinkIntegrityErrors -> 0
+  - sw P[24] ExcessiveBufferOverrunErrors -> 0
+  - sw P[24] VL15Dropped -> 0
+  - sw P[24] QP1Dropped -> 0
+  - sw P[25] SymbolErrorCounter -> 0
+  - sw P[25] LinkDownedCounter -> 0
+  - sw P[25] PortRcvErrors -> 0
+  - sw P[25] PortXmitDiscards -> 0
+  - sw P[25] LocalLinkIntegrityErrors -> 0
+  - sw P[25] ExcessiveBufferOverrunErrors -> 0
+  - sw P[25] VL15Dropped -> 0
+  - sw P[25] QP1Dropped -> 0
+  - sw P[26] SymbolErrorCounter -> 0
+  - sw P[26] LinkDownedCounter -> 0
+  - sw P[26] PortRcvErrors -> 0
+  - sw P[26] PortXmitDiscards -> 0
+  - sw P[26] LocalLinkIntegrityErrors -> 0
+  - sw P[26] ExcessiveBufferOverrunErrors -> 0
+  - sw P[26] VL15Dropped -> 0
+  - sw P[26] QP1Dropped -> 0
+  - sw P[27] SymbolErrorCounter -> 0
+  - sw P[27] LinkDownedCounter -> 0
+  - sw P[27] PortRcvErrors -> 0
+  - sw P[27] PortXmitDiscards -> 0
+  - sw P[27] LocalLinkIntegrityErrors -> 0
+  - sw P[27] ExcessiveBufferOverrunErrors -> 0
+  - sw P[27] VL15Dropped -> 0
+  - sw P[27] QP1Dropped -> 0
+  - sw P[28] SymbolErrorCounter -> 0
+  - sw P[28] LinkDownedCounter -> 0
+  - sw P[28] PortRcvErrors -> 0
+  - sw P[28] PortXmitDiscards -> 0
+  - sw P[28] LocalLinkIntegrityErrors -> 0
+  - sw P[28] ExcessiveBufferOverrunErrors -> 0
+  - sw P[28] VL15Dropped -> 0
+  - sw P[28] QP1Dropped -> 0
+  - sw P[29] SymbolErrorCounter -> 0
+  - sw P[29] LinkDownedCounter -> 0
+  - sw P[29] PortRcvErrors -> 0
+  - sw P[29] PortXmitDiscards -> 0
+  - sw P[29] LocalLinkIntegrityErrors -> 0
+  - sw P[29] ExcessiveBufferOverrunErrors -> 0
+  - sw P[29] VL15Dropped -> 0
+  - sw P[29] QP1Dropped -> 0
+  - sw P[30] SymbolErrorCounter -> 0
+  - sw P[30] LinkDownedCounter -> 0
+  - sw P[30] PortRcvErrors -> 0
+  - sw P[30] PortXmitDiscards -> 0
+  - sw P[30] LocalLinkIntegrityErrors -> 0
+  - sw P[30] ExcessiveBufferOverrunErrors -> 0
+  - sw P[30] VL15Dropped -> 0
+  - sw P[30] QP1Dropped -> 0
+  - sw P[31] SymbolErrorCounter -> 0
+  - sw P[31] LinkDownedCounter -> 0
+  - sw P[31] PortRcvErrors -> 0
+  - sw P[31] PortXmitDiscards -> 0
+  - sw P[31] LocalLinkIntegrityErrors -> 0
+  - sw P[31] ExcessiveBufferOverrunErrors -> 0
+  - sw P[31] VL15Dropped -> 0
+  - sw P[31] QP1Dropped -> 0
+  - sw P[32] SymbolErrorCounter -> 0
+  - sw P[32] LinkDownedCounter -> 0
+  - sw P[32] PortRcvErrors -> 0
+  - sw P[32] PortXmitDiscards -> 0
+  - sw P[32] LocalLinkIntegrityErrors -> 0
+  - sw P[32] ExcessiveBufferOverrunErrors -> 0
+  - sw P[32] VL15Dropped -> 0
+  - sw P[32] QP1Dropped -> 0
+  - sw P[33] SymbolErrorCounter -> 0
+  - sw P[33] LinkDownedCounter -> 0
+  - sw P[33] PortRcvErrors -> 0
+  - sw P[33] PortXmitDiscards -> 0
+  - sw P[33] LocalLinkIntegrityErrors -> 0
+  - sw P[33] ExcessiveBufferOverrunErrors -> 0
+  - sw P[33] VL15Dropped -> 0
+  - sw P[33] QP1Dropped -> 0
+  - sw P[34] SymbolErrorCounter -> 0
+  - sw P[34] LinkDownedCounter -> 0
+  - sw P[34] PortRcvErrors -> 0
+  - sw P[34] PortXmitDiscards -> 0
+  - sw P[34] LocalLinkIntegrityErrors -> 0
+  - sw P[34] ExcessiveBufferOverrunErrors -> 0
+  - sw P[34] VL15Dropped -> 0
+  - sw P[34] QP1Dropped -> 0
+  - sw P[35] SymbolErrorCounter -> 0
+  - sw P[35] LinkDownedCounter -> 0
+  - sw P[35] PortRcvErrors -> 0
+  - sw P[35] PortXmitDiscards -> 0
+  - sw P[35] LocalLinkIntegrityErrors -> 0
+  - sw P[35] ExcessiveBufferOverrunErrors -> 0
+  - sw P[35] VL15Dropped -> 0
+  - sw P[35] QP1Dropped -> 0
+  - sw P[36] SymbolErrorCounter -> 0
+  - sw P[36] LinkDownedCounter -> 0
+  - sw P[36] PortRcvErrors -> 0
+  - sw P[36] PortXmitDiscards -> 0
+  - sw P[36] LocalLinkIntegrityErrors -> 0
+  - sw P[36] ExcessiveBufferOverrunErrors -> 0
+  - sw P[36] VL15Dropped -> 0
+  - sw P[36] QP1Dropped -> 0
+  - sw P[37] SymbolErrorCounter -> 0
+  - sw P[37] LinkDownedCounter -> 0
+  - sw P[37] PortRcvErrors -> 0
+  - sw P[37] PortXmitDiscards -> 0
+  - sw P[37] LocalLinkIntegrityErrors -> 0
+  - sw P[37] ExcessiveBufferOverrunErrors -> 0
+  - sw P[37] VL15Dropped -> 0
+  - sw P[37] QP1Dropped -> 0
+  - sw P[38] SymbolErrorCounter -> 0
+  - sw P[38] LinkDownedCounter -> 0
+  - sw P[38] PortRcvErrors -> 0
+  - sw P[38] PortXmitDiscards -> 0
+  - sw P[38] LocalLinkIntegrityErrors -> 0
+  - sw P[38] ExcessiveBufferOverrunErrors -> 0
+  - sw P[38] VL15Dropped -> 0
+  - sw P[38] QP1Dropped -> 0
+  - sw P[39] SymbolErrorCounter -> 0
+  - sw P[39] LinkDownedCounter -> 0
+  - sw P[39] PortRcvErrors -> 0
+  - sw P[39] PortXmitDiscards -> 0
+  - sw P[39] LocalLinkIntegrityErrors -> 0
+  - sw P[39] ExcessiveBufferOverrunErrors -> 0
+  - sw P[39] VL15Dropped -> 0
+  - sw P[39] QP1Dropped -> 0
+  - sw P[40] SymbolErrorCounter -> 0
+  - sw P[40] LinkDownedCounter -> 0
+  - sw P[40] PortRcvErrors -> 0
+  - sw P[40] PortXmitDiscards -> 0
+  - sw P[40] LocalLinkIntegrityErrors -> 0
+  - sw P[40] ExcessiveBufferOverrunErrors -> 0
+  - sw P[40] VL15Dropped -> 0
+  - sw P[40] QP1Dropped -> 0
+  - sw P[41] SymbolErrorCounter -> 0
+  - sw P[41] LinkDownedCounter -> 0
+  - sw P[41] PortRcvErrors -> 0
+  - sw P[41] PortXmitDiscards -> 0
+  - sw P[41] LocalLinkIntegrityErrors -> 0
+  - sw P[41] ExcessiveBufferOverrunErrors -> 0
+  - sw P[41] VL15Dropped -> 0
+  - sw P[41] QP1Dropped -> 0
+  - sw P[42] SymbolErrorCounter -> 0
+  - sw P[42] LinkDownedCounter -> 0
+  - sw P[42] PortRcvErrors -> 0
+  - sw P[42] PortXmitDiscards -> 0
+  - sw P[42] LocalLinkIntegrityErrors -> 0
+  - sw P[42] ExcessiveBufferOverrunErrors -> 0
+  - sw P[42] VL15Dropped -> 0
+  - sw P[42] QP1Dropped -> 0
+  - sw P[43] SymbolErrorCounter -> 0
+  - sw P[43] LinkDownedCounter -> 0
+  - sw P[43] PortRcvErrors -> 0
+  - sw P[43] PortXmitDiscards -> 0
+  - sw P[43] LocalLinkIntegrityErrors -> 0
+  - sw P[43] ExcessiveBufferOverrunErrors -> 0
+  - sw P[43] VL15Dropped -> 0
+  - sw P[43] QP1Dropped -> 0
+  - sw P[44] SymbolErrorCounter -> 0
+  - sw P[44] LinkDownedCounter -> 0
+  - sw P[44] PortRcvErrors -> 0
+  - sw P[44] PortXmitDiscards -> 0
+  - sw P[44] LocalLinkIntegrityErrors -> 0
+  - sw P[44] ExcessiveBufferOverrunErrors -> 0
+  - sw P[44] VL15Dropped -> 0
+  - sw P[44] QP1Dropped -> 0
+  - sw P[45] SymbolErrorCounter -> 0
+  - sw P[45] LinkDownedCounter -> 0
+  - sw P[45] PortRcvErrors -> 0
+  - sw P[45] PortXmitDiscards -> 0
+  - sw P[45] LocalLinkIntegrityErrors -> 0
+  - sw P[45] ExcessiveBufferOverrunErrors -> 0
+  - sw P[45] VL15Dropped -> 0
+  - sw P[45] QP1Dropped -> 0
+  - sw P[46] SymbolErrorCounter -> 0
+  - sw P[46] LinkDownedCounter -> 0
+  - sw P[46] PortRcvErrors -> 0
+  - sw P[46] PortXmitDiscards -> 0
+  - sw P[46] LocalLinkIntegrityErrors -> 0
+  - sw P[46] ExcessiveBufferOverrunErrors -> 0
+  - sw P[46] VL15Dropped -> 0
+  - sw P[46] QP1Dropped -> 0
+  - sw P[47] SymbolErrorCounter -> 0
+  - sw P[47] LinkDownedCounter -> 0
+  - sw P[47] PortRcvErrors -> 0
+  - sw P[47] PortXmitDiscards -> 0
+  - sw P[47] LocalLinkIntegrityErrors -> 0
+  - sw P[47] ExcessiveBufferOverrunErrors -> 0
+  - sw P[47] VL15Dropped -> 0
+  - sw P[47] QP1Dropped -> 0
+  - sw P[48] SymbolErrorCounter -> 9
+  - sw P[48] LinkDownedCounter -> 0
+  - sw P[48] PortRcvErrors -> 0
+  - sw P[48] PortXmitDiscards -> 0
+  - sw P[48] LocalLinkIntegrityErrors -> 0
+  - sw P[48] ExcessiveBufferOverrunErrors -> 0
+  - sw P[48] VL15Dropped -> 0
+  - sw P[48] QP1Dropped -> 0
+  - sw P[49] SymbolErrorCounter -> 0
+  - sw P[49] LinkDownedCounter -> 0
+  - sw P[49] PortRcvErrors -> 0
+  - sw P[49] PortXmitDiscards -> 0
+  - sw P[49] LocalLinkIntegrityErrors -> 0
+  - sw P[49] ExcessiveBufferOverrunErrors -> 0
+  - sw P[49] VL15Dropped -> 0
+  - sw P[49] QP1Dropped -> 0
+  - sw P[50] SymbolErrorCounter -> 0
+  - sw P[50] LinkDownedCounter -> 0
+  - sw P[50] PortRcvErrors -> 0
+  - sw P[50] PortXmitDiscards -> 0
+  - sw P[50] LocalLinkIntegrityErrors -> 0
+  - sw P[50] ExcessiveBufferOverrunErrors -> 0
+  - sw P[50] VL15Dropped -> 0
+  - sw P[50] QP1Dropped -> 0
+  - sw P[51] SymbolErrorCounter -> 0
+  - sw P[51] LinkDownedCounter -> 0
+  - sw P[51] PortRcvErrors -> 0
+  - sw P[51] PortXmitDiscards -> 0
+  - sw P[51] LocalLinkIntegrityErrors -> 0
+  - sw P[51] ExcessiveBufferOverrunErrors -> 0
+  - sw P[51] VL15Dropped -> 0
+  - sw P[51] QP1Dropped -> 0
+  - sw P[52] SymbolErrorCounter -> 0
+  - sw P[52] LinkDownedCounter -> 0
+  - sw P[52] PortRcvErrors -> 0
+  - sw P[52] PortXmitDiscards -> 0
+  - sw P[52] LocalLinkIntegrityErrors -> 0
+  - sw P[52] ExcessiveBufferOverrunErrors -> 0
+  - sw P[52] VL15Dropped -> 0
+  - sw P[52] QP1Dropped -> 0
+  - sw P[53] SymbolErrorCounter -> 0
+  - sw P[53] LinkDownedCounter -> 0
+  - sw P[53] PortRcvErrors -> 0
+  - sw P[53] PortXmitDiscards -> 0
+  - sw P[53] LocalLinkIntegrityErrors -> 0
+  - sw P[53] ExcessiveBufferOverrunErrors -> 0
+  - sw P[53] VL15Dropped -> 0
+  - sw P[53] QP1Dropped -> 0
+  - sw P[54] SymbolErrorCounter -> 0
+  - sw P[54] LinkDownedCounter -> 0
+  - sw P[54] PortRcvErrors -> 0
+  - sw P[54] PortXmitDiscards -> 0
+  - sw P[54] LocalLinkIntegrityErrors -> 0
+  - sw P[54] ExcessiveBufferOverrunErrors -> 0
+  - sw P[54] VL15Dropped -> 0
+  - sw P[54] QP1Dropped -> 0
+  - sw P[55] SymbolErrorCounter -> 0
+  - sw P[55] LinkDownedCounter -> 0
+  - sw P[55] PortRcvErrors -> 0
+  - sw P[55] PortXmitDiscards -> 0
+  - sw P[55] LocalLinkIntegrityErrors -> 0
+  - sw P[55] ExcessiveBufferOverrunErrors -> 0
+  - sw P[55] VL15Dropped -> 0
+  - sw P[55] QP1Dropped -> 0
+  - sw P[56] SymbolErrorCounter -> 0
+  - sw P[56] LinkDownedCounter -> 0
+  - sw P[56] PortRcvErrors -> 0
+  - sw P[56] PortXmitDiscards -> 0
+  - sw P[56] LocalLinkIntegrityErrors -> 0
+  - sw P[56] ExcessiveBufferOverrunErrors -> 0
+  - sw P[56] VL15Dropped -> 0
+  - sw P[56] QP1Dropped -> 0
+  - sw P[57] SymbolErrorCounter -> 0
+  - sw P[57] LinkDownedCounter -> 0
+  - sw P[57] PortRcvErrors -> 0
+  - sw P[57] PortXmitDiscards -> 0
+  - sw P[57] LocalLinkIntegrityErrors -> 0
+  - sw P[57] ExcessiveBufferOverrunErrors -> 0
+  - sw P[57] VL15Dropped -> 0
+  - sw P[57] QP1Dropped -> 0
+  - sw P[58] SymbolErrorCounter -> 0
+  - sw P[58] LinkDownedCounter -> 0
+  - sw P[58] PortRcvErrors -> 0
+  - sw P[58] PortXmitDiscards -> 0
+  - sw P[58] LocalLinkIntegrityErrors -> 0
+  - sw P[58] ExcessiveBufferOverrunErrors -> 0
+  - sw P[58] VL15Dropped -> 0
+  - sw P[58] QP1Dropped -> 0
+  - sw P[59] SymbolErrorCounter -> 0
+  - sw P[59] LinkDownedCounter -> 0
+  - sw P[59] PortRcvErrors -> 0
+  - sw P[59] PortXmitDiscards -> 0
+  - sw P[59] LocalLinkIntegrityErrors -> 0
+  - sw P[59] ExcessiveBufferOverrunErrors -> 0
+  - sw P[59] VL15Dropped -> 0
+  - sw P[59] QP1Dropped -> 0
+  - sw P[60] SymbolErrorCounter -> 0
+  - sw P[60] LinkDownedCounter -> 0
+  - sw P[60] PortRcvErrors -> 0
+  - sw P[60] PortXmitDiscards -> 0
+  - sw P[60] LocalLinkIntegrityErrors -> 0
+  - sw P[60] ExcessiveBufferOverrunErrors -> 0
+  - sw P[60] VL15Dropped -> 0
+  - sw P[60] QP1Dropped -> 0
+  - sw P[61] SymbolErrorCounter -> 0
+  - sw P[61] LinkDownedCounter -> 0
+  - sw P[61] PortRcvErrors -> 0
+  - sw P[61] PortXmitDiscards -> 0
+  - sw P[61] LocalLinkIntegrityErrors -> 0
+  - sw P[61] ExcessiveBufferOverrunErrors -> 0
+  - sw P[61] VL15Dropped -> 0
+  - sw P[61] QP1Dropped -> 0
+  - sw P[62] SymbolErrorCounter -> 0
+  - sw P[62] LinkDownedCounter -> 0
+  - sw P[62] PortRcvErrors -> 0
+  - sw P[62] PortXmitDiscards -> 0
+  - sw P[62] LocalLinkIntegrityErrors -> 0
+  - sw P[62] ExcessiveBufferOverrunErrors -> 0
+  - sw P[62] VL15Dropped -> 0
+  - sw P[62] QP1Dropped -> 0
+  - sw P[63] SymbolErrorCounter -> 0
+  - sw P[63] LinkDownedCounter -> 0
+  - sw P[63] PortRcvErrors -> 0
+  - sw P[63] PortXmitDiscards -> 0
+  - sw P[63] LocalLinkIntegrityErrors -> 0
+  - sw P[63] ExcessiveBufferOverrunErrors -> 0
+  - sw P[63] VL15Dropped -> 0
+  - sw P[63] QP1Dropped -> 0
+  - sw P[64] SymbolErrorCounter -> 0
+  - sw P[64] LinkDownedCounter -> 0
+  - sw P[64] PortRcvErrors -> 0
+  - sw P[64] PortXmitDiscards -> 0
+  - sw P[64] LocalLinkIntegrityErrors -> 0
+  - sw P[64] ExcessiveBufferOverrunErrors -> 0
+  - sw P[64] VL15Dropped -> 0
+  - sw P[64] QP1Dropped -> 0
+  - sw P[65] SymbolErrorCounter -> 0
+  - sw P[65] LinkDownedCounter -> 0
+  - sw P[65] PortRcvErrors -> 0
+  - sw P[65] PortXmitDiscards -> 0
+  - sw P[65] LocalLinkIntegrityErrors -> 0
+  - sw P[65] ExcessiveBufferOverrunErrors -> 0
+  - sw P[65] VL15Dropped -> 0
+  - sw P[65] QP1Dropped -> 0
+  - sw P[66] SymbolErrorCounter -> 0
+  - sw P[66] LinkDownedCounter -> 0
+  - sw P[66] PortRcvErrors -> 0
+  - sw P[66] PortXmitDiscards -> 0
+  - sw P[66] LocalLinkIntegrityErrors -> 0
+  - sw P[66] ExcessiveBufferOverrunErrors -> 0
+  - sw P[66] VL15Dropped -> 0
+  - sw P[66] QP1Dropped -> 0
+  - sw P[67] SymbolErrorCounter -> 0
+  - sw P[67] LinkDownedCounter -> 0
+  - sw P[67] PortRcvErrors -> 0
+  - sw P[67] PortXmitDiscards -> 0
+  - sw P[67] LocalLinkIntegrityErrors -> 0
+  - sw P[67] ExcessiveBufferOverrunErrors -> 0
+  - sw P[67] VL15Dropped -> 0
+  - sw P[67] QP1Dropped -> 0
+  - sw P[68] SymbolErrorCounter -> 0
+  - sw P[68] LinkDownedCounter -> 0
+  - sw P[68] PortRcvErrors -> 0
+  - sw P[68] PortXmitDiscards -> 0
+  - sw P[68] LocalLinkIntegrityErrors -> 0
+  - sw P[68] ExcessiveBufferOverrunErrors -> 0
+  - sw P[68] VL15Dropped -> 0
+  - sw P[68] QP1Dropped -> 0
+  - sw P[69] SymbolErrorCounter -> 0
+  - sw P[69] LinkDownedCounter -> 0
+  - sw P[69] PortRcvErrors -> 0
+  - sw P[69] PortXmitDiscards -> 0
+  - sw P[69] LocalLinkIntegrityErrors -> 0
+  - sw P[69] ExcessiveBufferOverrunErrors -> 0
+  - sw P[69] VL15Dropped -> 0
+  - sw P[69] QP1Dropped -> 0
+  - sw P[70] SymbolErrorCounter -> 0
+  - sw P[70] LinkDownedCounter -> 0
+  - sw P[70] PortRcvErrors -> 0
+  - sw P[70] PortXmitDiscards -> 0
+  - sw P[70] LocalLinkIntegrityErrors -> 0
+  - sw P[70] ExcessiveBufferOverrunErrors -> 0
+  - sw P[70] VL15Dropped -> 0
+  - sw P[70] QP1Dropped -> 0
+  - sw P[71] SymbolErrorCounter -> 0
+  - sw P[71] LinkDownedCounter -> 0
+  - sw P[71] PortRcvErrors -> 0
+  - sw P[71] PortXmitDiscards -> 0
+  - sw P[71] LocalLinkIntegrityErrors -> 0
+  - sw P[71] ExcessiveBufferOverrunErrors -> 0
+  - sw P[71] VL15Dropped -> 0
+  - sw P[71] QP1Dropped -> 0
+  - sw P[72] SymbolErrorCounter -> 0
+  - sw P[72] LinkDownedCounter -> 0
+  - sw P[72] PortRcvErrors -> 0
+  - sw P[72] PortXmitDiscards -> 0
+  - sw P[72] LocalLinkIntegrityErrors -> 0
+  - sw P[72] ExcessiveBufferOverrunErrors -> 0
+  - sw P[72] VL15Dropped -> 0
+  - sw P[72] QP1Dropped -> 0
+  - sw P[73] SymbolErrorCounter -> 0
+  - sw P[73] LinkDownedCounter -> 0
+  - sw P[73] PortRcvErrors -> 0
+  - sw P[73] PortXmitDiscards -> 0
+  - sw P[73] LocalLinkIntegrityErrors -> 0
+  - sw P[73] ExcessiveBufferOverrunErrors -> 0
+  - sw P[73] VL15Dropped -> 0
+  - sw P[73] QP1Dropped -> 0
+  - sw P[74] SymbolErrorCounter -> 0
+  - sw P[74] LinkDownedCounter -> 0
+  - sw P[74] PortRcvErrors -> 0
+  - sw P[74] PortXmitDiscards -> 0
+  - sw P[74] LocalLinkIntegrityErrors -> 0
+  - sw P[74] ExcessiveBufferOverrunErrors -> 0
+  - sw P[74] VL15Dropped -> 0
+  - sw P[74] QP1Dropped -> 0
+  - sw P[75] SymbolErrorCounter -> 0
+  - sw P[75] LinkDownedCounter -> 0
+  - sw P[75] PortRcvErrors -> 0
+  - sw P[75] PortXmitDiscards -> 0
+  - sw P[75] LocalLinkIntegrityErrors -> 0
+  - sw P[75] ExcessiveBufferOverrunErrors -> 0
+  - sw P[75] VL15Dropped -> 0
+  - sw P[75] QP1Dropped -> 0
+  - sw P[76] SymbolErrorCounter -> 0
+  - sw P[76] LinkDownedCounter -> 0
+  - sw P[76] PortRcvErrors -> 0
+  - sw P[76] PortXmitDiscards -> 0
+  - sw P[76] LocalLinkIntegrityErrors -> 0
+  - sw P[76] ExcessiveBufferOverrunErrors -> 0
+  - sw P[76] VL15Dropped -> 0
+  - sw P[76] QP1Dropped -> 0
+  - sw P[77] SymbolErrorCounter -> 0
+  - sw P[77] LinkDownedCounter -> 0
+  - sw P[77] PortRcvErrors -> 0
+  - sw P[77] PortXmitDiscards -> 0
+  - sw P[77] LocalLinkIntegrityErrors -> 0
+  - sw P[77] ExcessiveBufferOverrunErrors -> 0
+  - sw P[77] VL15Dropped -> 0
+  - sw P[77] QP1Dropped -> 0
+  - sw P[78] SymbolErrorCounter -> 0
+  - sw P[78] LinkDownedCounter -> 0
+  - sw P[78] PortRcvErrors -> 0
+  - sw P[78] PortXmitDiscards -> 0
+  - sw P[78] LocalLinkIntegrityErrors -> 0
+  - sw P[78] ExcessiveBufferOverrunErrors -> 0
+  - sw P[78] VL15Dropped -> 0
+  - sw P[78] QP1Dropped -> 0
+  - sw P[79] SymbolErrorCounter -> 0
+  - sw P[79] LinkDownedCounter -> 0
+  - sw P[79] PortRcvErrors -> 0
+  - sw P[79] PortXmitDiscards -> 0
+  - sw P[79] LocalLinkIntegrityErrors -> 0
+  - sw P[79] ExcessiveBufferOverrunErrors -> 0
+  - sw P[79] VL15Dropped -> 0
+  - sw P[79] QP1Dropped -> 0
+  - sw P[80] SymbolErrorCounter -> 0
+  - sw P[80] LinkDownedCounter -> 0
+  - sw P[80] PortRcvErrors -> 0
+  - sw P[80] PortXmitDiscards -> 0
+  - sw P[80] LocalLinkIntegrityErrors -> 0
+  - sw P[80] ExcessiveBufferOverrunErrors -> 0
+  - sw P[80] VL15Dropped -> 0
+  - sw P[80] QP1Dropped -> 0
+2025-10-29 17:33:21 --> check_sw_perfquery --> 检查射手端口计数器信息 --> succeed
+2025-10-29 17:33:21 --> clear_ca_perfquery --> 清理天龙计数器 --> start
+2025-10-29 17:33:22 --> clear_ca_perfquery --> 清理天龙计数器 --> succeed
+2025-10-29 17:33:22 --> check_ca_perfquery --> 检查天龙计数器信息 --> start
+天龙shca_0计数器:
+  - 172.16.100.73_shca_0_SymbolErrorCounter -> 0
+  - 172.16.100.73_shca_0_LinkDownedCounter -> 0
+  - 172.16.100.73_shca_0_PortRcvErrors -> 4
+  - 172.16.100.73_shca_0_PortXmitDiscards -> 0
+  - 172.16.100.73_shca_0_LocalLinkIntegrityErrors -> 0
+  - 172.16.100.73_shca_0_ExcessiveBufferOverrunErrors -> 0
+  - 172.16.100.73_shca_0_VL15Dropped -> 0
+  - 172.16.100.73_shca_0_QP1Dropped -> 0
+  - 172.16.100.74_shca_0_SymbolErrorCounter -> 0
+  - 172.16.100.74_shca_0_LinkDownedCounter -> 0
+  - 172.16.100.74_shca_0_PortRcvErrors -> 14
+  - 172.16.100.74_shca_0_PortXmitDiscards -> 0
+  - 172.16.100.74_shca_0_LocalLinkIntegrityErrors -> 0
+  - 172.16.100.74_shca_0_ExcessiveBufferOverrunErrors -> 0
+  - 172.16.100.74_shca_0_VL15Dropped -> 0
+  - 172.16.100.74_shca_0_QP1Dropped -> 0
+天龙shca_1计数器:
+  - 172.16.100.74_shca_1_SymbolErrorCounter -> 0
+  - 172.16.100.74_shca_1_LinkDownedCounter -> 0
+  - 172.16.100.74_shca_1_PortRcvErrors -> 1
+  - 172.16.100.74_shca_1_PortXmitDiscards -> 0
+  - 172.16.100.74_shca_1_LocalLinkIntegrityErrors -> 0
+  - 172.16.100.74_shca_1_ExcessiveBufferOverrunErrors -> 0
+  - 172.16.100.74_shca_1_VL15Dropped -> 0
+  - 172.16.100.74_shca_1_QP1Dropped -> 0
+  - 172.16.100.73_shca_1_SymbolErrorCounter -> 0
+  - 172.16.100.73_shca_1_LinkDownedCounter -> 0
+  - 172.16.100.73_shca_1_PortRcvErrors -> 0
+  - 172.16.100.73_shca_1_PortXmitDiscards -> 0
+  - 172.16.100.73_shca_1_LocalLinkIntegrityErrors -> 0
+  - 172.16.100.73_shca_1_ExcessiveBufferOverrunErrors -> 0
+  - 172.16.100.73_shca_1_VL15Dropped -> 0
+  - 172.16.100.73_shca_1_QP1Dropped -> 0
+2025-10-29 17:33:23 --> check_ca_perfquery --> 检查天龙计数器信息 --> succeed
+2025-10-29 17:33:23 --> check_link --> 检查链路状态 --> start
+2025-10-29 17:33:23 --> check_link --> 检查链路状态 --> succeed
+2025-10-29 17:33:23 --> kill_opensm --> kill opensm --> start
+2025-10-29 17:33:25 --> kill_opensm --> kill opensm --> succeed
+2025-10-29 17:33:25 --> stress_set --> 设置蛇形打流 --> start
+路由:
+  - 925:74,1:2,4:3,5:6,8:7,10:9,12:11,13:14,16:15,17:18,20:19,21:22,24:23,25:26,28:27,29:30,32:31,33:34,36:35,37:38,40:39,76
+  - 919:76,39:40,38:37,35:36,34:33,31:32,30:29,27:28,26:25,23:24,22:21,19:20,18:17,15:16,14:13,11:12,9:10,7:8,6:5,3:4,2:1,74
+2025-10-29 17:33:25 --> stress_set --> 设置蛇形打流 --> succeed
+2025-10-29 17:33:25 --> test_write_bandwidth --> 启动蛇形打流 --> start
+not core 
+---------------------------------------------------------------------------------------
+                    RDMA_Write Bidirectional BW Test
+ Dual-port       : OFF		Device         : shca_0
+ Number of qps   : 1		Transport type : IB
+ Connection type : RC		Using SRQ      : OFF
+ PCIe relax order: Unsupported
+ ibv_wr* API     : ON
+ TX depth        : 128
+ CQ Moderation   : 1
+ Mtu             : 4096[B]
+ Link type       : IB
+ Max inline data : 0[B]
+ rdma_cm QPs	 : OFF
+ Data ex. method : Ethernet
+---------------------------------------------------------------------------------------
+ local address: LID 0x397 QPN 0x0012 PSN 0xd1dc96 RKey 0x17e8e6 VAddr 0x0014b04a3ff000
+ remote address: LID 0x39d QPN 0x0012 PSN 0x56f5de RKey 0x17e9e7 VAddr 0x00146e4efff000
+---------------------------------------------------------------------------------------
+ #bytes     #iterations    BW peak[Gb/sec]    BW average[Gb/sec]   MsgRate[Mpps]
+ 8388608    11933            0.00               320.31 		   0.004773
+ 8388608    11934            0.00               320.35 		   0.004774
+ 8388608    11961            0.00               321.06 		   0.004784
+ 8388608    11976            0.00               321.46 		   0.004790
+ 8388608    11974            0.00               321.41 		   0.004789
+ 8388608    11974            0.00               321.41 		   0.004789
+ 8388608    11986            0.00               321.73 		   0.004794
+ 8388608    11981            0.00               321.60 		   0.004792
+ 8388608    11974            0.00               321.42 		   0.004790
+ 8388608    11979            0.00               321.54 		   0.004791
+ 8388608    11981            0.00               321.60 		   0.004792
+ 8388608    11984            0.00               321.68 		   0.004793
+ 8388608    11988            0.00               321.79 		   0.004795
+ 8388608    11986            0.00               321.73 		   0.004794
+ 8388608    11991            0.00               321.87 		   0.004796
+ 8388608    11983            0.00               321.65 		   0.004793
+ 8388608    11989            0.00               321.81 		   0.004795
+ 8388608    11986            0.00               321.73 		   0.004794
+ 8388608    11983            0.00               321.67 		   0.004793
+ 8388608    11990            0.00               321.84 		   0.004796
+ 8388608    11990            0.00               321.84 		   0.004796
+ 8388608    11992            0.00               321.89 		   0.004797
+ 8388608    11990            0.00               321.84 		   0.004796
+ 8388608    12013            0.00               322.46 		   0.004805
+ 8388608    12027            0.00               322.84 		   0.004811
+ 8388608    12027            0.00               322.83 		   0.004811
+ 8388608    12022            0.00               322.70 		   0.004809
+ 8388608    12020            0.00               322.65 		   0.004808
+ 8388608    12027            0.00               322.85 		   0.004811
+ 8388608    12027            0.00               322.83 		   0.004811
+ 8388608    12026            0.00               322.81 		   0.004810
+ 8388608    12016            0.00               322.54 		   0.004806
+ 8388608    12025            0.00               322.78 		   0.004810
+ 8388608    12017            0.00               322.58 		   0.004807
+ 8388608    12024            0.00               322.75 		   0.004809
+ 8388608    12024            0.00               322.75 		   0.004809
+ 8388608    12019            0.00               322.62 		   0.004807
+ 8388608    12028            0.00               322.86 		   0.004811
+ 8388608    12025            0.00               322.79 		   0.004810
+ 8388608    12021            0.00               322.67 		   0.004808
+ 8388608    12019            0.00               322.62 		   0.004807
+ 8388608    12020            0.00               322.65 		   0.004808
+ 8388608    12026            0.00               322.81 		   0.004810
+ 8388608    12029            0.00               322.89 		   0.004811
+ 8388608    12023            0.00               322.73 		   0.004809
+ 8388608    12029            0.00               322.89 		   0.004811
+ 8388608    12021            0.00               322.67 		   0.004808
+ 8388608    12027            0.00               322.84 		   0.004811
+ 8388608    12028            0.00               322.87 		   0.004811
+ 8388608    12020            0.00               322.64 		   0.004808
+ 8388608    12025            0.00               322.78 		   0.004810
+ 8388608    12028            0.00               322.86 		   0.004811
+ 8388608    12025            0.00               322.78 		   0.004810
+ 8388608    12028            0.00               322.87 		   0.004811
+ 8388608    12028            0.00               322.87 		   0.004811 Completion with error at client
+ Failed status 12: wr_id 0 syndrom 0xecc700
+scnt=693512, ccnt=693512
+ Error occurred while running infinitely! aborting ...
+
+2025-10-29 17:38:26 --> test_write_bandwidth --> 启动蛇形打流 --> succeed
+2025-10-29 17:38:26 --> close_stress --> 移除蛇形打流配置 --> start
+2025-10-29 17:38:26 --> close_stress --> 移除蛇形打流配置 --> succeed
+2025-10-29 17:38:26 --> check2_sw_perfquery --> 检查射手端口[1-40]计数器信息 --> start
+射手端口计数器P[1-40]:
+  - sw P[1] SymbolErrorCounter -> 0
+  - sw P[1] LinkDownedCounter -> 0
+  - sw P[1] PortRcvErrors -> 0
+  - sw P[1] PortXmitDiscards -> 0
+  - sw P[1] LocalLinkIntegrityErrors -> 0
+  - sw P[1] ExcessiveBufferOverrunErrors -> 0
+  - sw P[1] VL15Dropped -> 0
+  - sw P[1] QP1Dropped -> 0
+  - sw P[2] SymbolErrorCounter -> 0
+  - sw P[2] LinkDownedCounter -> 0
+  - sw P[2] PortRcvErrors -> 0
+  - sw P[2] PortXmitDiscards -> 0
+  - sw P[2] LocalLinkIntegrityErrors -> 0
+  - sw P[2] ExcessiveBufferOverrunErrors -> 0
+  - sw P[2] VL15Dropped -> 0
+  - sw P[2] QP1Dropped -> 0
+  - sw P[3] SymbolErrorCounter -> 0
+  - sw P[3] LinkDownedCounter -> 0
+  - sw P[3] PortRcvErrors -> 0
+  - sw P[3] PortXmitDiscards -> 0
+  - sw P[3] LocalLinkIntegrityErrors -> 0
+  - sw P[3] ExcessiveBufferOverrunErrors -> 0
+  - sw P[3] VL15Dropped -> 0
+  - sw P[3] QP1Dropped -> 0
+  - sw P[4] SymbolErrorCounter -> 0
+  - sw P[4] LinkDownedCounter -> 0
+  - sw P[4] PortRcvErrors -> 0
+  - sw P[4] PortXmitDiscards -> 0
+  - sw P[4] LocalLinkIntegrityErrors -> 0
+  - sw P[4] ExcessiveBufferOverrunErrors -> 0
+  - sw P[4] VL15Dropped -> 0
+  - sw P[4] QP1Dropped -> 0
+  - sw P[5] SymbolErrorCounter -> 0
+  - sw P[5] LinkDownedCounter -> 0
+  - sw P[5] PortRcvErrors -> 0
+  - sw P[5] PortXmitDiscards -> 0
+  - sw P[5] LocalLinkIntegrityErrors -> 0
+  - sw P[5] ExcessiveBufferOverrunErrors -> 0
+  - sw P[5] VL15Dropped -> 0
+  - sw P[5] QP1Dropped -> 0
+  - sw P[6] SymbolErrorCounter -> 0
+  - sw P[6] LinkDownedCounter -> 0
+  - sw P[6] PortRcvErrors -> 0
+  - sw P[6] PortXmitDiscards -> 0
+  - sw P[6] LocalLinkIntegrityErrors -> 0
+  - sw P[6] ExcessiveBufferOverrunErrors -> 0
+  - sw P[6] VL15Dropped -> 0
+  - sw P[6] QP1Dropped -> 0
+  - sw P[7] SymbolErrorCounter -> 0
+  - sw P[7] LinkDownedCounter -> 0
+  - sw P[7] PortRcvErrors -> 0
+  - sw P[7] PortXmitDiscards -> 0
+  - sw P[7] LocalLinkIntegrityErrors -> 0
+  - sw P[7] ExcessiveBufferOverrunErrors -> 0
+  - sw P[7] VL15Dropped -> 0
+  - sw P[7] QP1Dropped -> 0
+  - sw P[8] SymbolErrorCounter -> 0
+  - sw P[8] LinkDownedCounter -> 0
+  - sw P[8] PortRcvErrors -> 0
+  - sw P[8] PortXmitDiscards -> 0
+  - sw P[8] LocalLinkIntegrityErrors -> 0
+  - sw P[8] ExcessiveBufferOverrunErrors -> 0
+  - sw P[8] VL15Dropped -> 0
+  - sw P[8] QP1Dropped -> 0
+  - sw P[9] SymbolErrorCounter -> 0
+  - sw P[9] LinkDownedCounter -> 0
+  - sw P[9] PortRcvErrors -> 0
+  - sw P[9] PortXmitDiscards -> 0
+  - sw P[9] LocalLinkIntegrityErrors -> 0
+  - sw P[9] ExcessiveBufferOverrunErrors -> 0
+  - sw P[9] VL15Dropped -> 0
+  - sw P[9] QP1Dropped -> 0
+  - sw P[10] SymbolErrorCounter -> 0
+  - sw P[10] LinkDownedCounter -> 0
+  - sw P[10] PortRcvErrors -> 0
+  - sw P[10] PortXmitDiscards -> 0
+  - sw P[10] LocalLinkIntegrityErrors -> 0
+  - sw P[10] ExcessiveBufferOverrunErrors -> 0
+  - sw P[10] VL15Dropped -> 0
+  - sw P[10] QP1Dropped -> 0
+  - sw P[11] SymbolErrorCounter -> 0
+  - sw P[11] LinkDownedCounter -> 0
+  - sw P[11] PortRcvErrors -> 0
+  - sw P[11] PortXmitDiscards -> 0
+  - sw P[11] LocalLinkIntegrityErrors -> 0
+  - sw P[11] ExcessiveBufferOverrunErrors -> 0
+  - sw P[11] VL15Dropped -> 0
+  - sw P[11] QP1Dropped -> 0
+  - sw P[12] SymbolErrorCounter -> 0
+  - sw P[12] LinkDownedCounter -> 0
+  - sw P[12] PortRcvErrors -> 0
+  - sw P[12] PortXmitDiscards -> 0
+  - sw P[12] LocalLinkIntegrityErrors -> 0
+  - sw P[12] ExcessiveBufferOverrunErrors -> 0
+  - sw P[12] VL15Dropped -> 0
+  - sw P[12] QP1Dropped -> 0
+  - sw P[13] SymbolErrorCounter -> 0
+  - sw P[13] LinkDownedCounter -> 0
+  - sw P[13] PortRcvErrors -> 0
+  - sw P[13] PortXmitDiscards -> 0
+  - sw P[13] LocalLinkIntegrityErrors -> 0
+  - sw P[13] ExcessiveBufferOverrunErrors -> 0
+  - sw P[13] VL15Dropped -> 0
+  - sw P[13] QP1Dropped -> 0
+  - sw P[14] SymbolErrorCounter -> 0
+  - sw P[14] LinkDownedCounter -> 0
+  - sw P[14] PortRcvErrors -> 0
+  - sw P[14] PortXmitDiscards -> 0
+  - sw P[14] LocalLinkIntegrityErrors -> 0
+  - sw P[14] ExcessiveBufferOverrunErrors -> 0
+  - sw P[14] VL15Dropped -> 0
+  - sw P[14] QP1Dropped -> 0
+  - sw P[15] SymbolErrorCounter -> 0
+  - sw P[15] LinkDownedCounter -> 0
+  - sw P[15] PortRcvErrors -> 0
+  - sw P[15] PortXmitDiscards -> 0
+  - sw P[15] LocalLinkIntegrityErrors -> 0
+  - sw P[15] ExcessiveBufferOverrunErrors -> 0
+  - sw P[15] VL15Dropped -> 0
+  - sw P[15] QP1Dropped -> 0
+  - sw P[16] SymbolErrorCounter -> 0
+  - sw P[16] LinkDownedCounter -> 0
+  - sw P[16] PortRcvErrors -> 0
+  - sw P[16] PortXmitDiscards -> 0
+  - sw P[16] LocalLinkIntegrityErrors -> 0
+  - sw P[16] ExcessiveBufferOverrunErrors -> 0
+  - sw P[16] VL15Dropped -> 0
+  - sw P[16] QP1Dropped -> 0
+  - sw P[17] SymbolErrorCounter -> 0
+  - sw P[17] LinkDownedCounter -> 0
+  - sw P[17] PortRcvErrors -> 0
+  - sw P[17] PortXmitDiscards -> 0
+  - sw P[17] LocalLinkIntegrityErrors -> 0
+  - sw P[17] ExcessiveBufferOverrunErrors -> 0
+  - sw P[17] VL15Dropped -> 0
+  - sw P[17] QP1Dropped -> 0
+  - sw P[18] SymbolErrorCounter -> 0
+  - sw P[18] LinkDownedCounter -> 0
+  - sw P[18] PortRcvErrors -> 0
+  - sw P[18] PortXmitDiscards -> 0
+  - sw P[18] LocalLinkIntegrityErrors -> 0
+  - sw P[18] ExcessiveBufferOverrunErrors -> 0
+  - sw P[18] VL15Dropped -> 0
+  - sw P[18] QP1Dropped -> 0
+  - sw P[19] SymbolErrorCounter -> 0
+  - sw P[19] LinkDownedCounter -> 0
+  - sw P[19] PortRcvErrors -> 0
+  - sw P[19] PortXmitDiscards -> 0
+  - sw P[19] LocalLinkIntegrityErrors -> 0
+  - sw P[19] ExcessiveBufferOverrunErrors -> 0
+  - sw P[19] VL15Dropped -> 0
+  - sw P[19] QP1Dropped -> 0
+  - sw P[20] SymbolErrorCounter -> 0
+  - sw P[20] LinkDownedCounter -> 0
+  - sw P[20] PortRcvErrors -> 0
+  - sw P[20] PortXmitDiscards -> 0
+  - sw P[20] LocalLinkIntegrityErrors -> 0
+  - sw P[20] ExcessiveBufferOverrunErrors -> 0
+  - sw P[20] VL15Dropped -> 0
+  - sw P[20] QP1Dropped -> 0
+  - sw P[21] SymbolErrorCounter -> 0
+  - sw P[21] LinkDownedCounter -> 0
+  - sw P[21] PortRcvErrors -> 0
+  - sw P[21] PortXmitDiscards -> 0
+  - sw P[21] LocalLinkIntegrityErrors -> 0
+  - sw P[21] ExcessiveBufferOverrunErrors -> 0
+  - sw P[21] VL15Dropped -> 0
+  - sw P[21] QP1Dropped -> 0
+  - sw P[22] SymbolErrorCounter -> 0
+  - sw P[22] LinkDownedCounter -> 0
+  - sw P[22] PortRcvErrors -> 0
+  - sw P[22] PortXmitDiscards -> 0
+  - sw P[22] LocalLinkIntegrityErrors -> 0
+  - sw P[22] ExcessiveBufferOverrunErrors -> 0
+  - sw P[22] VL15Dropped -> 0
+  - sw P[22] QP1Dropped -> 0
+  - sw P[23] SymbolErrorCounter -> 0
+  - sw P[23] LinkDownedCounter -> 0
+  - sw P[23] PortRcvErrors -> 0
+  - sw P[23] PortXmitDiscards -> 0
+  - sw P[23] LocalLinkIntegrityErrors -> 0
+  - sw P[23] ExcessiveBufferOverrunErrors -> 0
+  - sw P[23] VL15Dropped -> 0
+  - sw P[23] QP1Dropped -> 0
+  - sw P[24] SymbolErrorCounter -> 0
+  - sw P[24] LinkDownedCounter -> 0
+  - sw P[24] PortRcvErrors -> 0
+  - sw P[24] PortXmitDiscards -> 0
+  - sw P[24] LocalLinkIntegrityErrors -> 0
+  - sw P[24] ExcessiveBufferOverrunErrors -> 0
+  - sw P[24] VL15Dropped -> 0
+  - sw P[24] QP1Dropped -> 0
+  - sw P[25] SymbolErrorCounter -> 0
+  - sw P[25] LinkDownedCounter -> 0
+  - sw P[25] PortRcvErrors -> 0
+  - sw P[25] PortXmitDiscards -> 0
+  - sw P[25] LocalLinkIntegrityErrors -> 0
+  - sw P[25] ExcessiveBufferOverrunErrors -> 0
+  - sw P[25] VL15Dropped -> 0
+  - sw P[25] QP1Dropped -> 0
+  - sw P[26] SymbolErrorCounter -> 0
+  - sw P[26] LinkDownedCounter -> 0
+  - sw P[26] PortRcvErrors -> 0
+  - sw P[26] PortXmitDiscards -> 0
+  - sw P[26] LocalLinkIntegrityErrors -> 0
+  - sw P[26] ExcessiveBufferOverrunErrors -> 0
+  - sw P[26] VL15Dropped -> 0
+  - sw P[26] QP1Dropped -> 0
+  - sw P[27] SymbolErrorCounter -> 0
+  - sw P[27] LinkDownedCounter -> 0
+  - sw P[27] PortRcvErrors -> 0
+  - sw P[27] PortXmitDiscards -> 0
+  - sw P[27] LocalLinkIntegrityErrors -> 0
+  - sw P[27] ExcessiveBufferOverrunErrors -> 0
+  - sw P[27] VL15Dropped -> 0
+  - sw P[27] QP1Dropped -> 0
+  - sw P[28] SymbolErrorCounter -> 0
+  - sw P[28] LinkDownedCounter -> 0
+  - sw P[28] PortRcvErrors -> 0
+  - sw P[28] PortXmitDiscards -> 0
+  - sw P[28] LocalLinkIntegrityErrors -> 0
+  - sw P[28] ExcessiveBufferOverrunErrors -> 0
+  - sw P[28] VL15Dropped -> 0
+  - sw P[28] QP1Dropped -> 0
+  - sw P[29] SymbolErrorCounter -> 0
+  - sw P[29] LinkDownedCounter -> 0
+  - sw P[29] PortRcvErrors -> 0
+  - sw P[29] PortXmitDiscards -> 0
+  - sw P[29] LocalLinkIntegrityErrors -> 0
+  - sw P[29] ExcessiveBufferOverrunErrors -> 0
+  - sw P[29] VL15Dropped -> 0
+  - sw P[29] QP1Dropped -> 0
+  - sw P[30] SymbolErrorCounter -> 0
+  - sw P[30] LinkDownedCounter -> 0
+  - sw P[30] PortRcvErrors -> 0
+  - sw P[30] PortXmitDiscards -> 0
+  - sw P[30] LocalLinkIntegrityErrors -> 0
+  - sw P[30] ExcessiveBufferOverrunErrors -> 0
+  - sw P[30] VL15Dropped -> 0
+  - sw P[30] QP1Dropped -> 0
+  - sw P[31] SymbolErrorCounter -> 0
+  - sw P[31] LinkDownedCounter -> 0
+  - sw P[31] PortRcvErrors -> 0
+  - sw P[31] PortXmitDiscards -> 0
+  - sw P[31] LocalLinkIntegrityErrors -> 0
+  - sw P[31] ExcessiveBufferOverrunErrors -> 0
+  - sw P[31] VL15Dropped -> 0
+  - sw P[31] QP1Dropped -> 0
+  - sw P[32] SymbolErrorCounter -> 0
+  - sw P[32] LinkDownedCounter -> 0
+  - sw P[32] PortRcvErrors -> 0
+  - sw P[32] PortXmitDiscards -> 0
+  - sw P[32] LocalLinkIntegrityErrors -> 0
+  - sw P[32] ExcessiveBufferOverrunErrors -> 0
+  - sw P[32] VL15Dropped -> 0
+  - sw P[32] QP1Dropped -> 0
+  - sw P[33] SymbolErrorCounter -> 0
+  - sw P[33] LinkDownedCounter -> 0
+  - sw P[33] PortRcvErrors -> 0
+  - sw P[33] PortXmitDiscards -> 0
+  - sw P[33] LocalLinkIntegrityErrors -> 0
+  - sw P[33] ExcessiveBufferOverrunErrors -> 0
+  - sw P[33] VL15Dropped -> 0
+  - sw P[33] QP1Dropped -> 0
+  - sw P[34] SymbolErrorCounter -> 0
+  - sw P[34] LinkDownedCounter -> 0
+  - sw P[34] PortRcvErrors -> 0
+  - sw P[34] PortXmitDiscards -> 0
+  - sw P[34] LocalLinkIntegrityErrors -> 0
+  - sw P[34] ExcessiveBufferOverrunErrors -> 0
+  - sw P[34] VL15Dropped -> 0
+  - sw P[34] QP1Dropped -> 0
+  - sw P[35] SymbolErrorCounter -> 0
+  - sw P[35] LinkDownedCounter -> 0
+  - sw P[35] PortRcvErrors -> 0
+  - sw P[35] PortXmitDiscards -> 0
+  - sw P[35] LocalLinkIntegrityErrors -> 0
+  - sw P[35] ExcessiveBufferOverrunErrors -> 0
+  - sw P[35] VL15Dropped -> 0
+  - sw P[35] QP1Dropped -> 0
+  - sw P[36] SymbolErrorCounter -> 0
+  - sw P[36] LinkDownedCounter -> 0
+  - sw P[36] PortRcvErrors -> 0
+  - sw P[36] PortXmitDiscards -> 0
+  - sw P[36] LocalLinkIntegrityErrors -> 0
+  - sw P[36] ExcessiveBufferOverrunErrors -> 0
+  - sw P[36] VL15Dropped -> 0
+  - sw P[36] QP1Dropped -> 0
+  - sw P[37] SymbolErrorCounter -> 0
+  - sw P[37] LinkDownedCounter -> 0
+  - sw P[37] PortRcvErrors -> 0
+  - sw P[37] PortXmitDiscards -> 0
+  - sw P[37] LocalLinkIntegrityErrors -> 0
+  - sw P[37] ExcessiveBufferOverrunErrors -> 0
+  - sw P[37] VL15Dropped -> 0
+  - sw P[37] QP1Dropped -> 0
+  - sw P[38] SymbolErrorCounter -> 0
+  - sw P[38] LinkDownedCounter -> 0
+  - sw P[38] PortRcvErrors -> 0
+  - sw P[38] PortXmitDiscards -> 0
+  - sw P[38] LocalLinkIntegrityErrors -> 0
+  - sw P[38] ExcessiveBufferOverrunErrors -> 0
+  - sw P[38] VL15Dropped -> 0
+  - sw P[38] QP1Dropped -> 0
+  - sw P[39] SymbolErrorCounter -> 0
+  - sw P[39] LinkDownedCounter -> 0
+  - sw P[39] PortRcvErrors -> 0
+  - sw P[39] PortXmitDiscards -> 0
+  - sw P[39] LocalLinkIntegrityErrors -> 0
+  - sw P[39] ExcessiveBufferOverrunErrors -> 0
+  - sw P[39] VL15Dropped -> 0
+  - sw P[39] QP1Dropped -> 0
+  - sw P[40] SymbolErrorCounter -> 0
+  - sw P[40] LinkDownedCounter -> 0
+  - sw P[40] PortRcvErrors -> 0
+  - sw P[40] PortXmitDiscards -> 0
+  - sw P[40] LocalLinkIntegrityErrors -> 0
+  - sw P[40] ExcessiveBufferOverrunErrors -> 0
+  - sw P[40] VL15Dropped -> 0
+  - sw P[40] QP1Dropped -> 0
+2025-10-29 17:38:26 --> check2_sw_perfquery --> 检查射手端口[1-40]计数器信息 --> succeed
+2025-10-29 17:38:26 --> check2_ca_perfquery --> 检查主节点天龙计数器信息 --> start
+天龙计数器检查:
+  - shca_0 SymbolErrorCounter:..............0
+  - shca_0 LinkDownedCounter:...............0
+  - shca_0 PortRcvErrors:...................0
+  - shca_0 PortXmitDiscards:................0
+  - shca_0 LocalLinkIntegrityErrors:........0
+  - shca_0 ExcessiveBufferOverrunErrors:....0
+  - shca_0 VL15Dropped:.....................0
+  - shca_0 QP1Dropped:......................0
+  - shca_1 SymbolErrorCounter:..............0
+  - shca_1 LinkDownedCounter:...............0
+  - shca_1 PortRcvErrors:...................0
+  - shca_1 PortXmitDiscards:................0
+  - shca_1 LocalLinkIntegrityErrors:........0
+  - shca_1 ExcessiveBufferOverrunErrors:....0
+  - shca_1 VL15Dropped:.....................0
+  - shca_1 QP1Dropped:......................0
+2025-10-29 17:38:26 --> check2_ca_perfquery --> 检查主节点天龙计数器信息 --> succeed
+2025-10-29 17:38:26 --> check2_sw_raw_ber --> 检查射手端口[1-40]原始误码率 --> start
+射手端口P[1-40]原始误码率:
+  - sw P[1] raw_ber 1.60E-08
+  - sw P[2] raw_ber 1.37E-07
+  - sw P[3] raw_ber 1.32E-07
+  - sw P[4] raw_ber 1.66E-07
+  - sw P[5] raw_ber 1.59E-07
+  - sw P[6] raw_ber 2.03E-07
+  - sw P[7] raw_ber 1.71E-07
+  - sw P[8] raw_ber 2.48E-07
+  - sw P[9] raw_ber 2.06E-07
+  - sw P[10] raw_ber 2.71E-07
+  - sw P[11] raw_ber 1.78E-07
+  - sw P[12] raw_ber 2.50E-07
+  - sw P[13] raw_ber 3.13E-07
+  - sw P[14] raw_ber 2.82E-07
+  - sw P[15] raw_ber 1.95E-07
+  - sw P[16] raw_ber 2.82E-07
+  - sw P[17] raw_ber 1.99E-07
+  - sw P[18] raw_ber 2.77E-07
+  - sw P[19] raw_ber 2.13E-07
+  - sw P[20] raw_ber 3.08E-07
+  - sw P[21] raw_ber 3.13E-07
+  - sw P[22] raw_ber 2.62E-07
+  - sw P[23] raw_ber 1.94E-07
+  - sw P[24] raw_ber 9.22E-08
+  - sw P[25] raw_ber 2.07E-07
+  - sw P[26] raw_ber 2.44E-07
+  - sw P[27] raw_ber 3.10E-07
+  - sw P[28] raw_ber 2.45E-07
+  - sw P[29] raw_ber 2.29E-07
+  - sw P[30] raw_ber 2.28E-07
+  - sw P[31] raw_ber 1.87E-07
+  - sw P[32] raw_ber 2.57E-07
+  - sw P[33] raw_ber 1.43E-07
+  - sw P[34] raw_ber 3.13E-07
+  - sw P[35] raw_ber 1.91E-07
+  - sw P[36] raw_ber 1.70E-07
+  - sw P[37] raw_ber 1.33E-07
+  - sw P[38] raw_ber 2.55E-07
+  - sw P[39] raw_ber 1.39E-07
+  - sw P[40] raw_ber 2.68E-07
+2025-10-29 17:38:26 --> check2_sw_raw_ber --> 检查射手端口[1-40]原始误码率 --> succeed
+2025-10-29 17:38:26 --> check2_sw_eff_ber --> 检查射手端口[1-40]有效误码率 --> start
+射手端口P[1-40]有效误码率:
+  - sw P[1] eff_ber 15E-255
+  - sw P[2] eff_ber 15E-255
+  - sw P[3] eff_ber 15E-255
+  - sw P[4] eff_ber 15E-255
+  - sw P[5] eff_ber 15E-255
+  - sw P[6] eff_ber 15E-255
+  - sw P[7] eff_ber 15E-255
+  - sw P[8] eff_ber 15E-255
+  - sw P[9] eff_ber 15E-255
+  - sw P[10] eff_ber 15E-255
+  - sw P[11] eff_ber 15E-255
+  - sw P[12] eff_ber 15E-255
+  - sw P[13] eff_ber 15E-255
+  - sw P[14] eff_ber 15E-255
+  - sw P[15] eff_ber 15E-255
+  - sw P[16] eff_ber 15E-255
+  - sw P[17] eff_ber 15E-255
+  - sw P[18] eff_ber 15E-255
+  - sw P[19] eff_ber 15E-255
+  - sw P[20] eff_ber 15E-255
+  - sw P[21] eff_ber 15E-255
+  - sw P[22] eff_ber 15E-255
+  - sw P[23] eff_ber 15E-255
+  - sw P[24] eff_ber 15E-255
+  - sw P[25] eff_ber 15E-255
+  - sw P[26] eff_ber 15E-255
+  - sw P[27] eff_ber 15E-255
+  - sw P[28] eff_ber 15E-255
+  - sw P[29] eff_ber 15E-255
+  - sw P[30] eff_ber 15E-255
+  - sw P[31] eff_ber 15E-255
+  - sw P[32] eff_ber 15E-255
+  - sw P[33] eff_ber 15E-255
+  - sw P[34] eff_ber 15E-255
+  - sw P[35] eff_ber 15E-255
+  - sw P[36] eff_ber 15E-255
+  - sw P[37] eff_ber 15E-255
+  - sw P[38] eff_ber 15E-255
+  - sw P[39] eff_ber 15E-255
+  - sw P[40] eff_ber 15E-255
+2025-10-29 17:38:27 --> check2_sw_eff_ber --> 检查射手端口[1-40]有效误码率 --> succeed
+2025-10-29 17:38:27 --> check2_sw_cable_temp --> 检查射手端口[1-40]连接线缆温度 --> start
+线缆温度:
+  - sw P[1] cable_temp N/A
+  - sw P[2] cable_temp N/A
+  - sw P[3] cable_temp N/A
+  - sw P[4] cable_temp N/A
+  - sw P[5] cable_temp N/A
+  - sw P[6] cable_temp N/A
+  - sw P[7] cable_temp N/A
+  - sw P[8] cable_temp N/A
+  - sw P[9] cable_temp N/A
+  - sw P[10] cable_temp N/A
+  - sw P[11] cable_temp N/A
+  - sw P[12] cable_temp N/A
+  - sw P[13] cable_temp N/A
+  - sw P[14] cable_temp N/A
+  - sw P[15] cable_temp N/A
+  - sw P[16] cable_temp N/A
+  - sw P[17] cable_temp N/A
+  - sw P[18] cable_temp N/A
+  - sw P[19] cable_temp N/A
+  - sw P[20] cable_temp N/A
+  - sw P[21] cable_temp N/A
+  - sw P[22] cable_temp N/A
+  - sw P[23] cable_temp N/A
+  - sw P[24] cable_temp N/A
+  - sw P[25] cable_temp N/A
+  - sw P[26] cable_temp N/A
+  - sw P[27] cable_temp N/A
+  - sw P[28] cable_temp N/A
+  - sw P[29] cable_temp N/A
+  - sw P[30] cable_temp N/A
+  - sw P[31] cable_temp N/A
+  - sw P[32] cable_temp N/A
+  - sw P[33] cable_temp N/A
+  - sw P[34] cable_temp N/A
+  - sw P[35] cable_temp N/A
+  - sw P[36] cable_temp N/A
+  - sw P[37] cable_temp N/A
+  - sw P[38] cable_temp N/A
+  - sw P[39] cable_temp N/A
+  - sw P[40] cable_temp N/A
+2025-10-29 17:38:27 --> check2_sw_cable_temp --> 检查射手端口[1-40]连接线缆温度 --> succeed
+2025-10-29 17:38:27 --> check2_sw_port_temp --> 检查射手端口[1-40]温度 --> start
+射手端口P[1-40]模块温度:
+  - sw P[1] temp 43℃
+  - sw P[2] temp 44℃
+  - sw P[3] temp 42℃
+  - sw P[4] temp 40℃
+  - sw P[5] temp 39℃
+  - sw P[6] temp 38℃
+  - sw P[7] temp 45℃
+  - sw P[8] temp 44℃
+  - sw P[9] temp 46℃
+  - sw P[10] temp 38℃
+  - sw P[11] temp 47℃
+  - sw P[12] temp 44℃
+  - sw P[13] temp 42℃
+  - sw P[14] temp 41℃
+  - sw P[15] temp 40℃
+  - sw P[16] temp 42℃
+  - sw P[17] temp 40℃
+  - sw P[18] temp 42℃
+  - sw P[19] temp 40℃
+  - sw P[20] temp 43℃
+  - sw P[21] temp 41℃
+  - sw P[22] temp 41℃
+  - sw P[23] temp 39℃
+  - sw P[24] temp 40℃
+  - sw P[25] temp 39℃
+  - sw P[26] temp 43℃
+  - sw P[27] temp 44℃
+  - sw P[28] temp 41℃
+  - sw P[29] temp 43℃
+  - sw P[30] temp 42℃
+  - sw P[31] temp 45℃
+  - sw P[32] temp 45℃
+  - sw P[33] temp 43℃
+  - sw P[34] temp 42℃
+  - sw P[35] temp 44℃
+  - sw P[36] temp 45℃
+  - sw P[37] temp 44℃
+  - sw P[38] temp 45℃
+  - sw P[39] temp 44℃
+  - sw P[40] temp 38℃
+2025-10-29 17:38:27 --> check2_sw_port_temp --> 检查射手端口[1-40]温度 --> succeed
+2025-10-29 17:38:27 --> check2_ca_temp --> 检查主节点天龙温度 --> start
+天龙温度:
+  - shca_0 temp 48°C
+  - shca_1 temp 50°C
+2025-10-29 17:38:28 --> check2_ca_temp --> 检查主节点天龙温度 --> succeed
+2025-10-29 17:38:28 --> check2_ca_raw_ber --> 检查主节点天龙原始误码率 --> start
+天龙原始误码率:
+  - shca_0 raw_ber 1.01E-06
+  - shca_1 raw_ber 3.55E-10
+2025-10-29 17:38:28 --> check2_ca_raw_ber --> 检查主节点天龙原始误码率 --> succeed
+2025-10-29 17:38:28 --> check2_ca_eff_ber --> 检查主节点天龙有效误码率 --> start
+天龙有效误码率:
+  - shca_0 eff_ber 15E-255
+  - shca_1 eff_ber 15E-255
+2025-10-29 17:38:28 --> check2_ca_eff_ber --> 检查主节点天龙有效误码率 --> succeed

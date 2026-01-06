@@ -1,0 +1,9 @@
+依赖环境检查.
+check env pass
+cmm连通性检查.
+ExecuteCmdError, ipmitool -I lanplus -U admin -P admin -H 172.17.108.211 sol info
+CmmLinkError, check cmm link failed
+kill opensm 进程.
+kill: 参数不够
+配置opensm.
+启动opensm.

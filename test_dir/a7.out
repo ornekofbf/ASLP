@@ -1,0 +1,1299 @@
+射手端口计数器:
+  - sw P[1] LinkDownedCounter -> 0
+  - sw P[1] PortRcvErrors -> 0
+  - sw P[1] PortXmitDiscards -> 0
+  - sw P[1] VL15Dropped -> 0
+  - sw P[1] QP1Dropped -> 0
+  - sw P[2] LinkDownedCounter -> 0
+  - sw P[2] PortRcvErrors -> 0
+  - sw P[2] PortXmitDiscards -> 0
+  - sw P[2] VL15Dropped -> 0
+  - sw P[2] QP1Dropped -> 0
+  - sw P[3] LinkDownedCounter -> 0
+  - sw P[3] PortRcvErrors -> 0
+  - sw P[3] PortXmitDiscards -> 0
+  - sw P[3] VL15Dropped -> 0
+  - sw P[3] QP1Dropped -> 0
+  - sw P[4] LinkDownedCounter -> 0
+  - sw P[4] PortRcvErrors -> 0
+  - sw P[4] PortXmitDiscards -> 0
+  - sw P[4] VL15Dropped -> 0
+  - sw P[4] QP1Dropped -> 0
+  - sw P[5] LinkDownedCounter -> 0
+  - sw P[5] PortRcvErrors -> 0
+  - sw P[5] PortXmitDiscards -> 0
+  - sw P[5] VL15Dropped -> 0
+  - sw P[5] QP1Dropped -> 0
+  - sw P[6] LinkDownedCounter -> 0
+  - sw P[6] PortRcvErrors -> 0
+  - sw P[6] PortXmitDiscards -> 0
+  - sw P[6] VL15Dropped -> 0
+  - sw P[6] QP1Dropped -> 0
+  - sw P[7] LinkDownedCounter -> 0
+  - sw P[7] PortRcvErrors -> 0
+  - sw P[7] PortXmitDiscards -> 0
+  - sw P[7] VL15Dropped -> 0
+  - sw P[7] QP1Dropped -> 0
+  - sw P[8] LinkDownedCounter -> 0
+  - sw P[8] PortRcvErrors -> 0
+  - sw P[8] PortXmitDiscards -> 0
+  - sw P[8] VL15Dropped -> 0
+  - sw P[8] QP1Dropped -> 0
+  - sw P[9] LinkDownedCounter -> 0
+  - sw P[9] PortRcvErrors -> 0
+  - sw P[9] PortXmitDiscards -> 0
+  - sw P[9] VL15Dropped -> 0
+  - sw P[9] QP1Dropped -> 0
+  - sw P[10] LinkDownedCounter -> 0
+  - sw P[10] PortRcvErrors -> 0
+  - sw P[10] PortXmitDiscards -> 0
+  - sw P[10] VL15Dropped -> 0
+  - sw P[10] QP1Dropped -> 0
+  - sw P[11] LinkDownedCounter -> 0
+  - sw P[11] PortRcvErrors -> 0
+  - sw P[11] PortXmitDiscards -> 0
+  - sw P[11] VL15Dropped -> 0
+  - sw P[11] QP1Dropped -> 0
+  - sw P[12] LinkDownedCounter -> 0
+  - sw P[12] PortRcvErrors -> 0
+  - sw P[12] PortXmitDiscards -> 0
+  - sw P[12] VL15Dropped -> 0
+  - sw P[12] QP1Dropped -> 0
+  - sw P[13] LinkDownedCounter -> 0
+  - sw P[13] PortRcvErrors -> 0
+  - sw P[13] PortXmitDiscards -> 0
+  - sw P[13] VL15Dropped -> 0
+  - sw P[13] QP1Dropped -> 0
+  - sw P[14] LinkDownedCounter -> 0
+  - sw P[14] PortRcvErrors -> 0
+  - sw P[14] PortXmitDiscards -> 0
+  - sw P[14] VL15Dropped -> 0
+  - sw P[14] QP1Dropped -> 0
+  - sw P[15] LinkDownedCounter -> 0
+  - sw P[15] PortRcvErrors -> 0
+  - sw P[15] PortXmitDiscards -> 0
+  - sw P[15] VL15Dropped -> 0
+  - sw P[15] QP1Dropped -> 0
+  - sw P[16] LinkDownedCounter -> 0
+  - sw P[16] PortRcvErrors -> 0
+  - sw P[16] PortXmitDiscards -> 0
+  - sw P[16] VL15Dropped -> 0
+  - sw P[16] QP1Dropped -> 0
+  - sw P[17] LinkDownedCounter -> 0
+  - sw P[17] PortRcvErrors -> 0
+  - sw P[17] PortXmitDiscards -> 0
+  - sw P[17] VL15Dropped -> 0
+  - sw P[17] QP1Dropped -> 0
+  - sw P[18] LinkDownedCounter -> 0
+  - sw P[18] PortRcvErrors -> 0
+  - sw P[18] PortXmitDiscards -> 0
+  - sw P[18] VL15Dropped -> 0
+  - sw P[18] QP1Dropped -> 0
+  - sw P[19] LinkDownedCounter -> 0
+  - sw P[19] PortRcvErrors -> 0
+  - sw P[19] PortXmitDiscards -> 0
+  - sw P[19] VL15Dropped -> 0
+  - sw P[19] QP1Dropped -> 0
+  - sw P[20] LinkDownedCounter -> 0
+  - sw P[20] PortRcvErrors -> 0
+  - sw P[20] PortXmitDiscards -> 0
+  - sw P[20] VL15Dropped -> 0
+  - sw P[20] QP1Dropped -> 0
+  - sw P[21] LinkDownedCounter -> 0
+  - sw P[21] PortRcvErrors -> 0
+  - sw P[21] PortXmitDiscards -> 0
+  - sw P[21] VL15Dropped -> 0
+  - sw P[21] QP1Dropped -> 0
+  - sw P[22] LinkDownedCounter -> 0
+  - sw P[22] PortRcvErrors -> 0
+  - sw P[22] PortXmitDiscards -> 0
+  - sw P[22] VL15Dropped -> 0
+  - sw P[22] QP1Dropped -> 0
+  - sw P[23] LinkDownedCounter -> 0
+  - sw P[23] PortRcvErrors -> 0
+  - sw P[23] PortXmitDiscards -> 0
+  - sw P[23] VL15Dropped -> 0
+  - sw P[23] QP1Dropped -> 0
+  - sw P[24] LinkDownedCounter -> 0
+  - sw P[24] PortRcvErrors -> 0
+  - sw P[24] PortXmitDiscards -> 0
+  - sw P[24] VL15Dropped -> 0
+  - sw P[24] QP1Dropped -> 0
+  - sw P[25] LinkDownedCounter -> 0
+  - sw P[25] PortRcvErrors -> 0
+  - sw P[25] PortXmitDiscards -> 0
+  - sw P[25] VL15Dropped -> 0
+  - sw P[25] QP1Dropped -> 0
+  - sw P[26] LinkDownedCounter -> 0
+  - sw P[26] PortRcvErrors -> 0
+  - sw P[26] PortXmitDiscards -> 0
+  - sw P[26] VL15Dropped -> 0
+  - sw P[26] QP1Dropped -> 0
+  - sw P[27] LinkDownedCounter -> 0
+  - sw P[27] PortRcvErrors -> 0
+  - sw P[27] PortXmitDiscards -> 0
+  - sw P[27] VL15Dropped -> 0
+  - sw P[27] QP1Dropped -> 0
+  - sw P[28] LinkDownedCounter -> 0
+  - sw P[28] PortRcvErrors -> 0
+  - sw P[28] PortXmitDiscards -> 0
+  - sw P[28] VL15Dropped -> 0
+  - sw P[28] QP1Dropped -> 0
+  - sw P[29] LinkDownedCounter -> 0
+  - sw P[29] PortRcvErrors -> 0
+  - sw P[29] PortXmitDiscards -> 0
+  - sw P[29] VL15Dropped -> 0
+  - sw P[29] QP1Dropped -> 0
+  - sw P[30] LinkDownedCounter -> 0
+  - sw P[30] PortRcvErrors -> 0
+  - sw P[30] PortXmitDiscards -> 0
+  - sw P[30] VL15Dropped -> 0
+  - sw P[30] QP1Dropped -> 0
+  - sw P[31] LinkDownedCounter -> 0
+  - sw P[31] PortRcvErrors -> 0
+  - sw P[31] PortXmitDiscards -> 0
+  - sw P[31] VL15Dropped -> 0
+  - sw P[31] QP1Dropped -> 0
+  - sw P[32] LinkDownedCounter -> 0
+  - sw P[32] PortRcvErrors -> 0
+  - sw P[32] PortXmitDiscards -> 0
+  - sw P[32] VL15Dropped -> 0
+  - sw P[32] QP1Dropped -> 0
+  - sw P[33] LinkDownedCounter -> 0
+  - sw P[33] PortRcvErrors -> 0
+  - sw P[33] PortXmitDiscards -> 0
+  - sw P[33] VL15Dropped -> 0
+  - sw P[33] QP1Dropped -> 0
+  - sw P[34] LinkDownedCounter -> 0
+  - sw P[34] PortRcvErrors -> 0
+  - sw P[34] PortXmitDiscards -> 0
+  - sw P[34] VL15Dropped -> 0
+  - sw P[34] QP1Dropped -> 0
+  - sw P[35] LinkDownedCounter -> 0
+  - sw P[35] PortRcvErrors -> 0
+  - sw P[35] PortXmitDiscards -> 0
+  - sw P[35] VL15Dropped -> 0
+  - sw P[35] QP1Dropped -> 0
+  - sw P[36] LinkDownedCounter -> 0
+  - sw P[36] PortRcvErrors -> 0
+  - sw P[36] PortXmitDiscards -> 0
+  - sw P[36] VL15Dropped -> 0
+  - sw P[36] QP1Dropped -> 0
+  - sw P[37] LinkDownedCounter -> 0
+  - sw P[37] PortRcvErrors -> 0
+  - sw P[37] PortXmitDiscards -> 0
+  - sw P[37] VL15Dropped -> 0
+  - sw P[37] QP1Dropped -> 0
+  - sw P[38] LinkDownedCounter -> 0
+  - sw P[38] PortRcvErrors -> 0
+  - sw P[38] PortXmitDiscards -> 0
+  - sw P[38] VL15Dropped -> 0
+  - sw P[38] QP1Dropped -> 0
+  - sw P[39] LinkDownedCounter -> 0
+  - sw P[39] PortRcvErrors -> 0
+  - sw P[39] PortXmitDiscards -> 0
+  - sw P[39] VL15Dropped -> 0
+  - sw P[39] QP1Dropped -> 0
+  - sw P[40] LinkDownedCounter -> 0
+  - sw P[40] PortRcvErrors -> 0
+  - sw P[40] PortXmitDiscards -> 0
+  - sw P[40] VL15Dropped -> 0
+  - sw P[40] QP1Dropped -> 0
+  - sw P[41] LinkDownedCounter -> 0
+  - sw P[41] PortRcvErrors -> 0
+  - sw P[41] PortXmitDiscards -> 0
+  - sw P[41] VL15Dropped -> 0
+  - sw P[41] QP1Dropped -> 0
+  - sw P[42] LinkDownedCounter -> 0
+  - sw P[42] PortRcvErrors -> 0
+  - sw P[42] PortXmitDiscards -> 0
+  - sw P[42] VL15Dropped -> 0
+  - sw P[42] QP1Dropped -> 0
+  - sw P[43] LinkDownedCounter -> 0
+  - sw P[43] PortRcvErrors -> 0
+  - sw P[43] PortXmitDiscards -> 0
+  - sw P[43] VL15Dropped -> 0
+  - sw P[43] QP1Dropped -> 0
+  - sw P[44] LinkDownedCounter -> 0
+  - sw P[44] PortRcvErrors -> 0
+  - sw P[44] PortXmitDiscards -> 0
+  - sw P[44] VL15Dropped -> 0
+  - sw P[44] QP1Dropped -> 0
+  - sw P[45] LinkDownedCounter -> 0
+  - sw P[45] PortRcvErrors -> 0
+  - sw P[45] PortXmitDiscards -> 0
+  - sw P[45] VL15Dropped -> 0
+  - sw P[45] QP1Dropped -> 0
+  - sw P[46] LinkDownedCounter -> 0
+  - sw P[46] PortRcvErrors -> 0
+  - sw P[46] PortXmitDiscards -> 0
+  - sw P[46] VL15Dropped -> 0
+  - sw P[46] QP1Dropped -> 0
+  - sw P[47] LinkDownedCounter -> 0
+  - sw P[47] PortRcvErrors -> 0
+  - sw P[47] PortXmitDiscards -> 0
+  - sw P[47] VL15Dropped -> 0
+  - sw P[47] QP1Dropped -> 0
+  - sw P[48] LinkDownedCounter -> 0
+  - sw P[48] PortRcvErrors -> 0
+  - sw P[48] PortXmitDiscards -> 0
+  - sw P[48] VL15Dropped -> 0
+  - sw P[48] QP1Dropped -> 0
+  - sw P[49] LinkDownedCounter -> 0
+  - sw P[49] PortRcvErrors -> 0
+  - sw P[49] PortXmitDiscards -> 0
+  - sw P[49] VL15Dropped -> 0
+  - sw P[49] QP1Dropped -> 0
+  - sw P[50] LinkDownedCounter -> 0
+  - sw P[50] PortRcvErrors -> 0
+  - sw P[50] PortXmitDiscards -> 0
+  - sw P[50] VL15Dropped -> 0
+  - sw P[50] QP1Dropped -> 0
+  - sw P[51] LinkDownedCounter -> 0
+  - sw P[51] PortRcvErrors -> 0
+  - sw P[51] PortXmitDiscards -> 0
+  - sw P[51] VL15Dropped -> 0
+  - sw P[51] QP1Dropped -> 0
+  - sw P[52] LinkDownedCounter -> 0
+  - sw P[52] PortRcvErrors -> 0
+  - sw P[52] PortXmitDiscards -> 0
+  - sw P[52] VL15Dropped -> 0
+  - sw P[52] QP1Dropped -> 0
+  - sw P[53] LinkDownedCounter -> 0
+  - sw P[53] PortRcvErrors -> 0
+  - sw P[53] PortXmitDiscards -> 0
+  - sw P[53] VL15Dropped -> 0
+  - sw P[53] QP1Dropped -> 0
+  - sw P[54] LinkDownedCounter -> 0
+  - sw P[54] PortRcvErrors -> 0
+  - sw P[54] PortXmitDiscards -> 0
+  - sw P[54] VL15Dropped -> 0
+  - sw P[54] QP1Dropped -> 0
+  - sw P[55] LinkDownedCounter -> 0
+  - sw P[55] PortRcvErrors -> 0
+  - sw P[55] PortXmitDiscards -> 0
+  - sw P[55] VL15Dropped -> 0
+  - sw P[55] QP1Dropped -> 0
+  - sw P[56] LinkDownedCounter -> 0
+  - sw P[56] PortRcvErrors -> 0
+  - sw P[56] PortXmitDiscards -> 0
+  - sw P[56] VL15Dropped -> 0
+  - sw P[56] QP1Dropped -> 0
+  - sw P[57] LinkDownedCounter -> 0
+  - sw P[57] PortRcvErrors -> 0
+  - sw P[57] PortXmitDiscards -> 0
+  - sw P[57] VL15Dropped -> 0
+  - sw P[57] QP1Dropped -> 0
+  - sw P[58] LinkDownedCounter -> 0
+  - sw P[58] PortRcvErrors -> 0
+  - sw P[58] PortXmitDiscards -> 0
+  - sw P[58] VL15Dropped -> 0
+  - sw P[58] QP1Dropped -> 0
+  - sw P[59] LinkDownedCounter -> 0
+  - sw P[59] PortRcvErrors -> 0
+  - sw P[59] PortXmitDiscards -> 0
+  - sw P[59] VL15Dropped -> 0
+  - sw P[59] QP1Dropped -> 0
+  - sw P[60] LinkDownedCounter -> 0
+  - sw P[60] PortRcvErrors -> 0
+  - sw P[60] PortXmitDiscards -> 0
+  - sw P[60] VL15Dropped -> 0
+  - sw P[60] QP1Dropped -> 0
+  - sw P[61] LinkDownedCounter -> 0
+  - sw P[61] PortRcvErrors -> 0
+  - sw P[61] PortXmitDiscards -> 0
+  - sw P[61] VL15Dropped -> 0
+  - sw P[61] QP1Dropped -> 0
+  - sw P[62] LinkDownedCounter -> 0
+  - sw P[62] PortRcvErrors -> 0
+  - sw P[62] PortXmitDiscards -> 0
+  - sw P[62] VL15Dropped -> 0
+  - sw P[62] QP1Dropped -> 0
+  - sw P[63] LinkDownedCounter -> 0
+  - sw P[63] PortRcvErrors -> 0
+  - sw P[63] PortXmitDiscards -> 0
+  - sw P[63] VL15Dropped -> 0
+  - sw P[63] QP1Dropped -> 0
+  - sw P[64] LinkDownedCounter -> 0
+  - sw P[64] PortRcvErrors -> 0
+  - sw P[64] PortXmitDiscards -> 0
+  - sw P[64] VL15Dropped -> 0
+  - sw P[64] QP1Dropped -> 0
+  - sw P[65] LinkDownedCounter -> 0
+  - sw P[65] PortRcvErrors -> 0
+  - sw P[65] PortXmitDiscards -> 0
+  - sw P[65] VL15Dropped -> 0
+  - sw P[65] QP1Dropped -> 0
+  - sw P[66] LinkDownedCounter -> 0
+  - sw P[66] PortRcvErrors -> 0
+  - sw P[66] PortXmitDiscards -> 0
+  - sw P[66] VL15Dropped -> 0
+  - sw P[66] QP1Dropped -> 0
+  - sw P[67] LinkDownedCounter -> 0
+  - sw P[67] PortRcvErrors -> 0
+  - sw P[67] PortXmitDiscards -> 0
+  - sw P[67] VL15Dropped -> 0
+  - sw P[67] QP1Dropped -> 0
+  - sw P[68] LinkDownedCounter -> 0
+  - sw P[68] PortRcvErrors -> 0
+  - sw P[68] PortXmitDiscards -> 0
+  - sw P[68] VL15Dropped -> 0
+  - sw P[68] QP1Dropped -> 0
+  - sw P[69] LinkDownedCounter -> 0
+  - sw P[69] PortRcvErrors -> 0
+  - sw P[69] PortXmitDiscards -> 0
+  - sw P[69] VL15Dropped -> 0
+  - sw P[69] QP1Dropped -> 0
+  - sw P[70] LinkDownedCounter -> 0
+  - sw P[70] PortRcvErrors -> 0
+  - sw P[70] PortXmitDiscards -> 0
+  - sw P[70] VL15Dropped -> 0
+  - sw P[70] QP1Dropped -> 0
+  - sw P[71] LinkDownedCounter -> 0
+  - sw P[71] PortRcvErrors -> 0
+  - sw P[71] PortXmitDiscards -> 0
+  - sw P[71] VL15Dropped -> 0
+  - sw P[71] QP1Dropped -> 0
+  - sw P[72] LinkDownedCounter -> 0
+  - sw P[72] PortRcvErrors -> 0
+  - sw P[72] PortXmitDiscards -> 0
+  - sw P[72] VL15Dropped -> 0
+  - sw P[72] QP1Dropped -> 0
+  - sw P[73] LinkDownedCounter -> 0
+  - sw P[73] PortRcvErrors -> 0
+  - sw P[73] PortXmitDiscards -> 0
+  - sw P[73] VL15Dropped -> 0
+  - sw P[73] QP1Dropped -> 0
+  - sw P[74] LinkDownedCounter -> 0
+  - sw P[74] PortRcvErrors -> 0
+  - sw P[74] PortXmitDiscards -> 0
+  - sw P[74] VL15Dropped -> 0
+  - sw P[74] QP1Dropped -> 0
+  - sw P[75] LinkDownedCounter -> 0
+  - sw P[75] PortRcvErrors -> 0
+  - sw P[75] PortXmitDiscards -> 0
+  - sw P[75] VL15Dropped -> 0
+  - sw P[75] QP1Dropped -> 0
+  - sw P[76] LinkDownedCounter -> 0
+  - sw P[76] PortRcvErrors -> 0
+  - sw P[76] PortXmitDiscards -> 0
+  - sw P[76] VL15Dropped -> 0
+  - sw P[76] QP1Dropped -> 0
+  - sw P[77] LinkDownedCounter -> 0
+  - sw P[77] PortRcvErrors -> 0
+  - sw P[77] PortXmitDiscards -> 0
+  - sw P[77] VL15Dropped -> 0
+  - sw P[77] QP1Dropped -> 0
+  - sw P[78] LinkDownedCounter -> 0
+  - sw P[78] PortRcvErrors -> 0
+  - sw P[78] PortXmitDiscards -> 0
+  - sw P[78] VL15Dropped -> 0
+  - sw P[78] QP1Dropped -> 0
+  - sw P[79] LinkDownedCounter -> 0
+  - sw P[79] PortRcvErrors -> 0
+  - sw P[79] PortXmitDiscards -> 0
+  - sw P[79] VL15Dropped -> 0
+  - sw P[79] QP1Dropped -> 0
+  - sw P[80] LinkDownedCounter -> 0
+  - sw P[80] PortRcvErrors -> 0
+  - sw P[80] PortXmitDiscards -> 0
+  - sw P[80] VL15Dropped -> 0
+  - sw P[80] QP1Dropped -> 0
+天龙shca_1计数器检查:
+  - 172.16.100.73_shca_1_LinkDownedCounter -> 0
+  - 172.16.100.73_shca_1_PortRcvErrors -> 0
+  - 172.16.100.73_shca_1_PortXmitDiscards -> 0
+  - 172.16.100.73_shca_1_VL15Dropped -> 0
+  - 172.16.100.73_shca_1_QP1Dropped -> 0
+  - 172.16.100.77_shca_1_LinkDownedCounter -> 0
+  - 172.16.100.77_shca_1_PortRcvErrors -> 0
+  - 172.16.100.77_shca_1_PortXmitDiscards -> 0
+  - 172.16.100.77_shca_1_VL15Dropped -> 0
+  - 172.16.100.77_shca_1_QP1Dropped -> 0
+  - 172.16.100.90_shca_1_LinkDownedCounter -> 0
+  - 172.16.100.90_shca_1_PortRcvErrors -> 0
+  - 172.16.100.90_shca_1_PortXmitDiscards -> 0
+  - 172.16.100.90_shca_1_VL15Dropped -> 0
+  - 172.16.100.90_shca_1_QP1Dropped -> 0
+  - 172.16.100.80_shca_1_LinkDownedCounter -> 0
+  - 172.16.100.80_shca_1_PortRcvErrors -> 0
+  - 172.16.100.80_shca_1_PortXmitDiscards -> 0
+  - 172.16.100.80_shca_1_VL15Dropped -> 0
+  - 172.16.100.80_shca_1_QP1Dropped -> 0
+  - 172.16.100.83_shca_1_LinkDownedCounter -> 0
+  - 172.16.100.83_shca_1_PortRcvErrors -> 0
+  - 172.16.100.83_shca_1_PortXmitDiscards -> 0
+  - 172.16.100.83_shca_1_VL15Dropped -> 0
+  - 172.16.100.83_shca_1_QP1Dropped -> 0
+  - 172.16.100.85_shca_1_LinkDownedCounter -> 0
+  - 172.16.100.85_shca_1_PortRcvErrors -> 0
+  - 172.16.100.85_shca_1_PortXmitDiscards -> 0
+  - 172.16.100.85_shca_1_VL15Dropped -> 0
+  - 172.16.100.85_shca_1_QP1Dropped -> 0
+  - 172.16.100.84_shca_1_LinkDownedCounter -> 0
+  - 172.16.100.84_shca_1_PortRcvErrors -> 0
+  - 172.16.100.84_shca_1_PortXmitDiscards -> 0
+  - 172.16.100.84_shca_1_VL15Dropped -> 0
+  - 172.16.100.84_shca_1_QP1Dropped -> 0
+天龙shca_2计数器检查:
+  - 172.16.100.73_shca_2_LinkDownedCounter -> 0
+  - 172.16.100.73_shca_2_PortRcvErrors -> 0
+  - 172.16.100.73_shca_2_PortXmitDiscards -> 0
+  - 172.16.100.73_shca_2_VL15Dropped -> 0
+  - 172.16.100.73_shca_2_QP1Dropped -> 0
+  - 172.16.100.77_shca_2_LinkDownedCounter -> 0
+  - 172.16.100.77_shca_2_PortRcvErrors -> 0
+  - 172.16.100.77_shca_2_PortXmitDiscards -> 0
+  - 172.16.100.77_shca_2_VL15Dropped -> 0
+  - 172.16.100.77_shca_2_QP1Dropped -> 0
+  - 172.16.100.80_shca_2_LinkDownedCounter -> 0
+  - 172.16.100.80_shca_2_PortRcvErrors -> 0
+  - 172.16.100.80_shca_2_PortXmitDiscards -> 0
+  - 172.16.100.80_shca_2_VL15Dropped -> 0
+  - 172.16.100.80_shca_2_QP1Dropped -> 0
+  - 172.16.100.90_shca_2_LinkDownedCounter -> 0
+  - 172.16.100.90_shca_2_PortRcvErrors -> 0
+  - 172.16.100.90_shca_2_PortXmitDiscards -> 0
+  - 172.16.100.90_shca_2_VL15Dropped -> 0
+  - 172.16.100.90_shca_2_QP1Dropped -> 0
+  - 172.16.100.83_shca_2_LinkDownedCounter -> 0
+  - 172.16.100.83_shca_2_PortRcvErrors -> 0
+  - 172.16.100.83_shca_2_PortXmitDiscards -> 0
+  - 172.16.100.83_shca_2_VL15Dropped -> 0
+  - 172.16.100.83_shca_2_QP1Dropped -> 0
+  - 172.16.100.85_shca_2_LinkDownedCounter -> 0
+  - 172.16.100.85_shca_2_PortRcvErrors -> 0
+  - 172.16.100.85_shca_2_PortXmitDiscards -> 0
+  - 172.16.100.85_shca_2_VL15Dropped -> 0
+  - 172.16.100.85_shca_2_QP1Dropped -> 0
+  - 172.16.100.84_shca_2_LinkDownedCounter -> 0
+  - 172.16.100.84_shca_2_PortRcvErrors -> 0
+  - 172.16.100.84_shca_2_PortXmitDiscards -> 0
+  - 172.16.100.84_shca_2_VL15Dropped -> 0
+  - 172.16.100.84_shca_2_QP1Dropped -> 0
+# OSU MPI All-to-All Personalized Exchange Latency Test v5.8
+# Size       Avg Latency(us)
+1                       8.52
+2                       7.19
+4                       7.21
+8                       7.20
+16                      7.18
+32                      7.22
+64                      7.28
+128                     9.00
+256                     9.01
+512                     9.17
+1024                    9.45
+2048                    9.81
+4096                   11.43
+8192                   14.23
+16384                  22.37
+32768                  35.89
+65536                  42.94
+131072                 64.23
+262144                117.31
+524288                342.51
+1048576               399.64
+[31mLatencyError, alltoall size(4) latency: 期望->43.04±30，实际->7.21[0m
+[31mLatencyError, alltoall size(8) latency: 期望->43.09±30，实际->7.2[0m
+[31mLatencyError, alltoall size(16) latency: 期望->43.3±30，实际->7.18[0m
+[31mLatencyError, alltoall size(32) latency: 期望->43.3±30，实际->7.22[0m
+[31mLatencyError, alltoall size(64) latency: 期望->44.03±30，实际->7.28[0m
+[31mLatencyError, alltoall size(128) latency: 期望->44.8±30，实际->9.0[0m
+[31mLatencyError, alltoall size(256) latency: 期望->46.21±30，实际->9.01[0m
+[31mLatencyError, alltoall size(16384) latency: 期望->75.08±30，实际->22.37[0m
+[31mLatencyError, alltoall size(32768) latency: 期望->89.56±30，实际->35.89[0m
+[31mLatencyError, alltoall size(65536) latency: 期望->102.96±30，实际->42.94[0m
+[31mLatencyError, alltoall size(131072) latency: 期望->187.42±30，实际->64.23[0m
+[31mLatencyError, alltoall size(262144) latency: 期望->361.96±30，实际->117.31[0m
+[31mLatencyError, alltoall size(524288) latency: 期望->689.81±30，实际->342.51[0m
+[31mLatencyError, alltoall size(1048576) latency: 期望->1266.63±30，实际->399.64[0m
+射手端口计数器:
+  - sw P[1] LinkDownedCounter -> 0
+  - sw P[1] PortRcvErrors -> 0
+  - sw P[1] PortXmitDiscards -> 0
+  - sw P[1] VL15Dropped -> 0
+  - sw P[1] QP1Dropped -> 0
+  - sw P[2] LinkDownedCounter -> 0
+  - sw P[2] PortRcvErrors -> 0
+  - sw P[2] PortXmitDiscards -> 0
+  - sw P[2] VL15Dropped -> 0
+  - sw P[2] QP1Dropped -> 0
+  - sw P[3] LinkDownedCounter -> 0
+  - sw P[3] PortRcvErrors -> 0
+  - sw P[3] PortXmitDiscards -> 0
+  - sw P[3] VL15Dropped -> 0
+  - sw P[3] QP1Dropped -> 0
+  - sw P[4] LinkDownedCounter -> 0
+  - sw P[4] PortRcvErrors -> 0
+  - sw P[4] PortXmitDiscards -> 0
+  - sw P[4] VL15Dropped -> 0
+  - sw P[4] QP1Dropped -> 0
+  - sw P[5] LinkDownedCounter -> 0
+  - sw P[5] PortRcvErrors -> 0
+  - sw P[5] PortXmitDiscards -> 0
+  - sw P[5] VL15Dropped -> 0
+  - sw P[5] QP1Dropped -> 0
+  - sw P[6] LinkDownedCounter -> 0
+  - sw P[6] PortRcvErrors -> 0
+  - sw P[6] PortXmitDiscards -> 0
+  - sw P[6] VL15Dropped -> 0
+  - sw P[6] QP1Dropped -> 0
+  - sw P[7] LinkDownedCounter -> 0
+  - sw P[7] PortRcvErrors -> 0
+  - sw P[7] PortXmitDiscards -> 0
+  - sw P[7] VL15Dropped -> 0
+  - sw P[7] QP1Dropped -> 0
+  - sw P[8] LinkDownedCounter -> 0
+  - sw P[8] PortRcvErrors -> 0
+  - sw P[8] PortXmitDiscards -> 0
+  - sw P[8] VL15Dropped -> 0
+  - sw P[8] QP1Dropped -> 0
+  - sw P[9] LinkDownedCounter -> 0
+  - sw P[9] PortRcvErrors -> 0
+  - sw P[9] PortXmitDiscards -> 0
+  - sw P[9] VL15Dropped -> 0
+  - sw P[9] QP1Dropped -> 0
+  - sw P[10] LinkDownedCounter -> 0
+  - sw P[10] PortRcvErrors -> 0
+  - sw P[10] PortXmitDiscards -> 0
+  - sw P[10] VL15Dropped -> 0
+  - sw P[10] QP1Dropped -> 0
+  - sw P[11] LinkDownedCounter -> 0
+  - sw P[11] PortRcvErrors -> 0
+  - sw P[11] PortXmitDiscards -> 0
+  - sw P[11] VL15Dropped -> 0
+  - sw P[11] QP1Dropped -> 0
+  - sw P[12] LinkDownedCounter -> 0
+  - sw P[12] PortRcvErrors -> 0
+  - sw P[12] PortXmitDiscards -> 0
+  - sw P[12] VL15Dropped -> 0
+  - sw P[12] QP1Dropped -> 0
+  - sw P[13] LinkDownedCounter -> 0
+  - sw P[13] PortRcvErrors -> 0
+  - sw P[13] PortXmitDiscards -> 0
+  - sw P[13] VL15Dropped -> 0
+  - sw P[13] QP1Dropped -> 0
+  - sw P[14] LinkDownedCounter -> 0
+  - sw P[14] PortRcvErrors -> 0
+  - sw P[14] PortXmitDiscards -> 0
+  - sw P[14] VL15Dropped -> 0
+  - sw P[14] QP1Dropped -> 0
+  - sw P[15] LinkDownedCounter -> 0
+  - sw P[15] PortRcvErrors -> 0
+  - sw P[15] PortXmitDiscards -> 0
+  - sw P[15] VL15Dropped -> 0
+  - sw P[15] QP1Dropped -> 0
+  - sw P[16] LinkDownedCounter -> 0
+  - sw P[16] PortRcvErrors -> 0
+  - sw P[16] PortXmitDiscards -> 0
+  - sw P[16] VL15Dropped -> 0
+  - sw P[16] QP1Dropped -> 0
+  - sw P[17] LinkDownedCounter -> 0
+  - sw P[17] PortRcvErrors -> 0
+  - sw P[17] PortXmitDiscards -> 0
+  - sw P[17] VL15Dropped -> 0
+  - sw P[17] QP1Dropped -> 0
+  - sw P[18] LinkDownedCounter -> 0
+  - sw P[18] PortRcvErrors -> 0
+  - sw P[18] PortXmitDiscards -> 0
+  - sw P[18] VL15Dropped -> 0
+  - sw P[18] QP1Dropped -> 0
+  - sw P[19] LinkDownedCounter -> 0
+  - sw P[19] PortRcvErrors -> 0
+  - sw P[19] PortXmitDiscards -> 0
+  - sw P[19] VL15Dropped -> 0
+  - sw P[19] QP1Dropped -> 0
+  - sw P[20] LinkDownedCounter -> 0
+  - sw P[20] PortRcvErrors -> 0
+  - sw P[20] PortXmitDiscards -> 0
+  - sw P[20] VL15Dropped -> 0
+  - sw P[20] QP1Dropped -> 0
+  - sw P[21] LinkDownedCounter -> 0
+  - sw P[21] PortRcvErrors -> 0
+  - sw P[21] PortXmitDiscards -> 0
+  - sw P[21] VL15Dropped -> 0
+  - sw P[21] QP1Dropped -> 0
+  - sw P[22] LinkDownedCounter -> 0
+  - sw P[22] PortRcvErrors -> 0
+  - sw P[22] PortXmitDiscards -> 0
+  - sw P[22] VL15Dropped -> 0
+  - sw P[22] QP1Dropped -> 0
+  - sw P[23] LinkDownedCounter -> 0
+  - sw P[23] PortRcvErrors -> 0
+  - sw P[23] PortXmitDiscards -> 0
+  - sw P[23] VL15Dropped -> 0
+  - sw P[23] QP1Dropped -> 0
+  - sw P[24] LinkDownedCounter -> 0
+  - sw P[24] PortRcvErrors -> 0
+  - sw P[24] PortXmitDiscards -> 0
+  - sw P[24] VL15Dropped -> 0
+  - sw P[24] QP1Dropped -> 0
+  - sw P[25] LinkDownedCounter -> 0
+  - sw P[25] PortRcvErrors -> 0
+  - sw P[25] PortXmitDiscards -> 0
+  - sw P[25] VL15Dropped -> 0
+  - sw P[25] QP1Dropped -> 0
+  - sw P[26] LinkDownedCounter -> 0
+  - sw P[26] PortRcvErrors -> 0
+  - sw P[26] PortXmitDiscards -> 0
+  - sw P[26] VL15Dropped -> 0
+  - sw P[26] QP1Dropped -> 0
+  - sw P[27] LinkDownedCounter -> 0
+  - sw P[27] PortRcvErrors -> 0
+  - sw P[27] PortXmitDiscards -> 0
+  - sw P[27] VL15Dropped -> 0
+  - sw P[27] QP1Dropped -> 0
+  - sw P[28] LinkDownedCounter -> 0
+  - sw P[28] PortRcvErrors -> 0
+  - sw P[28] PortXmitDiscards -> 0
+  - sw P[28] VL15Dropped -> 0
+  - sw P[28] QP1Dropped -> 0
+  - sw P[29] LinkDownedCounter -> 0
+  - sw P[29] PortRcvErrors -> 0
+  - sw P[29] PortXmitDiscards -> 0
+  - sw P[29] VL15Dropped -> 0
+  - sw P[29] QP1Dropped -> 0
+  - sw P[30] LinkDownedCounter -> 0
+  - sw P[30] PortRcvErrors -> 0
+  - sw P[30] PortXmitDiscards -> 0
+  - sw P[30] VL15Dropped -> 0
+  - sw P[30] QP1Dropped -> 0
+  - sw P[31] LinkDownedCounter -> 0
+  - sw P[31] PortRcvErrors -> 0
+  - sw P[31] PortXmitDiscards -> 0
+  - sw P[31] VL15Dropped -> 0
+  - sw P[31] QP1Dropped -> 0
+  - sw P[32] LinkDownedCounter -> 0
+  - sw P[32] PortRcvErrors -> 0
+  - sw P[32] PortXmitDiscards -> 0
+  - sw P[32] VL15Dropped -> 0
+  - sw P[32] QP1Dropped -> 0
+  - sw P[33] LinkDownedCounter -> 0
+  - sw P[33] PortRcvErrors -> 0
+  - sw P[33] PortXmitDiscards -> 0
+  - sw P[33] VL15Dropped -> 0
+  - sw P[33] QP1Dropped -> 0
+  - sw P[34] LinkDownedCounter -> 0
+  - sw P[34] PortRcvErrors -> 0
+  - sw P[34] PortXmitDiscards -> 0
+  - sw P[34] VL15Dropped -> 0
+  - sw P[34] QP1Dropped -> 0
+  - sw P[35] LinkDownedCounter -> 0
+  - sw P[35] PortRcvErrors -> 0
+  - sw P[35] PortXmitDiscards -> 0
+  - sw P[35] VL15Dropped -> 0
+  - sw P[35] QP1Dropped -> 0
+  - sw P[36] LinkDownedCounter -> 0
+  - sw P[36] PortRcvErrors -> 0
+  - sw P[36] PortXmitDiscards -> 0
+  - sw P[36] VL15Dropped -> 0
+  - sw P[36] QP1Dropped -> 0
+  - sw P[37] LinkDownedCounter -> 0
+  - sw P[37] PortRcvErrors -> 0
+  - sw P[37] PortXmitDiscards -> 0
+  - sw P[37] VL15Dropped -> 0
+  - sw P[37] QP1Dropped -> 0
+  - sw P[38] LinkDownedCounter -> 0
+  - sw P[38] PortRcvErrors -> 0
+  - sw P[38] PortXmitDiscards -> 0
+  - sw P[38] VL15Dropped -> 0
+  - sw P[38] QP1Dropped -> 0
+  - sw P[39] LinkDownedCounter -> 0
+  - sw P[39] PortRcvErrors -> 0
+  - sw P[39] PortXmitDiscards -> 0
+  - sw P[39] VL15Dropped -> 0
+  - sw P[39] QP1Dropped -> 0
+  - sw P[40] LinkDownedCounter -> 0
+  - sw P[40] PortRcvErrors -> 0
+  - sw P[40] PortXmitDiscards -> 0
+  - sw P[40] VL15Dropped -> 0
+  - sw P[40] QP1Dropped -> 0
+  - sw P[41] LinkDownedCounter -> 0
+  - sw P[41] PortRcvErrors -> 0
+  - sw P[41] PortXmitDiscards -> 0
+  - sw P[41] VL15Dropped -> 0
+  - sw P[41] QP1Dropped -> 0
+  - sw P[42] LinkDownedCounter -> 0
+  - sw P[42] PortRcvErrors -> 0
+  - sw P[42] PortXmitDiscards -> 0
+  - sw P[42] VL15Dropped -> 0
+  - sw P[42] QP1Dropped -> 0
+  - sw P[43] LinkDownedCounter -> 0
+  - sw P[43] PortRcvErrors -> 0
+  - sw P[43] PortXmitDiscards -> 0
+  - sw P[43] VL15Dropped -> 0
+  - sw P[43] QP1Dropped -> 0
+  - sw P[44] LinkDownedCounter -> 0
+  - sw P[44] PortRcvErrors -> 0
+  - sw P[44] PortXmitDiscards -> 0
+  - sw P[44] VL15Dropped -> 0
+  - sw P[44] QP1Dropped -> 0
+  - sw P[45] LinkDownedCounter -> 0
+  - sw P[45] PortRcvErrors -> 0
+  - sw P[45] PortXmitDiscards -> 0
+  - sw P[45] VL15Dropped -> 0
+  - sw P[45] QP1Dropped -> 0
+  - sw P[46] LinkDownedCounter -> 0
+  - sw P[46] PortRcvErrors -> 0
+  - sw P[46] PortXmitDiscards -> 0
+  - sw P[46] VL15Dropped -> 0
+  - sw P[46] QP1Dropped -> 0
+  - sw P[47] LinkDownedCounter -> 0
+  - sw P[47] PortRcvErrors -> 0
+  - sw P[47] PortXmitDiscards -> 0
+  - sw P[47] VL15Dropped -> 0
+  - sw P[47] QP1Dropped -> 0
+  - sw P[48] LinkDownedCounter -> 0
+  - sw P[48] PortRcvErrors -> 0
+  - sw P[48] PortXmitDiscards -> 0
+  - sw P[48] VL15Dropped -> 0
+  - sw P[48] QP1Dropped -> 0
+  - sw P[49] LinkDownedCounter -> 0
+  - sw P[49] PortRcvErrors -> 0
+  - sw P[49] PortXmitDiscards -> 0
+  - sw P[49] VL15Dropped -> 0
+  - sw P[49] QP1Dropped -> 0
+  - sw P[50] LinkDownedCounter -> 0
+  - sw P[50] PortRcvErrors -> 0
+  - sw P[50] PortXmitDiscards -> 0
+  - sw P[50] VL15Dropped -> 0
+  - sw P[50] QP1Dropped -> 0
+  - sw P[51] LinkDownedCounter -> 0
+  - sw P[51] PortRcvErrors -> 0
+  - sw P[51] PortXmitDiscards -> 0
+  - sw P[51] VL15Dropped -> 0
+  - sw P[51] QP1Dropped -> 0
+  - sw P[52] LinkDownedCounter -> 0
+  - sw P[52] PortRcvErrors -> 0
+  - sw P[52] PortXmitDiscards -> 0
+  - sw P[52] VL15Dropped -> 0
+  - sw P[52] QP1Dropped -> 0
+  - sw P[53] LinkDownedCounter -> 0
+  - sw P[53] PortRcvErrors -> 0
+  - sw P[53] PortXmitDiscards -> 0
+  - sw P[53] VL15Dropped -> 0
+  - sw P[53] QP1Dropped -> 0
+  - sw P[54] LinkDownedCounter -> 0
+  - sw P[54] PortRcvErrors -> 0
+  - sw P[54] PortXmitDiscards -> 0
+  - sw P[54] VL15Dropped -> 0
+  - sw P[54] QP1Dropped -> 0
+  - sw P[55] LinkDownedCounter -> 0
+  - sw P[55] PortRcvErrors -> 0
+  - sw P[55] PortXmitDiscards -> 0
+  - sw P[55] VL15Dropped -> 0
+  - sw P[55] QP1Dropped -> 0
+  - sw P[56] LinkDownedCounter -> 0
+  - sw P[56] PortRcvErrors -> 0
+  - sw P[56] PortXmitDiscards -> 0
+  - sw P[56] VL15Dropped -> 0
+  - sw P[56] QP1Dropped -> 0
+  - sw P[57] LinkDownedCounter -> 0
+  - sw P[57] PortRcvErrors -> 0
+  - sw P[57] PortXmitDiscards -> 0
+  - sw P[57] VL15Dropped -> 0
+  - sw P[57] QP1Dropped -> 0
+  - sw P[58] LinkDownedCounter -> 0
+  - sw P[58] PortRcvErrors -> 0
+  - sw P[58] PortXmitDiscards -> 0
+  - sw P[58] VL15Dropped -> 0
+  - sw P[58] QP1Dropped -> 0
+  - sw P[59] LinkDownedCounter -> 0
+  - sw P[59] PortRcvErrors -> 0
+  - sw P[59] PortXmitDiscards -> 0
+  - sw P[59] VL15Dropped -> 0
+  - sw P[59] QP1Dropped -> 0
+  - sw P[60] LinkDownedCounter -> 0
+  - sw P[60] PortRcvErrors -> 0
+  - sw P[60] PortXmitDiscards -> 0
+  - sw P[60] VL15Dropped -> 0
+  - sw P[60] QP1Dropped -> 0
+  - sw P[61] LinkDownedCounter -> 0
+  - sw P[61] PortRcvErrors -> 0
+  - sw P[61] PortXmitDiscards -> 0
+  - sw P[61] VL15Dropped -> 0
+  - sw P[61] QP1Dropped -> 0
+  - sw P[62] LinkDownedCounter -> 0
+  - sw P[62] PortRcvErrors -> 0
+  - sw P[62] PortXmitDiscards -> 0
+  - sw P[62] VL15Dropped -> 0
+  - sw P[62] QP1Dropped -> 0
+  - sw P[63] LinkDownedCounter -> 0
+  - sw P[63] PortRcvErrors -> 0
+  - sw P[63] PortXmitDiscards -> 0
+  - sw P[63] VL15Dropped -> 0
+  - sw P[63] QP1Dropped -> 0
+  - sw P[64] LinkDownedCounter -> 0
+  - sw P[64] PortRcvErrors -> 0
+  - sw P[64] PortXmitDiscards -> 0
+  - sw P[64] VL15Dropped -> 0
+  - sw P[64] QP1Dropped -> 0
+  - sw P[65] LinkDownedCounter -> 0
+  - sw P[65] PortRcvErrors -> 0
+  - sw P[65] PortXmitDiscards -> 0
+  - sw P[65] VL15Dropped -> 0
+  - sw P[65] QP1Dropped -> 0
+  - sw P[66] LinkDownedCounter -> 0
+  - sw P[66] PortRcvErrors -> 0
+  - sw P[66] PortXmitDiscards -> 0
+  - sw P[66] VL15Dropped -> 0
+  - sw P[66] QP1Dropped -> 0
+  - sw P[67] LinkDownedCounter -> 0
+  - sw P[67] PortRcvErrors -> 0
+  - sw P[67] PortXmitDiscards -> 0
+  - sw P[67] VL15Dropped -> 0
+  - sw P[67] QP1Dropped -> 0
+  - sw P[68] LinkDownedCounter -> 0
+  - sw P[68] PortRcvErrors -> 0
+  - sw P[68] PortXmitDiscards -> 0
+  - sw P[68] VL15Dropped -> 0
+  - sw P[68] QP1Dropped -> 0
+  - sw P[69] LinkDownedCounter -> 0
+  - sw P[69] PortRcvErrors -> 0
+  - sw P[69] PortXmitDiscards -> 0
+  - sw P[69] VL15Dropped -> 0
+  - sw P[69] QP1Dropped -> 0
+  - sw P[70] LinkDownedCounter -> 0
+  - sw P[70] PortRcvErrors -> 0
+  - sw P[70] PortXmitDiscards -> 0
+  - sw P[70] VL15Dropped -> 0
+  - sw P[70] QP1Dropped -> 0
+  - sw P[71] LinkDownedCounter -> 0
+  - sw P[71] PortRcvErrors -> 0
+  - sw P[71] PortXmitDiscards -> 0
+  - sw P[71] VL15Dropped -> 0
+  - sw P[71] QP1Dropped -> 0
+  - sw P[72] LinkDownedCounter -> 0
+  - sw P[72] PortRcvErrors -> 0
+  - sw P[72] PortXmitDiscards -> 0
+  - sw P[72] VL15Dropped -> 0
+  - sw P[72] QP1Dropped -> 0
+  - sw P[73] LinkDownedCounter -> 0
+  - sw P[73] PortRcvErrors -> 0
+  - sw P[73] PortXmitDiscards -> 0
+  - sw P[73] VL15Dropped -> 0
+  - sw P[73] QP1Dropped -> 0
+  - sw P[74] LinkDownedCounter -> 0
+  - sw P[74] PortRcvErrors -> 0
+  - sw P[74] PortXmitDiscards -> 0
+  - sw P[74] VL15Dropped -> 0
+  - sw P[74] QP1Dropped -> 0
+  - sw P[75] LinkDownedCounter -> 0
+  - sw P[75] PortRcvErrors -> 0
+  - sw P[75] PortXmitDiscards -> 0
+  - sw P[75] VL15Dropped -> 0
+  - sw P[75] QP1Dropped -> 0
+  - sw P[76] LinkDownedCounter -> 0
+  - sw P[76] PortRcvErrors -> 0
+  - sw P[76] PortXmitDiscards -> 0
+  - sw P[76] VL15Dropped -> 0
+  - sw P[76] QP1Dropped -> 0
+  - sw P[77] LinkDownedCounter -> 0
+  - sw P[77] PortRcvErrors -> 0
+  - sw P[77] PortXmitDiscards -> 0
+  - sw P[77] VL15Dropped -> 0
+  - sw P[77] QP1Dropped -> 0
+  - sw P[78] LinkDownedCounter -> 0
+  - sw P[78] PortRcvErrors -> 0
+  - sw P[78] PortXmitDiscards -> 0
+  - sw P[78] VL15Dropped -> 0
+  - sw P[78] QP1Dropped -> 0
+  - sw P[79] LinkDownedCounter -> 0
+  - sw P[79] PortRcvErrors -> 0
+  - sw P[79] PortXmitDiscards -> 0
+  - sw P[79] VL15Dropped -> 0
+  - sw P[79] QP1Dropped -> 0
+  - sw P[80] LinkDownedCounter -> 0
+  - sw P[80] PortRcvErrors -> 0
+  - sw P[80] PortXmitDiscards -> 0
+  - sw P[80] VL15Dropped -> 0
+  - sw P[80] QP1Dropped -> 0
+天龙shca_1计数器检查:
+  - 172.16.100.73_shca_1_LinkDownedCounter -> 0
+  - 172.16.100.73_shca_1_PortRcvErrors -> 0
+  - 172.16.100.73_shca_1_PortXmitDiscards -> 0
+  - 172.16.100.73_shca_1_VL15Dropped -> 0
+  - 172.16.100.73_shca_1_QP1Dropped -> 0
+  - 172.16.100.77_shca_1_LinkDownedCounter -> 0
+  - 172.16.100.77_shca_1_PortRcvErrors -> 0
+  - 172.16.100.77_shca_1_PortXmitDiscards -> 0
+  - 172.16.100.77_shca_1_VL15Dropped -> 0
+  - 172.16.100.77_shca_1_QP1Dropped -> 0
+  - 172.16.100.90_shca_1_LinkDownedCounter -> 0
+  - 172.16.100.90_shca_1_PortRcvErrors -> 0
+  - 172.16.100.90_shca_1_PortXmitDiscards -> 0
+  - 172.16.100.90_shca_1_VL15Dropped -> 0
+  - 172.16.100.90_shca_1_QP1Dropped -> 0
+  - 172.16.100.80_shca_1_LinkDownedCounter -> 0
+  - 172.16.100.80_shca_1_PortRcvErrors -> 0
+  - 172.16.100.80_shca_1_PortXmitDiscards -> 0
+  - 172.16.100.80_shca_1_VL15Dropped -> 0
+  - 172.16.100.80_shca_1_QP1Dropped -> 0
+  - 172.16.100.85_shca_1_LinkDownedCounter -> 0
+  - 172.16.100.85_shca_1_PortRcvErrors -> 0
+  - 172.16.100.85_shca_1_PortXmitDiscards -> 0
+  - 172.16.100.85_shca_1_VL15Dropped -> 0
+  - 172.16.100.85_shca_1_QP1Dropped -> 0
+  - 172.16.100.83_shca_1_LinkDownedCounter -> 0
+  - 172.16.100.83_shca_1_PortRcvErrors -> 0
+  - 172.16.100.83_shca_1_PortXmitDiscards -> 0
+  - 172.16.100.83_shca_1_VL15Dropped -> 0
+  - 172.16.100.83_shca_1_QP1Dropped -> 0
+  - 172.16.100.84_shca_1_LinkDownedCounter -> 0
+  - 172.16.100.84_shca_1_PortRcvErrors -> 0
+  - 172.16.100.84_shca_1_PortXmitDiscards -> 0
+  - 172.16.100.84_shca_1_VL15Dropped -> 0
+  - 172.16.100.84_shca_1_QP1Dropped -> 0
+天龙shca_2计数器检查:
+  - 172.16.100.73_shca_2_LinkDownedCounter -> 0
+  - 172.16.100.73_shca_2_PortRcvErrors -> 0
+  - 172.16.100.73_shca_2_PortXmitDiscards -> 0
+  - 172.16.100.73_shca_2_VL15Dropped -> 0
+  - 172.16.100.73_shca_2_QP1Dropped -> 0
+  - 172.16.100.77_shca_2_LinkDownedCounter -> 0
+  - 172.16.100.77_shca_2_PortRcvErrors -> 0
+  - 172.16.100.77_shca_2_PortXmitDiscards -> 0
+  - 172.16.100.77_shca_2_VL15Dropped -> 0
+  - 172.16.100.77_shca_2_QP1Dropped -> 0
+  - 172.16.100.90_shca_2_LinkDownedCounter -> 0
+  - 172.16.100.90_shca_2_PortRcvErrors -> 0
+  - 172.16.100.90_shca_2_PortXmitDiscards -> 0
+  - 172.16.100.90_shca_2_VL15Dropped -> 0
+  - 172.16.100.90_shca_2_QP1Dropped -> 0
+  - 172.16.100.80_shca_2_LinkDownedCounter -> 0
+  - 172.16.100.80_shca_2_PortRcvErrors -> 0
+  - 172.16.100.80_shca_2_PortXmitDiscards -> 0
+  - 172.16.100.80_shca_2_VL15Dropped -> 0
+  - 172.16.100.80_shca_2_QP1Dropped -> 0
+  - 172.16.100.83_shca_2_LinkDownedCounter -> 0
+  - 172.16.100.83_shca_2_PortRcvErrors -> 0
+  - 172.16.100.83_shca_2_PortXmitDiscards -> 0
+  - 172.16.100.83_shca_2_VL15Dropped -> 0
+  - 172.16.100.83_shca_2_QP1Dropped -> 0
+  - 172.16.100.85_shca_2_LinkDownedCounter -> 0
+  - 172.16.100.85_shca_2_PortRcvErrors -> 0
+  - 172.16.100.85_shca_2_PortXmitDiscards -> 0
+  - 172.16.100.85_shca_2_VL15Dropped -> 0
+  - 172.16.100.85_shca_2_QP1Dropped -> 0
+  - 172.16.100.84_shca_2_LinkDownedCounter -> 0
+  - 172.16.100.84_shca_2_PortRcvErrors -> 0
+  - 172.16.100.84_shca_2_PortXmitDiscards -> 0
+  - 172.16.100.84_shca_2_VL15Dropped -> 0
+  - 172.16.100.84_shca_2_QP1Dropped -> 0
+射手端口原始误码率:
+  - sw P[1] raw_ber 1.16E-08
+  - sw P[2] raw_ber 2.02E-08
+  - sw P[3] raw_ber 2.41E-08
+  - sw P[4] raw_ber 2.53E-08
+  - sw P[5] raw_ber 1.74E-08
+  - sw P[6] raw_ber 1.95E-07
+  - sw P[7] raw_ber 7.55E-06
+  - sw P[8] raw_ber 2.54E-07
+  - sw P[9] raw_ber 9.48E-08
+  - sw P[10] raw_ber 4.23E-07
+  - sw P[11] raw_ber 3.10E-07
+  - sw P[12] raw_ber 3.61E-07
+  - sw P[13] raw_ber 7.68E-08
+  - sw P[14] raw_ber 8.76E-08
+  - sw P[15] raw_ber 2.95E-07
+  - sw P[16] raw_ber 2.03E-07
+  - sw P[17] raw_ber NAN
+[31mSwRawBerError, check sw raw_ber, P[17] raw_ber: 期望->小于0.01，实际->NAN, failed[0m
+  - sw P[18] raw_ber NAN
+[31mSwRawBerError, check sw raw_ber, P[18] raw_ber: 期望->小于0.01，实际->NAN, failed[0m
+  - sw P[19] raw_ber NAN
+[31mSwRawBerError, check sw raw_ber, P[19] raw_ber: 期望->小于0.01，实际->NAN, failed[0m
+  - sw P[20] raw_ber NAN
+[31mSwRawBerError, check sw raw_ber, P[20] raw_ber: 期望->小于0.01，实际->NAN, failed[0m
+  - sw P[21] raw_ber NAN
+[31mSwRawBerError, check sw raw_ber, P[21] raw_ber: 期望->小于0.01，实际->NAN, failed[0m
+  - sw P[22] raw_ber NAN
+[31mSwRawBerError, check sw raw_ber, P[22] raw_ber: 期望->小于0.01，实际->NAN, failed[0m
+  - sw P[23] raw_ber NAN
+[31mSwRawBerError, check sw raw_ber, P[23] raw_ber: 期望->小于0.01，实际->NAN, failed[0m
+  - sw P[24] raw_ber NAN
+[31mSwRawBerError, check sw raw_ber, P[24] raw_ber: 期望->小于0.01，实际->NAN, failed[0m
+  - sw P[25] raw_ber 2.05E-08
+  - sw P[26] raw_ber 2.85E-08
+  - sw P[27] raw_ber 4.64E-08
+  - sw P[28] raw_ber 1.90E-08
+  - sw P[29] raw_ber 5.12E-09
+  - sw P[30] raw_ber 5.52E-09
+  - sw P[31] raw_ber 3.78E-09
+  - sw P[32] raw_ber 3.09E-09
+  - sw P[33] raw_ber 4.46E-09
+  - sw P[34] raw_ber 4.34E-09
+  - sw P[35] raw_ber 5.11E-09
+  - sw P[36] raw_ber 6.65E-09
+  - sw P[37] raw_ber 9.59E-09
+  - sw P[38] raw_ber 4.44E-09
+  - sw P[39] raw_ber 1.84E-08
+  - sw P[40] raw_ber 9.26E-08
+  - sw P[41] raw_ber 1.40E-08
+  - sw P[42] raw_ber 1.80E-07
+  - sw P[43] raw_ber 1.78E-07
+  - sw P[44] raw_ber 1.94E-06
+  - sw P[45] raw_ber 1.74E-07
+  - sw P[46] raw_ber 2.86E-07
+  - sw P[47] raw_ber 3.03E-08
+  - sw P[48] raw_ber 2.82E-08
+  - sw P[49] raw_ber 2.37E-07
+  - sw P[50] raw_ber 2.04E-07
+  - sw P[51] raw_ber 5.25E-08
+  - sw P[52] raw_ber 3.86E-07
+  - sw P[53] raw_ber 4.68E-07
+  - sw P[54] raw_ber 8.77E-07
+  - sw P[55] raw_ber 2.20E-08
+  - sw P[56] raw_ber 1.92E-08
+  - sw P[57] raw_ber 1.14E-08
+  - sw P[58] raw_ber 1.52E-07
+  - sw P[59] raw_ber 3.32E-08
+  - sw P[60] raw_ber 5.43E-08
+  - sw P[61] raw_ber 5.12E-08
+  - sw P[62] raw_ber 3.17E-08
+  - sw P[63] raw_ber 5.12E-07
+  - sw P[64] raw_ber 4.63E-07
+  - sw P[65] raw_ber 3.89E-08
+  - sw P[66] raw_ber 3.67E-07
+  - sw P[67] raw_ber 1.11E-07
+  - sw P[68] raw_ber 3.85E-08
+  - sw P[69] raw_ber 7.22E-08
+  - sw P[70] raw_ber 1.42E-07
+  - sw P[71] raw_ber 5.05E-08
+  - sw P[72] raw_ber 1.99E-07
+  - sw P[73] raw_ber 1.12E-08
+  - sw P[74] raw_ber 3.30E-08
+  - sw P[75] raw_ber 6.54E-06
+  - sw P[76] raw_ber 2.96E-07
+  - sw P[77] raw_ber 4.88E-07
+  - sw P[78] raw_ber 5.73E-07
+  - sw P[79] raw_ber 3.21E-08
+  - sw P[80] raw_ber 4.02E-07
+射手端口有效误码率:
+  - sw P[1] eff_ber 15E-255
+  - sw P[2] eff_ber 15E-255
+  - sw P[3] eff_ber 15E-255
+  - sw P[4] eff_ber 15E-255
+  - sw P[5] eff_ber 15E-255
+  - sw P[6] eff_ber 15E-255
+  - sw P[7] eff_ber 15E-255
+  - sw P[8] eff_ber 15E-255
+  - sw P[9] eff_ber 15E-255
+  - sw P[10] eff_ber 15E-255
+  - sw P[11] eff_ber 15E-255
+  - sw P[12] eff_ber 15E-255
+  - sw P[13] eff_ber 15E-255
+  - sw P[14] eff_ber 15E-255
+  - sw P[15] eff_ber 15E-255
+  - sw P[16] eff_ber 15E-255
+  - sw P[17] eff_ber NAN
+[31mSwEffBerError, check sw eff_ber, P[17] eff_ber: 期望->小于1e-14，实际->NAN, failed[0m
+  - sw P[18] eff_ber NAN
+[31mSwEffBerError, check sw eff_ber, P[18] eff_ber: 期望->小于1e-14，实际->NAN, failed[0m
+  - sw P[19] eff_ber NAN
+[31mSwEffBerError, check sw eff_ber, P[19] eff_ber: 期望->小于1e-14，实际->NAN, failed[0m
+  - sw P[20] eff_ber NAN
+[31mSwEffBerError, check sw eff_ber, P[20] eff_ber: 期望->小于1e-14，实际->NAN, failed[0m
+  - sw P[21] eff_ber NAN
+[31mSwEffBerError, check sw eff_ber, P[21] eff_ber: 期望->小于1e-14，实际->NAN, failed[0m
+  - sw P[22] eff_ber NAN
+[31mSwEffBerError, check sw eff_ber, P[22] eff_ber: 期望->小于1e-14，实际->NAN, failed[0m
+  - sw P[23] eff_ber NAN
+[31mSwEffBerError, check sw eff_ber, P[23] eff_ber: 期望->小于1e-14，实际->NAN, failed[0m
+  - sw P[24] eff_ber NAN
+[31mSwEffBerError, check sw eff_ber, P[24] eff_ber: 期望->小于1e-14，实际->NAN, failed[0m
+  - sw P[25] eff_ber 15E-255
+  - sw P[26] eff_ber 15E-255
+  - sw P[27] eff_ber 15E-255
+  - sw P[28] eff_ber 15E-255
+  - sw P[29] eff_ber 15E-255
+  - sw P[30] eff_ber 15E-255
+  - sw P[31] eff_ber 15E-255
+  - sw P[32] eff_ber 15E-255
+  - sw P[33] eff_ber 15E-255
+  - sw P[34] eff_ber 15E-255
+  - sw P[35] eff_ber 15E-255
+  - sw P[36] eff_ber 15E-255
+  - sw P[37] eff_ber 15E-255
+  - sw P[38] eff_ber 15E-255
+  - sw P[39] eff_ber 15E-255
+  - sw P[40] eff_ber 15E-255
+  - sw P[41] eff_ber 15E-255
+  - sw P[42] eff_ber 15E-255
+  - sw P[43] eff_ber 15E-255
+  - sw P[44] eff_ber 15E-255
+  - sw P[45] eff_ber 15E-255
+  - sw P[46] eff_ber 15E-255
+  - sw P[47] eff_ber 15E-255
+  - sw P[48] eff_ber 15E-255
+  - sw P[49] eff_ber 15E-255
+  - sw P[50] eff_ber 15E-255
+  - sw P[51] eff_ber 15E-255
+  - sw P[52] eff_ber 15E-255
+  - sw P[53] eff_ber 15E-255
+  - sw P[54] eff_ber 15E-255
+  - sw P[55] eff_ber 15E-255
+  - sw P[56] eff_ber 15E-255
+  - sw P[57] eff_ber 15E-255
+  - sw P[58] eff_ber 15E-255
+  - sw P[59] eff_ber 15E-255
+  - sw P[60] eff_ber 15E-255
+  - sw P[61] eff_ber 15E-255
+  - sw P[62] eff_ber 15E-255
+  - sw P[63] eff_ber 15E-255
+  - sw P[64] eff_ber 15E-255
+  - sw P[65] eff_ber 15E-255
+  - sw P[66] eff_ber 15E-255
+  - sw P[67] eff_ber 15E-255
+  - sw P[68] eff_ber 15E-255
+  - sw P[69] eff_ber 15E-255
+  - sw P[70] eff_ber 15E-255
+  - sw P[71] eff_ber 15E-255
+  - sw P[72] eff_ber 15E-255
+  - sw P[73] eff_ber 15E-255
+  - sw P[74] eff_ber 15E-255
+  - sw P[75] eff_ber 15E-255
+  - sw P[76] eff_ber 15E-255
+  - sw P[77] eff_ber 15E-255
+  - sw P[78] eff_ber 15E-255
+  - sw P[79] eff_ber 15E-255
+  - sw P[80] eff_ber 15E-255
+线缆温度:
+  - sw P[1] cable_temp 40.559
+  - sw P[2] cable_temp 40.559
+  - sw P[3] cable_temp 39.695
+  - sw P[4] cable_temp 39.695
+  - sw P[5] cable_temp 39.805
+  - sw P[6] cable_temp 39.805
+  - sw P[7] cable_temp 35.027
+  - sw P[8] cable_temp 35.027
+  - sw P[9] cable_temp 36.543
+  - sw P[10] cable_temp 36.543
+  - sw P[11] cable_temp 40.352
+  - sw P[12] cable_temp 40.352
+  - sw P[13] cable_temp 38.727
+  - sw P[14] cable_temp 38.727
+  - sw P[15] cable_temp 36.551
+  - sw P[16] cable_temp 36.551
+  - sw P[17] cable_temp 
+[31mSwCableTempError, check sw cable_temp, P[17] cable_temp: 期望->小于60，实际->, failed[0m
+  - sw P[18] cable_temp 
+[31mSwCableTempError, check sw cable_temp, P[18] cable_temp: 期望->小于60，实际->, failed[0m
+  - sw P[19] cable_temp 
+[31mSwCableTempError, check sw cable_temp, P[19] cable_temp: 期望->小于60，实际->, failed[0m
+  - sw P[20] cable_temp 
+[31mSwCableTempError, check sw cable_temp, P[20] cable_temp: 期望->小于60，实际->, failed[0m
+  - sw P[21] cable_temp 
+[31mSwCableTempError, check sw cable_temp, P[21] cable_temp: 期望->小于60，实际->, failed[0m
+  - sw P[22] cable_temp 
+[31mSwCableTempError, check sw cable_temp, P[22] cable_temp: 期望->小于60，实际->, failed[0m
+  - sw P[23] cable_temp 
+[31mSwCableTempError, check sw cable_temp, P[23] cable_temp: 期望->小于60，实际->, failed[0m
+  - sw P[24] cable_temp 
+[31mSwCableTempError, check sw cable_temp, P[24] cable_temp: 期望->小于60，实际->, failed[0m
+  - sw P[25] cable_temp 35.223
+  - sw P[26] cable_temp 35.223
+  - sw P[27] cable_temp 39.992
+  - sw P[28] cable_temp 39.992
+  - sw P[29] cable_temp 38.859
+  - sw P[30] cable_temp 38.859
+  - sw P[31] cable_temp 41.891
+  - sw P[32] cable_temp 41.891
+  - sw P[33] cable_temp 41.359
+  - sw P[34] cable_temp 41.359
+  - sw P[35] cable_temp 34.562
+  - sw P[36] cable_temp 34.562
+  - sw P[37] cable_temp 37.609
+  - sw P[38] cable_temp 37.609
+  - sw P[39] cable_temp 36.617
+  - sw P[40] cable_temp 36.617
+交换模块温度:
+  - sw P[1] temp 39℃
+  - sw P[2] temp 38℃
+  - sw P[3] temp 38℃
+  - sw P[4] temp 42℃
+  - sw P[5] temp 37℃
+  - sw P[6] temp 38℃
+  - sw P[7] temp 42℃
+  - sw P[8] temp 44℃
+  - sw P[9] temp 42℃
+  - sw P[10] temp 43℃
+  - sw P[11] temp 42℃
+  - sw P[12] temp 41℃
+  - sw P[13] temp 42℃
+  - sw P[14] temp 39℃
+  - sw P[15] temp 39℃
+  - sw P[16] temp 41℃
+  - sw P[17] temp 41℃
+  - sw P[18] temp 40℃
+  - sw P[19] temp 40℃
+  - sw P[20] temp 42℃
+  - sw P[21] temp 41℃
+  - sw P[22] temp 36℃
+  - sw P[23] temp 29℃
+  - sw P[24] temp 32℃
+  - sw P[25] temp 30℃
+  - sw P[26] temp 39℃
+  - sw P[27] temp 38℃
+  - sw P[28] temp 33℃
+  - sw P[29] temp 39℃
+  - sw P[30] temp 45℃
+  - sw P[31] temp 45℃
+  - sw P[32] temp 44℃
+  - sw P[33] temp 46℃
+  - sw P[34] temp 48℃
+  - sw P[35] temp 44℃
+  - sw P[36] temp 39℃
+  - sw P[37] temp 43℃
+  - sw P[38] temp 42℃
+  - sw P[39] temp 48℃
+  - sw P[40] temp 45℃
+天龙shca_1温度检查:
+  - 172.16.100.73_shca_1_temp -> 46°C
+  - 172.16.100.77_shca_1_temp -> 46°C
+  - 172.16.100.80_shca_1_temp -> 46°C
+  - 172.16.100.83_shca_1_temp -> 41°C
+  - 172.16.100.90_shca_1_temp -> 45°C
+  - 172.16.100.85_shca_1_temp -> 47°C
+  - 172.16.100.84_shca_1_temp -> 47°C
+天龙shca_2温度检查:
+  - 172.16.100.73_shca_2_temp -> 47°C
+  - 172.16.100.77_shca_2_temp -> 47°C
+  - 172.16.100.90_shca_2_temp -> 47°C
+  - 172.16.100.80_shca_2_temp -> 47°C
+  - 172.16.100.83_shca_2_temp -> 45°C
+  - 172.16.100.85_shca_2_temp -> 46°C
+  - 172.16.100.84_shca_2_temp -> 46°C
+天龙shca_1原始误码率检查:
+  - 172.16.100.73_shca_1_raw_ber 1.45E-08
+  - 172.16.100.77_shca_1_raw_ber 1.84E-08
+  - 172.16.100.80_shca_1_raw_ber 1.72E-09
+  - 172.16.100.90_shca_1_raw_ber 3.83E-10
+  - 172.16.100.83_shca_1_raw_ber 7.94E-09
+  - 172.16.100.85_shca_1_raw_ber 8.19E-08
+  - 172.16.100.84_shca_1_raw_ber 1.67E-10
+天龙shca_2原始误码率检查:
+  - 172.16.100.73_shca_2_raw_ber 1.96E-09
+  - 172.16.100.77_shca_2_raw_ber 7.45E-09
+  - 172.16.100.90_shca_2_raw_ber 9.07E-08
+  - 172.16.100.83_shca_2_raw_ber 1.65E-07
+  - 172.16.100.80_shca_2_raw_ber 7.18E-08
+  - 172.16.100.85_shca_2_raw_ber 1.68E-08
+  - 172.16.100.84_shca_2_raw_ber 1.86E-09
+天龙shca_1有效误码率检查:
+  - 172.16.100.73_shca_1_eff_ber 15E-255
+  - 172.16.100.77_shca_1_eff_ber 15E-255
+  - 172.16.100.90_shca_1_eff_ber 15E-255
+  - 172.16.100.80_shca_1_eff_ber 15E-255
+  - 172.16.100.83_shca_1_eff_ber 15E-255
+  - 172.16.100.85_shca_1_eff_ber 15E-255
+  - 172.16.100.84_shca_1_eff_ber 15E-255
+天龙shca_2有效误码率检查:
+  - 172.16.100.73_shca_2_eff_ber 15E-255
+  - 172.16.100.77_shca_2_eff_ber 15E-255
+  - 172.16.100.90_shca_2_eff_ber 15E-255
+  - 172.16.100.80_shca_2_eff_ber 15E-255
+  - 172.16.100.83_shca_2_eff_ber 15E-255
+  - 172.16.100.85_shca_2_eff_ber 15E-255
+  - 172.16.100.84_shca_2_eff_ber 15E-255

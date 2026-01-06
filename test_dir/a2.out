@@ -1,0 +1,15 @@
+fwinfo:
+  - MACAddress: 40:92:49:1d:87:dd
+  - chip_sn: 0000000000000000
+  - fwVersion: 0.9.3.14
+  - guid: 0xe508e8611a499710
+  - chip_id: 0Z0030200013
+  - board_sn: 2400438460000008
+  - leftIBPTBoard_sn: 2400435430000003
+  - rightIBPTBoard_sn: 2400435430000016
+  - board_port_cpld: 1.4
+  - board_power_cpld: 1.8
+  - left_port_cpld: 0.2
+  - left_power_cpld: 1.4
+  - right_port_cpld: 0.2
+  - right_power_cpld: 1.4

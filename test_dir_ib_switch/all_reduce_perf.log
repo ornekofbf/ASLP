@@ -1,0 +1,3825 @@
+
+[508]High Speed Network IB All Reduce Perf Test   
+20251028
+Begin at 2025-11-26 13:08:22
+
+start to download --> vhsn.cfg
+download completed. file: vhsn.cfg
+start to download --> test_sheshou_508.py
+download completed. file: test_sheshou_508.py
+[-PREINIT-]: download /tmp/dats_package/508_high_speed_network_ib_all_reduce_perf_test/test_sheshou_508.py success
+start to download --> cmms.cfg
+download completed. file: cmms.cfg
+[-PREINIT-]: download /tmp/dats_package/508_high_speed_network_ib_all_reduce_perf_test/cmms.cfg success
+start to download --> gv_ib_switch_parser.py
+download completed. file: gv_ib_switch_parser.py
+[-PREINIT-]: download /tmp/dats_package/508_high_speed_network_ib_all_reduce_perf_test/gv_ib_switch_parser.py success
+[-PREINIT-]: skip ssh-copy-id 172.17.104.214
+[-PREINIT-]: skip ssh-copy-id 172.16.104.71
+[-PREINIT-]: ssh-copy-id root@172.16.104.72
+[-PREINIT-]: ssh-copy-id root@172.16.104.73
+[-PREINIT-]: ssh-copy-id root@172.16.104.74
+[-PREINIT-]: ssh-copy-id root@172.16.104.75
+[-PREINIT-]: ssh-copy-id root@172.16.104.76
+[-PREINIT-]: ssh-copy-id root@172.16.104.77
+[-PREINIT-]: ssh-copy-id root@172.16.104.78
+[-PREINIT-]: ssh-copy-id root@172.16.104.79
+[-PREINIT-]: ssh-copy-id root@172.16.104.80
+[-PREINIT-]: ssh-copy-id root@172.16.104.81
+[-PREINIT-]: ssh-copy-id root@172.16.104.82
+[-PREINIT-]: ssh-copy-id root@172.16.104.83
+[-PREINIT-]: ssh-copy-id root@172.16.104.84
+[-PREINIT-]: ssh-copy-id root@172.16.104.85
+[-PREINIT-]: ssh-copy-id root@172.16.104.86
+[-PREINIT-]: ssh-copy-id root@172.16.104.87
+[-PREINIT-]: ssh-copy-id root@172.16.104.88
+[-PREINIT-]: ssh-copy-id root@172.16.104.89
+[-PREINIT-]: ssh-copy-id root@172.16.104.90
+[-PRETEST-]: module load app/python/3.10.16
+-----------------------------------------------
+[CHECK]:  - high_speed_network_ib_all_reduce_perf_test -
+-----------------------------------------------
+[-TEST-][FAILED]: FRU(ID 38) not exist
+[-TEST-]: get ib switch loction: 2
+python -u /tmp/dats_package/508_high_speed_network_ib_all_reduce_perf_test/test_sheshou_508.py -f /tmp/dats_package/508_high_speed_network_ib_all_reduce_perf_test/iplist.cfg -s 8 -n 6102216807828646 -l 2 >/tmp/dats_package/508_high_speed_network_ib_all_reduce_perf_test/high_speed_network_ib_all_reduce_perf_test_sims_exec_20251126130855.log 2>&1
+使用天龙：
+  - shca_0 numa1
+  - shca_1 numa4
+2025-11-26 13:08:56 --> kill_opensm --> kill opensm --> start
+2025-11-26 13:08:56 --> kill_opensm --> kill opensm --> succeed
+2025-11-26 13:08:56 --> start_opensm --> 启动opensm --> start
+status:
+------
+    code = 0
+    msg  = success.
+-------------------------------------------------
+Config file is `/etc/opensm/opensm.conf`:
+ Reading Cached Option File: /etc/opensm/opensm.conf
+ Loading Cached Option:guid = 0xe508e8611a64f41b
+ Loading Cached Option:max_op_vls = 2
+ Loading Cached Option:sm_priority = 15
+ Loading Cached Option:max_wire_smps = 32
+ Loading Cached Option:max_wire_smps2 = 32
+ Loading Cached Option:transaction_timeout = 5000
+ Loading Cached Option:long_transaction_timeout = 5000
+ Loading Cached Option:log_flags = 67
+ Loading Cached Option:force_log_flush = TRUE
+ Loading Cached Option:qos = TRUE
+ Loading Cached Option:qos_sl2vl = 1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+ Warning: Cached Option qos_sl2vl: < 16 VLs listed
+Command Line Arguments:
+ Transaction timeout = 100000
+ Daemon mode
+ Log File: /var/log/opensm_0xe508e8611a64f41b.log
+-------------------------------------------------
+ Invalid Cached Option Value: long_transaction_timeout = 5000, Using transaction_timeout: 100000
+ Warning: Cached Option qos_sl2vl: < 16 VLs listed
+
+Output = /debug/pcs/port1-80 clear fec
+Version     = 2025-11-10 16:55:51
+System Time = 2025-11-26 13:09:11
+Status      = Success
+Description = None
+
+status:
+------
+    code = 0
+    msg  = success.
+2025-11-26 13:09:17 --> start_opensm --> 启动opensm --> succeed
+2025-11-26 13:09:17 --> set_pcie --> 设置PCIE --> start
+2025-11-26 13:09:19 --> set_pcie --> 设置PCIE --> succeed
+2025-11-26 13:09:19 --> check_sw_ce_max_lane --> 检查射手端口每条lan的ce max --> start
+射手端口每条lan的ce_max:
+  - sw P[1] ce_max_lane0 2
+  - sw P[1] ce_max_lane1 4
+  - sw P[1] ce_max_lane2 2
+  - sw P[1] ce_max_lane3 4
+  - sw P[2] ce_max_lane0 2
+  - sw P[2] ce_max_lane1 2
+  - sw P[2] ce_max_lane2 6
+  - sw P[2] ce_max_lane3 6
+  - sw P[3] ce_max_lane0 2
+  - sw P[3] ce_max_lane1 2
+  - sw P[3] ce_max_lane2 2
+  - sw P[3] ce_max_lane3 2
+  - sw P[4] ce_max_lane0 2
+  - sw P[4] ce_max_lane1 2
+  - sw P[4] ce_max_lane2 4
+  - sw P[4] ce_max_lane3 4
+  - sw P[5] ce_max_lane0 2
+  - sw P[5] ce_max_lane1 2
+  - sw P[5] ce_max_lane2 2
+  - sw P[5] ce_max_lane3 2
+  - sw P[6] ce_max_lane0 2
+  - sw P[6] ce_max_lane1 2
+  - sw P[6] ce_max_lane2 4
+  - sw P[6] ce_max_lane3 4
+  - sw P[7] ce_max_lane0 2
+  - sw P[7] ce_max_lane1 3
+  - sw P[7] ce_max_lane2 3
+  - sw P[7] ce_max_lane3 2
+  - sw P[8] ce_max_lane0 2
+  - sw P[8] ce_max_lane1 2
+  - sw P[8] ce_max_lane2 2
+  - sw P[8] ce_max_lane3 4
+  - sw P[9] ce_max_lane0 2
+  - sw P[9] ce_max_lane1 4
+  - sw P[9] ce_max_lane2 2
+  - sw P[9] ce_max_lane3 2
+  - sw P[10] ce_max_lane0 2
+  - sw P[10] ce_max_lane1 2
+  - sw P[10] ce_max_lane2 3
+  - sw P[10] ce_max_lane3 2
+  - sw P[11] ce_max_lane0 2
+  - sw P[11] ce_max_lane1 4
+  - sw P[11] ce_max_lane2 2
+  - sw P[11] ce_max_lane3 2
+  - sw P[12] ce_max_lane0 2
+  - sw P[12] ce_max_lane1 2
+  - sw P[12] ce_max_lane2 6
+  - sw P[12] ce_max_lane3 4
+  - sw P[13] ce_max_lane0 5
+  - sw P[13] ce_max_lane1 2
+  - sw P[13] ce_max_lane2 2
+  - sw P[13] ce_max_lane3 2
+  - sw P[14] ce_max_lane0 4
+  - sw P[14] ce_max_lane1 2
+  - sw P[14] ce_max_lane2 3
+  - sw P[14] ce_max_lane3 3
+  - sw P[15] ce_max_lane0 4
+  - sw P[15] ce_max_lane1 2
+  - sw P[15] ce_max_lane2 2
+  - sw P[15] ce_max_lane3 2
+  - sw P[16] ce_max_lane0 2
+  - sw P[16] ce_max_lane1 2
+  - sw P[16] ce_max_lane2 2
+  - sw P[16] ce_max_lane3 2
+  - sw P[17] ce_max_lane0 2
+  - sw P[17] ce_max_lane1 2
+  - sw P[17] ce_max_lane2 2
+  - sw P[17] ce_max_lane3 3
+  - sw P[18] ce_max_lane0 2
+  - sw P[18] ce_max_lane1 2
+  - sw P[18] ce_max_lane2 2
+  - sw P[18] ce_max_lane3 4
+  - sw P[19] ce_max_lane0 2
+  - sw P[19] ce_max_lane1 2
+  - sw P[19] ce_max_lane2 2
+  - sw P[19] ce_max_lane3 2
+  - sw P[20] ce_max_lane0 2
+  - sw P[20] ce_max_lane1 2
+  - sw P[20] ce_max_lane2 2
+  - sw P[20] ce_max_lane3 3
+  - sw P[21] ce_max_lane0 4
+  - sw P[21] ce_max_lane1 4
+  - sw P[21] ce_max_lane2 4
+  - sw P[21] ce_max_lane3 3
+  - sw P[22] ce_max_lane0 4
+  - sw P[22] ce_max_lane1 3
+  - sw P[22] ce_max_lane2 4
+  - sw P[22] ce_max_lane3 3
+  - sw P[23] ce_max_lane0 2
+  - sw P[23] ce_max_lane1 2
+  - sw P[23] ce_max_lane2 5
+  - sw P[23] ce_max_lane3 2
+  - sw P[24] ce_max_lane0 3
+  - sw P[24] ce_max_lane1 2
+  - sw P[24] ce_max_lane2 2
+  - sw P[24] ce_max_lane3 2
+  - sw P[25] ce_max_lane0 3
+  - sw P[25] ce_max_lane1 3
+  - sw P[25] ce_max_lane2 2
+  - sw P[25] ce_max_lane3 2
+  - sw P[26] ce_max_lane0 2
+  - sw P[26] ce_max_lane1 2
+  - sw P[26] ce_max_lane2 5
+  - sw P[26] ce_max_lane3 4
+  - sw P[27] ce_max_lane0 3
+  - sw P[27] ce_max_lane1 2
+  - sw P[27] ce_max_lane2 2
+  - sw P[27] ce_max_lane3 2
+  - sw P[28] ce_max_lane0 2
+  - sw P[28] ce_max_lane1 2
+  - sw P[28] ce_max_lane2 2
+  - sw P[28] ce_max_lane3 2
+  - sw P[29] ce_max_lane0 2
+  - sw P[29] ce_max_lane1 2
+  - sw P[29] ce_max_lane2 2
+  - sw P[29] ce_max_lane3 2
+  - sw P[30] ce_max_lane0 3
+  - sw P[30] ce_max_lane1 4
+  - sw P[30] ce_max_lane2 2
+  - sw P[30] ce_max_lane3 4
+  - sw P[31] ce_max_lane0 2
+  - sw P[31] ce_max_lane1 4
+  - sw P[31] ce_max_lane2 2
+  - sw P[31] ce_max_lane3 2
+  - sw P[32] ce_max_lane0 4
+  - sw P[32] ce_max_lane1 2
+  - sw P[32] ce_max_lane2 2
+  - sw P[32] ce_max_lane3 2
+  - sw P[33] ce_max_lane0 2
+  - sw P[33] ce_max_lane1 4
+  - sw P[33] ce_max_lane2 2
+  - sw P[33] ce_max_lane3 2
+  - sw P[34] ce_max_lane0 2
+  - sw P[34] ce_max_lane1 3
+  - sw P[34] ce_max_lane2 3
+  - sw P[34] ce_max_lane3 2
+  - sw P[35] ce_max_lane0 2
+  - sw P[35] ce_max_lane1 2
+  - sw P[35] ce_max_lane2 2
+  - sw P[35] ce_max_lane3 2
+  - sw P[36] ce_max_lane0 2
+  - sw P[36] ce_max_lane1 2
+  - sw P[36] ce_max_lane2 4
+  - sw P[36] ce_max_lane3 4
+  - sw P[37] ce_max_lane0 2
+  - sw P[37] ce_max_lane1 3
+  - sw P[37] ce_max_lane2 2
+  - sw P[37] ce_max_lane3 2
+  - sw P[38] ce_max_lane0 3
+  - sw P[38] ce_max_lane1 3
+  - sw P[38] ce_max_lane2 2
+  - sw P[38] ce_max_lane3 4
+  - sw P[39] ce_max_lane0 2
+  - sw P[39] ce_max_lane1 3
+  - sw P[39] ce_max_lane2 2
+  - sw P[39] ce_max_lane3 2
+  - sw P[40] ce_max_lane0 2
+  - sw P[40] ce_max_lane1 2
+  - sw P[40] ce_max_lane2 3
+  - sw P[40] ce_max_lane3 5
+  - sw P[41] ce_max_lane0 3
+  - sw P[41] ce_max_lane1 4
+  - sw P[41] ce_max_lane2 2
+  - sw P[41] ce_max_lane3 2
+  - sw P[42] ce_max_lane0 2
+  - sw P[42] ce_max_lane1 2
+  - sw P[42] ce_max_lane2 2
+  - sw P[42] ce_max_lane3 2
+  - sw P[43] ce_max_lane0 2
+  - sw P[43] ce_max_lane1 2
+  - sw P[43] ce_max_lane2 3
+  - sw P[43] ce_max_lane3 2
+  - sw P[44] ce_max_lane0 2
+  - sw P[44] ce_max_lane1 2
+  - sw P[44] ce_max_lane2 3
+  - sw P[44] ce_max_lane3 7
+  - sw P[45] ce_max_lane0 2
+  - sw P[45] ce_max_lane1 2
+  - sw P[45] ce_max_lane2 2
+  - sw P[45] ce_max_lane3 2
+  - sw P[46] ce_max_lane0 2
+  - sw P[46] ce_max_lane1 2
+  - sw P[46] ce_max_lane2 2
+  - sw P[46] ce_max_lane3 2
+  - sw P[47] ce_max_lane0 2
+  - sw P[47] ce_max_lane1 2
+  - sw P[47] ce_max_lane2 2
+  - sw P[47] ce_max_lane3 2
+  - sw P[48] ce_max_lane0 2
+  - sw P[48] ce_max_lane1 2
+  - sw P[48] ce_max_lane2 2
+  - sw P[48] ce_max_lane3 2
+  - sw P[49] ce_max_lane0 3
+  - sw P[49] ce_max_lane1 2
+  - sw P[49] ce_max_lane2 2
+  - sw P[49] ce_max_lane3 2
+  - sw P[50] ce_max_lane0 2
+  - sw P[50] ce_max_lane1 2
+  - sw P[50] ce_max_lane2 3
+  - sw P[50] ce_max_lane3 2
+  - sw P[51] ce_max_lane0 4
+  - sw P[51] ce_max_lane1 2
+  - sw P[51] ce_max_lane2 2
+  - sw P[51] ce_max_lane3 2
+  - sw P[52] ce_max_lane0 2
+  - sw P[52] ce_max_lane1 2
+  - sw P[52] ce_max_lane2 3
+  - sw P[52] ce_max_lane3 3
+  - sw P[53] ce_max_lane0 4
+  - sw P[53] ce_max_lane1 4
+  - sw P[53] ce_max_lane2 4
+  - sw P[53] ce_max_lane3 2
+  - sw P[54] ce_max_lane0 2
+  - sw P[54] ce_max_lane1 2
+  - sw P[54] ce_max_lane2 2
+  - sw P[54] ce_max_lane3 2
+  - sw P[55] ce_max_lane0 2
+  - sw P[55] ce_max_lane1 2
+  - sw P[55] ce_max_lane2 2
+  - sw P[55] ce_max_lane3 3
+  - sw P[56] ce_max_lane0 2
+  - sw P[56] ce_max_lane1 2
+  - sw P[56] ce_max_lane2 2
+  - sw P[56] ce_max_lane3 2
+  - sw P[57] ce_max_lane0 3
+  - sw P[57] ce_max_lane1 3
+  - sw P[57] ce_max_lane2 2
+  - sw P[57] ce_max_lane3 2
+  - sw P[58] ce_max_lane0 2
+  - sw P[58] ce_max_lane1 3
+  - sw P[58] ce_max_lane2 3
+  - sw P[58] ce_max_lane3 2
+  - sw P[59] ce_max_lane0 3
+  - sw P[59] ce_max_lane1 2
+  - sw P[59] ce_max_lane2 2
+  - sw P[59] ce_max_lane3 2
+  - sw P[60] ce_max_lane0 2
+  - sw P[60] ce_max_lane1 2
+  - sw P[60] ce_max_lane2 2
+  - sw P[60] ce_max_lane3 2
+  - sw P[61] ce_max_lane0 3
+  - sw P[61] ce_max_lane1 2
+  - sw P[61] ce_max_lane2 2
+  - sw P[61] ce_max_lane3 2
+  - sw P[62] ce_max_lane0 2
+  - sw P[62] ce_max_lane1 2
+  - sw P[62] ce_max_lane2 2
+  - sw P[62] ce_max_lane3 4
+  - sw P[63] ce_max_lane0 4
+  - sw P[63] ce_max_lane1 2
+  - sw P[63] ce_max_lane2 3
+  - sw P[63] ce_max_lane3 2
+  - sw P[64] ce_max_lane0 2
+  - sw P[64] ce_max_lane1 2
+  - sw P[64] ce_max_lane2 3
+  - sw P[64] ce_max_lane3 4
+  - sw P[65] ce_max_lane0 2
+  - sw P[65] ce_max_lane1 2
+  - sw P[65] ce_max_lane2 2
+  - sw P[65] ce_max_lane3 2
+  - sw P[66] ce_max_lane0 1
+  - sw P[66] ce_max_lane1 1
+  - sw P[66] ce_max_lane2 2
+  - sw P[66] ce_max_lane3 1
+  - sw P[67] ce_max_lane0 2
+  - sw P[67] ce_max_lane1 2
+  - sw P[67] ce_max_lane2 2
+  - sw P[67] ce_max_lane3 2
+  - sw P[68] ce_max_lane0 2
+  - sw P[68] ce_max_lane1 2
+  - sw P[68] ce_max_lane2 2
+  - sw P[68] ce_max_lane3 3
+  - sw P[69] ce_max_lane0 2
+  - sw P[69] ce_max_lane1 2
+  - sw P[69] ce_max_lane2 2
+  - sw P[69] ce_max_lane3 2
+  - sw P[70] ce_max_lane0 2
+  - sw P[70] ce_max_lane1 1
+  - sw P[70] ce_max_lane2 2
+  - sw P[70] ce_max_lane3 2
+  - sw P[71] ce_max_lane0 2
+  - sw P[71] ce_max_lane1 2
+  - sw P[71] ce_max_lane2 2
+  - sw P[71] ce_max_lane3 3
+  - sw P[72] ce_max_lane0 1
+  - sw P[72] ce_max_lane1 2
+  - sw P[72] ce_max_lane2 2
+  - sw P[72] ce_max_lane3 2
+  - sw P[73] ce_max_lane0 2
+  - sw P[73] ce_max_lane1 1
+  - sw P[73] ce_max_lane2 2
+  - sw P[73] ce_max_lane3 2
+  - sw P[74] ce_max_lane0 2
+  - sw P[74] ce_max_lane1 2
+  - sw P[74] ce_max_lane2 2
+  - sw P[74] ce_max_lane3 2
+  - sw P[75] ce_max_lane0 3
+  - sw P[75] ce_max_lane1 2
+  - sw P[75] ce_max_lane2 2
+  - sw P[75] ce_max_lane3 2
+  - sw P[76] ce_max_lane0 3
+  - sw P[76] ce_max_lane1 2
+  - sw P[76] ce_max_lane2 2
+  - sw P[76] ce_max_lane3 2
+  - sw P[77] ce_max_lane0 2
+  - sw P[77] ce_max_lane1 2
+  - sw P[77] ce_max_lane2 2
+  - sw P[77] ce_max_lane3 2
+  - sw P[78] ce_max_lane0 2
+  - sw P[78] ce_max_lane1 3
+  - sw P[78] ce_max_lane2 3
+  - sw P[78] ce_max_lane3 4
+  - sw P[79] ce_max_lane0 2
+  - sw P[79] ce_max_lane1 3
+  - sw P[79] ce_max_lane2 2
+  - sw P[79] ce_max_lane3 2
+  - sw P[80] ce_max_lane0 2
+  - sw P[80] ce_max_lane1 2
+  - sw P[80] ce_max_lane2 3
+  - sw P[80] ce_max_lane3 3
+2025-11-26 13:09:20 --> check_sw_ce_max_lane --> 检查射手端口每条lan的ce max --> succeed
+2025-11-26 13:09:20 --> check_ca_ce_max_lane --> 检查天龙每条lan的ce_max --> start
+天龙shca_0每条lan的ce_max:
+  - 172.16.104.90_shca_0_ce_max_lane0 2
+  - 172.16.104.90_shca_0_ce_max_lane1 2
+  - 172.16.104.90_shca_0_ce_max_lane2 2
+  - 172.16.104.90_shca_0_ce_max_lane3 2
+  - 172.16.104.81_shca_0_ce_max_lane0 4
+  - 172.16.104.81_shca_0_ce_max_lane1 2
+  - 172.16.104.81_shca_0_ce_max_lane2 3
+  - 172.16.104.81_shca_0_ce_max_lane3 2
+  - 172.16.104.82_shca_0_ce_max_lane0 2
+  - 172.16.104.82_shca_0_ce_max_lane1 2
+  - 172.16.104.82_shca_0_ce_max_lane2 2
+  - 172.16.104.82_shca_0_ce_max_lane3 2
+  - 172.16.104.73_shca_0_ce_max_lane0 2
+  - 172.16.104.73_shca_0_ce_max_lane1 2
+  - 172.16.104.73_shca_0_ce_max_lane2 2
+  - 172.16.104.73_shca_0_ce_max_lane3 2
+  - 172.16.104.72_shca_0_ce_max_lane0 2
+  - 172.16.104.72_shca_0_ce_max_lane1 2
+  - 172.16.104.72_shca_0_ce_max_lane2 4
+  - 172.16.104.72_shca_0_ce_max_lane3 2
+  - 172.16.104.77_shca_0_ce_max_lane0 2
+  - 172.16.104.77_shca_0_ce_max_lane1 2
+  - 172.16.104.77_shca_0_ce_max_lane2 2
+  - 172.16.104.77_shca_0_ce_max_lane3 2
+  - 172.16.104.86_shca_0_ce_max_lane0 2
+  - 172.16.104.86_shca_0_ce_max_lane1 3
+  - 172.16.104.86_shca_0_ce_max_lane2 3
+  - 172.16.104.86_shca_0_ce_max_lane3 4
+  - 172.16.104.83_shca_0_ce_max_lane0 2
+  - 172.16.104.83_shca_0_ce_max_lane1 2
+  - 172.16.104.83_shca_0_ce_max_lane2 2
+  - 172.16.104.83_shca_0_ce_max_lane3 3
+  - 172.16.104.74_shca_0_ce_max_lane0 2
+  - 172.16.104.74_shca_0_ce_max_lane1 2
+  - 172.16.104.74_shca_0_ce_max_lane2 2
+  - 172.16.104.74_shca_0_ce_max_lane3 2
+  - 172.16.104.87_shca_0_ce_max_lane0 2
+  - 172.16.104.87_shca_0_ce_max_lane1 2
+  - 172.16.104.87_shca_0_ce_max_lane2 2
+  - 172.16.104.87_shca_0_ce_max_lane3 2
+  - 172.16.104.88_shca_0_ce_max_lane0 2
+  - 172.16.104.88_shca_0_ce_max_lane1 2
+  - 172.16.104.88_shca_0_ce_max_lane2 2
+  - 172.16.104.88_shca_0_ce_max_lane3 3
+  - 172.16.104.79_shca_0_ce_max_lane0 2
+  - 172.16.104.79_shca_0_ce_max_lane1 2
+  - 172.16.104.79_shca_0_ce_max_lane2 2
+  - 172.16.104.79_shca_0_ce_max_lane3 2
+  - 172.16.104.78_shca_0_ce_max_lane0 2
+  - 172.16.104.78_shca_0_ce_max_lane1 2
+  - 172.16.104.78_shca_0_ce_max_lane2 2
+  - 172.16.104.78_shca_0_ce_max_lane3 2
+  - 172.16.104.84_shca_0_ce_max_lane0 2
+  - 172.16.104.84_shca_0_ce_max_lane1 2
+  - 172.16.104.84_shca_0_ce_max_lane2 2
+  - 172.16.104.84_shca_0_ce_max_lane3 2
+  - 172.16.104.75_shca_0_ce_max_lane0 2
+  - 172.16.104.75_shca_0_ce_max_lane1 2
+  - 172.16.104.75_shca_0_ce_max_lane2 2
+  - 172.16.104.75_shca_0_ce_max_lane3 2
+  - 172.16.104.80_shca_0_ce_max_lane0 2
+  - 172.16.104.80_shca_0_ce_max_lane1 2
+  - 172.16.104.80_shca_0_ce_max_lane2 3
+  - 172.16.104.80_shca_0_ce_max_lane3 2
+  - 172.16.104.76_shca_0_ce_max_lane0 2
+  - 172.16.104.76_shca_0_ce_max_lane1 2
+  - 172.16.104.76_shca_0_ce_max_lane2 2
+  - 172.16.104.76_shca_0_ce_max_lane3 2
+  - 172.16.104.71_shca_0_ce_max_lane0 2
+  - 172.16.104.71_shca_0_ce_max_lane1 2
+  - 172.16.104.71_shca_0_ce_max_lane2 2
+  - 172.16.104.71_shca_0_ce_max_lane3 2
+  - 172.16.104.85_shca_0_ce_max_lane0 2
+  - 172.16.104.85_shca_0_ce_max_lane1 3
+  - 172.16.104.85_shca_0_ce_max_lane2 3
+  - 172.16.104.85_shca_0_ce_max_lane3 2
+  - 172.16.104.89_shca_0_ce_max_lane0 1
+  - 172.16.104.89_shca_0_ce_max_lane1 2
+  - 172.16.104.89_shca_0_ce_max_lane2 2
+  - 172.16.104.89_shca_0_ce_max_lane3 2
+天龙shca_1每条lan的ce_max:
+  - 172.16.104.77_shca_1_ce_max_lane0 2
+  - 172.16.104.77_shca_1_ce_max_lane1 2
+  - 172.16.104.77_shca_1_ce_max_lane2 2
+  - 172.16.104.77_shca_1_ce_max_lane3 2
+  - 172.16.104.82_shca_1_ce_max_lane0 2
+  - 172.16.104.82_shca_1_ce_max_lane1 2
+  - 172.16.104.82_shca_1_ce_max_lane2 2
+  - 172.16.104.82_shca_1_ce_max_lane3 2
+  - 172.16.104.81_shca_1_ce_max_lane0 2
+  - 172.16.104.81_shca_1_ce_max_lane1 2
+  - 172.16.104.81_shca_1_ce_max_lane2 2
+  - 172.16.104.81_shca_1_ce_max_lane3 2
+  - 172.16.104.73_shca_1_ce_max_lane0 2
+  - 172.16.104.73_shca_1_ce_max_lane1 2
+  - 172.16.104.73_shca_1_ce_max_lane2 2
+  - 172.16.104.73_shca_1_ce_max_lane3 2
+  - 172.16.104.72_shca_1_ce_max_lane0 2
+  - 172.16.104.72_shca_1_ce_max_lane1 4
+  - 172.16.104.72_shca_1_ce_max_lane2 2
+  - 172.16.104.72_shca_1_ce_max_lane3 2
+  - 172.16.104.86_shca_1_ce_max_lane0 2
+  - 172.16.104.86_shca_1_ce_max_lane1 2
+  - 172.16.104.86_shca_1_ce_max_lane2 2
+  - 172.16.104.86_shca_1_ce_max_lane3 3
+  - 172.16.104.78_shca_1_ce_max_lane0 2
+  - 172.16.104.78_shca_1_ce_max_lane1 2
+  - 172.16.104.78_shca_1_ce_max_lane2 2
+  - 172.16.104.78_shca_1_ce_max_lane3 2
+  - 172.16.104.74_shca_1_ce_max_lane0 3
+  - 172.16.104.74_shca_1_ce_max_lane1 2
+  - 172.16.104.74_shca_1_ce_max_lane2 2
+  - 172.16.104.74_shca_1_ce_max_lane3 2
+  - 172.16.104.88_shca_1_ce_max_lane0 2
+  - 172.16.104.88_shca_1_ce_max_lane1 2
+  - 172.16.104.88_shca_1_ce_max_lane2 2
+  - 172.16.104.88_shca_1_ce_max_lane3 2
+  - 172.16.104.87_shca_1_ce_max_lane0 2
+  - 172.16.104.87_shca_1_ce_max_lane1 2
+  - 172.16.104.87_shca_1_ce_max_lane2 2
+  - 172.16.104.87_shca_1_ce_max_lane3 2
+  - 172.16.104.79_shca_1_ce_max_lane0 2
+  - 172.16.104.79_shca_1_ce_max_lane1 2
+  - 172.16.104.79_shca_1_ce_max_lane2 2
+  - 172.16.104.79_shca_1_ce_max_lane3 2
+  - 172.16.104.83_shca_1_ce_max_lane0 2
+  - 172.16.104.83_shca_1_ce_max_lane1 3
+  - 172.16.104.83_shca_1_ce_max_lane2 2
+  - 172.16.104.83_shca_1_ce_max_lane3 4
+  - 172.16.104.84_shca_1_ce_max_lane0 2
+  - 172.16.104.84_shca_1_ce_max_lane1 2
+  - 172.16.104.84_shca_1_ce_max_lane2 2
+  - 172.16.104.84_shca_1_ce_max_lane3 2
+  - 172.16.104.75_shca_1_ce_max_lane0 2
+  - 172.16.104.75_shca_1_ce_max_lane1 2
+  - 172.16.104.75_shca_1_ce_max_lane2 2
+  - 172.16.104.75_shca_1_ce_max_lane3 2
+  - 172.16.104.90_shca_1_ce_max_lane0 2
+  - 172.16.104.90_shca_1_ce_max_lane1 2
+  - 172.16.104.90_shca_1_ce_max_lane2 2
+  - 172.16.104.90_shca_1_ce_max_lane3 2
+  - 172.16.104.80_shca_1_ce_max_lane0 2
+  - 172.16.104.80_shca_1_ce_max_lane1 2
+  - 172.16.104.80_shca_1_ce_max_lane2 2
+  - 172.16.104.80_shca_1_ce_max_lane3 2
+  - 172.16.104.76_shca_1_ce_max_lane0 2
+  - 172.16.104.76_shca_1_ce_max_lane1 2
+  - 172.16.104.76_shca_1_ce_max_lane2 2
+  - 172.16.104.76_shca_1_ce_max_lane3 2
+  - 172.16.104.89_shca_1_ce_max_lane0 2
+  - 172.16.104.89_shca_1_ce_max_lane1 2
+  - 172.16.104.89_shca_1_ce_max_lane2 2
+  - 172.16.104.89_shca_1_ce_max_lane3 4
+  - 172.16.104.85_shca_1_ce_max_lane0 2
+  - 172.16.104.85_shca_1_ce_max_lane1 2
+  - 172.16.104.85_shca_1_ce_max_lane2 2
+  - 172.16.104.85_shca_1_ce_max_lane3 2
+  - 172.16.104.71_shca_1_ce_max_lane0 0
+  - 172.16.104.71_shca_1_ce_max_lane1 2
+  - 172.16.104.71_shca_1_ce_max_lane2 2
+  - 172.16.104.71_shca_1_ce_max_lane3 4
+2025-11-26 13:09:21 --> check_ca_ce_max_lane --> 检查天龙每条lan的ce_max --> succeed
+2025-11-26 13:09:21 --> check_sw_uce --> 检查射手端口uce --> start
+射手端口uce:
+  - sw P[1] uce 0
+  - sw P[2] uce 0
+  - sw P[3] uce 0
+  - sw P[4] uce 0
+  - sw P[5] uce 0
+  - sw P[6] uce 0
+  - sw P[7] uce 0
+  - sw P[8] uce 0
+  - sw P[9] uce 0
+  - sw P[10] uce 0
+  - sw P[11] uce 0
+  - sw P[12] uce 0
+  - sw P[13] uce 0
+  - sw P[14] uce 0
+  - sw P[15] uce 0
+  - sw P[16] uce 0
+  - sw P[17] uce 0
+  - sw P[18] uce 0
+  - sw P[19] uce 0
+  - sw P[20] uce 0
+  - sw P[21] uce 0
+  - sw P[22] uce 0
+  - sw P[23] uce 0
+  - sw P[24] uce 0
+  - sw P[25] uce 0
+  - sw P[26] uce 0
+  - sw P[27] uce 0
+  - sw P[28] uce 0
+  - sw P[29] uce 0
+  - sw P[30] uce 0
+  - sw P[31] uce 0
+  - sw P[32] uce 0
+  - sw P[33] uce 0
+  - sw P[34] uce 0
+  - sw P[35] uce 0
+  - sw P[36] uce 0
+  - sw P[37] uce 0
+  - sw P[38] uce 0
+  - sw P[39] uce 0
+  - sw P[40] uce 0
+  - sw P[41] uce 0
+  - sw P[42] uce 0
+  - sw P[43] uce 0
+  - sw P[44] uce 0
+  - sw P[45] uce 0
+  - sw P[46] uce 0
+  - sw P[47] uce 0
+  - sw P[48] uce 0
+  - sw P[49] uce 0
+  - sw P[50] uce 0
+  - sw P[51] uce 0
+  - sw P[52] uce 0
+  - sw P[53] uce 0
+  - sw P[54] uce 0
+  - sw P[55] uce 0
+  - sw P[56] uce 0
+  - sw P[57] uce 0
+  - sw P[58] uce 0
+  - sw P[59] uce 0
+  - sw P[60] uce 0
+  - sw P[61] uce 0
+  - sw P[62] uce 0
+  - sw P[63] uce 0
+  - sw P[64] uce 0
+  - sw P[65] uce 0
+  - sw P[66] uce 0
+  - sw P[67] uce 0
+  - sw P[68] uce 0
+  - sw P[69] uce 0
+  - sw P[70] uce 0
+  - sw P[71] uce 0
+  - sw P[72] uce 0
+  - sw P[73] uce 0
+  - sw P[74] uce 0
+  - sw P[75] uce 0
+  - sw P[76] uce 0
+  - sw P[77] uce 0
+  - sw P[78] uce 0
+  - sw P[79] uce 0
+  - sw P[80] uce 0
+2025-11-26 13:09:22 --> check_sw_uce --> 检查射手端口uce --> succeed
+2025-11-26 13:09:22 --> check_ca_uce --> 检查天龙uce --> start
+天龙shca_0原始误码率:
+  - 172.16.104.77_shca_0_uce 0
+  - 172.16.104.81_shca_0_uce 0
+  - 172.16.104.82_shca_0_uce 0
+  - 172.16.104.73_shca_0_uce 0
+  - 172.16.104.86_shca_0_uce 0
+  - 172.16.104.72_shca_0_uce 0
+  - 172.16.104.87_shca_0_uce 0
+  - 172.16.104.74_shca_0_uce 0
+  - 172.16.104.88_shca_0_uce 0
+  - 172.16.104.83_shca_0_uce 0
+  - 172.16.104.78_shca_0_uce 0
+  - 172.16.104.79_shca_0_uce 0
+  - 172.16.104.84_shca_0_uce 0
+  - 172.16.104.75_shca_0_uce 0
+  - 172.16.104.90_shca_0_uce 0
+  - 172.16.104.80_shca_0_uce 0
+  - 172.16.104.89_shca_0_uce 0
+  - 172.16.104.76_shca_0_uce 0
+  - 172.16.104.85_shca_0_uce 0
+  - 172.16.104.71_shca_0_uce 0
+天龙shca_1原始误码率:
+  - 172.16.104.82_shca_1_uce 0
+  - 172.16.104.81_shca_1_uce 0
+  - 172.16.104.73_shca_1_uce 0
+  - 172.16.104.72_shca_1_uce 0
+  - 172.16.104.87_shca_1_uce 0
+  - 172.16.104.86_shca_1_uce 0
+  - 172.16.104.83_shca_1_uce 0
+  - 172.16.104.74_shca_1_uce 0
+  - 172.16.104.77_shca_1_uce 0
+  - 172.16.104.88_shca_1_uce 0
+  - 172.16.104.78_shca_1_uce 0
+  - 172.16.104.79_shca_1_uce 0
+  - 172.16.104.84_shca_1_uce 0
+  - 172.16.104.75_shca_1_uce 0
+  - 172.16.104.90_shca_1_uce 0
+  - 172.16.104.80_shca_1_uce 0
+  - 172.16.104.76_shca_1_uce 0
+  - 172.16.104.85_shca_1_uce 0
+  - 172.16.104.89_shca_1_uce 0
+  - 172.16.104.71_shca_1_uce 0
+2025-11-26 13:09:23 --> check_ca_uce --> 检查天龙uce --> succeed
+2025-11-26 13:09:23 --> check_sw_symbol_ber_lane --> 检查射手端口每条lan的symbol_ber --> start
+射手端口每条lan的symbol_ber:
+  - sw P[1] symbol_ber_lane0 8.81E-08
+  - sw P[1] symbol_ber_lane1 4.36E-07
+  - sw P[1] symbol_ber_lane2 5.60E-09
+  - sw P[1] symbol_ber_lane3 2.01E-06
+  - sw P[2] symbol_ber_lane0 1.29E-08
+  - sw P[2] symbol_ber_lane1 1.15E-08
+  - sw P[2] symbol_ber_lane2 2.32E-05
+  - sw P[2] symbol_ber_lane3 6.25E-05
+  - sw P[3] symbol_ber_lane0 4.05E-08
+  - sw P[3] symbol_ber_lane1 5.41E-08
+  - sw P[3] symbol_ber_lane2 1.58E-09
+  - sw P[3] symbol_ber_lane3 4.76E-09
+  - sw P[4] symbol_ber_lane0 4.08E-08
+  - sw P[4] symbol_ber_lane1 7.19E-08
+  - sw P[4] symbol_ber_lane2 4.83E-06
+  - sw P[4] symbol_ber_lane3 4.36E-06
+  - sw P[5] symbol_ber_lane0 2.06E-08
+  - sw P[5] symbol_ber_lane1 1.31E-07
+  - sw P[5] symbol_ber_lane2 2.70E-09
+  - sw P[5] symbol_ber_lane3 1.42E-07
+  - sw P[6] symbol_ber_lane0 4.43E-09
+  - sw P[6] symbol_ber_lane1 5.44E-08
+  - sw P[6] symbol_ber_lane2 3.73E-06
+  - sw P[6] symbol_ber_lane3 2.34E-06
+  - sw P[7] symbol_ber_lane0 1.57E-07
+  - sw P[7] symbol_ber_lane1 4.97E-07
+  - sw P[7] symbol_ber_lane2 3.30E-07
+  - sw P[7] symbol_ber_lane3 2.36E-08
+  - sw P[8] symbol_ber_lane0 6.28E-09
+  - sw P[8] symbol_ber_lane1 1.81E-08
+  - sw P[8] symbol_ber_lane2 4.48E-07
+  - sw P[8] symbol_ber_lane3 3.59E-06
+  - sw P[9] symbol_ber_lane0 1.44E-07
+  - sw P[9] symbol_ber_lane1 1.91E-06
+  - sw P[9] symbol_ber_lane2 2.51E-09
+  - sw P[9] symbol_ber_lane3 1.36E-07
+  - sw P[10] symbol_ber_lane0 4.43E-08
+  - sw P[10] symbol_ber_lane1 2.20E-08
+  - sw P[10] symbol_ber_lane2 6.57E-07
+  - sw P[10] symbol_ber_lane3 2.40E-07
+  - sw P[11] symbol_ber_lane0 4.14E-08
+  - sw P[11] symbol_ber_lane1 1.66E-06
+  - sw P[11] symbol_ber_lane2 2.14E-07
+  - sw P[11] symbol_ber_lane3 1.22E-07
+  - sw P[12] symbol_ber_lane0 9.30E-08
+  - sw P[12] symbol_ber_lane1 1.48E-07
+  - sw P[12] symbol_ber_lane2 1.94E-05
+  - sw P[12] symbol_ber_lane3 7.60E-07
+  - sw P[13] symbol_ber_lane0 2.49E-05
+  - sw P[13] symbol_ber_lane1 1.28E-07
+  - sw P[13] symbol_ber_lane2 5.90E-09
+  - sw P[13] symbol_ber_lane3 4.65E-08
+  - sw P[14] symbol_ber_lane0 8.66E-07
+  - sw P[14] symbol_ber_lane1 7.65E-09
+  - sw P[14] symbol_ber_lane2 1.95E-07
+  - sw P[14] symbol_ber_lane3 6.85E-07
+  - sw P[15] symbol_ber_lane0 2.45E-06
+  - sw P[15] symbol_ber_lane1 4.12E-08
+  - sw P[15] symbol_ber_lane2 7.94E-09
+  - sw P[15] symbol_ber_lane3 9.98E-09
+  - sw P[16] symbol_ber_lane0 2.49E-08
+  - sw P[16] symbol_ber_lane1 1.03E-07
+  - sw P[16] symbol_ber_lane2 2.74E-08
+  - sw P[16] symbol_ber_lane3 6.97E-08
+  - sw P[17] symbol_ber_lane0 4.68E-09
+  - sw P[17] symbol_ber_lane1 1.95E-08
+  - sw P[17] symbol_ber_lane2 1.55E-09
+  - sw P[17] symbol_ber_lane3 3.09E-07
+  - sw P[18] symbol_ber_lane0 1.03E-09
+  - sw P[18] symbol_ber_lane1 7.26E-09
+  - sw P[18] symbol_ber_lane2 1.98E-08
+  - sw P[18] symbol_ber_lane3 8.13E-07
+  - sw P[19] symbol_ber_lane0 2.04E-07
+  - sw P[19] symbol_ber_lane1 2.57E-07
+  - sw P[19] symbol_ber_lane2 4.82E-08
+  - sw P[19] symbol_ber_lane3 6.06E-08
+  - sw P[20] symbol_ber_lane0 1.21E-07
+  - sw P[20] symbol_ber_lane1 9.89E-08
+  - sw P[20] symbol_ber_lane2 1.03E-07
+  - sw P[20] symbol_ber_lane3 2.42E-07
+  - sw P[21] symbol_ber_lane0 1.65E-06
+  - sw P[21] symbol_ber_lane1 2.29E-06
+  - sw P[21] symbol_ber_lane2 1.89E-06
+  - sw P[21] symbol_ber_lane3 6.53E-07
+  - sw P[22] symbol_ber_lane0 1.90E-06
+  - sw P[22] symbol_ber_lane1 8.75E-07
+  - sw P[22] symbol_ber_lane2 5.45E-07
+  - sw P[22] symbol_ber_lane3 4.09E-07
+  - sw P[23] symbol_ber_lane0 1.07E-07
+  - sw P[23] symbol_ber_lane1 1.13E-07
+  - sw P[23] symbol_ber_lane2 2.08E-05
+  - sw P[23] symbol_ber_lane3 1.61E-07
+  - sw P[24] symbol_ber_lane0 2.88E-07
+  - sw P[24] symbol_ber_lane1 1.11E-08
+  - sw P[24] symbol_ber_lane2 6.25E-08
+  - sw P[24] symbol_ber_lane3 3.05E-07
+  - sw P[25] symbol_ber_lane0 8.45E-07
+  - sw P[25] symbol_ber_lane1 5.11E-07
+  - sw P[25] symbol_ber_lane2 2.04E-07
+  - sw P[25] symbol_ber_lane3 3.95E-08
+  - sw P[26] symbol_ber_lane0 2.78E-08
+  - sw P[26] symbol_ber_lane1 1.39E-07
+  - sw P[26] symbol_ber_lane2 8.87E-06
+  - sw P[26] symbol_ber_lane3 2.19E-07
+  - sw P[27] symbol_ber_lane0 6.95E-07
+  - sw P[27] symbol_ber_lane1 1.40E-07
+  - sw P[27] symbol_ber_lane2 9.43E-09
+  - sw P[27] symbol_ber_lane3 9.66E-08
+  - sw P[28] symbol_ber_lane0 4.06E-08
+  - sw P[28] symbol_ber_lane1 5.83E-08
+  - sw P[28] symbol_ber_lane2 2.10E-07
+  - sw P[28] symbol_ber_lane3 2.30E-07
+  - sw P[29] symbol_ber_lane0 1.35E-08
+  - sw P[29] symbol_ber_lane1 1.37E-07
+  - sw P[29] symbol_ber_lane2 1.70E-08
+  - sw P[29] symbol_ber_lane3 9.09E-09
+  - sw P[30] symbol_ber_lane0 1.04E-07
+  - sw P[30] symbol_ber_lane1 1.96E-06
+  - sw P[30] symbol_ber_lane2 2.88E-07
+  - sw P[30] symbol_ber_lane3 2.61E-06
+  - sw P[31] symbol_ber_lane0 1.27E-07
+  - sw P[31] symbol_ber_lane1 1.20E-06
+  - sw P[31] symbol_ber_lane2 8.03E-08
+  - sw P[31] symbol_ber_lane3 1.14E-07
+  - sw P[32] symbol_ber_lane0 1.13E-07
+  - sw P[32] symbol_ber_lane1 1.13E-08
+  - sw P[32] symbol_ber_lane2 2.30E-07
+  - sw P[32] symbol_ber_lane3 2.32E-07
+  - sw P[33] symbol_ber_lane0 8.36E-08
+  - sw P[33] symbol_ber_lane1 9.90E-07
+  - sw P[33] symbol_ber_lane2 3.95E-09
+  - sw P[33] symbol_ber_lane3 6.74E-09
+  - sw P[34] symbol_ber_lane0 1.43E-08
+  - sw P[34] symbol_ber_lane1 2.32E-07
+  - sw P[34] symbol_ber_lane2 1.80E-07
+  - sw P[34] symbol_ber_lane3 9.28E-08
+  - sw P[35] symbol_ber_lane0 1.69E-08
+  - sw P[35] symbol_ber_lane1 2.09E-08
+  - sw P[35] symbol_ber_lane2 6.21E-09
+  - sw P[35] symbol_ber_lane3 8.81E-08
+  - sw P[36] symbol_ber_lane0 4.45E-09
+  - sw P[36] symbol_ber_lane1 2.65E-08
+  - sw P[36] symbol_ber_lane2 7.32E-07
+  - sw P[36] symbol_ber_lane3 2.29E-06
+  - sw P[37] symbol_ber_lane0 7.74E-08
+  - sw P[37] symbol_ber_lane1 5.17E-07
+  - sw P[37] symbol_ber_lane2 6.55E-09
+  - sw P[37] symbol_ber_lane3 7.46E-08
+  - sw P[38] symbol_ber_lane0 7.95E-08
+  - sw P[38] symbol_ber_lane1 7.31E-07
+  - sw P[38] symbol_ber_lane2 2.81E-07
+  - sw P[38] symbol_ber_lane3 9.46E-06
+  - sw P[39] symbol_ber_lane0 1.56E-07
+  - sw P[39] symbol_ber_lane1 1.75E-07
+  - sw P[39] symbol_ber_lane2 2.54E-08
+  - sw P[39] symbol_ber_lane3 1.49E-09
+  - sw P[40] symbol_ber_lane0 2.55E-08
+  - sw P[40] symbol_ber_lane1 2.33E-08
+  - sw P[40] symbol_ber_lane2 1.03E-06
+  - sw P[40] symbol_ber_lane3 2.25E-05
+  - sw P[41] symbol_ber_lane0 7.17E-08
+  - sw P[41] symbol_ber_lane1 5.09E-07
+  - sw P[41] symbol_ber_lane2 1.77E-08
+  - sw P[41] symbol_ber_lane3 6.13E-10
+  - sw P[42] symbol_ber_lane0 2.90E-10
+  - sw P[42] symbol_ber_lane1 4.35E-10
+  - sw P[42] symbol_ber_lane2 4.45E-08
+  - sw P[42] symbol_ber_lane3 9.13E-09
+  - sw P[43] symbol_ber_lane0 2.66E-08
+  - sw P[43] symbol_ber_lane1 1.53E-08
+  - sw P[43] symbol_ber_lane2 1.87E-07
+  - sw P[43] symbol_ber_lane3 3.22E-10
+  - sw P[44] symbol_ber_lane0 3.05E-09
+  - sw P[44] symbol_ber_lane1 1.37E-08
+  - sw P[44] symbol_ber_lane2 1.68E-07
+  - sw P[44] symbol_ber_lane3 5.58E-05
+  - sw P[45] symbol_ber_lane0 1.74E-08
+  - sw P[45] symbol_ber_lane1 1.13E-07
+  - sw P[45] symbol_ber_lane2 4.56E-09
+  - sw P[45] symbol_ber_lane3 1.72E-09
+  - sw P[46] symbol_ber_lane0 4.16E-09
+  - sw P[46] symbol_ber_lane1 3.50E-09
+  - sw P[46] symbol_ber_lane2 6.47E-09
+  - sw P[46] symbol_ber_lane3 2.08E-09
+  - sw P[47] symbol_ber_lane0 4.66E-08
+  - sw P[47] symbol_ber_lane1 1.62E-08
+  - sw P[47] symbol_ber_lane2 2.31E-09
+  - sw P[47] symbol_ber_lane3 2.62E-09
+  - sw P[48] symbol_ber_lane0 5.61E-11
+  - sw P[48] symbol_ber_lane1 1.05E-09
+  - sw P[48] symbol_ber_lane2 2.05E-09
+  - sw P[48] symbol_ber_lane3 2.23E-09
+  - sw P[49] symbol_ber_lane0 2.89E-08
+  - sw P[49] symbol_ber_lane1 4.02E-08
+  - sw P[49] symbol_ber_lane2 3.09E-09
+  - sw P[49] symbol_ber_lane3 1.41E-08
+  - sw P[50] symbol_ber_lane0 3.44E-10
+  - sw P[50] symbol_ber_lane1 4.72E-10
+  - sw P[50] symbol_ber_lane2 4.35E-08
+  - sw P[50] symbol_ber_lane3 9.61E-09
+  - sw P[51] symbol_ber_lane0 1.86E-07
+  - sw P[51] symbol_ber_lane1 4.49E-08
+  - sw P[51] symbol_ber_lane2 1.64E-08
+  - sw P[51] symbol_ber_lane3 1.47E-08
+  - sw P[52] symbol_ber_lane0 2.73E-09
+  - sw P[52] symbol_ber_lane1 9.60E-09
+  - sw P[52] symbol_ber_lane2 3.69E-07
+  - sw P[52] symbol_ber_lane3 2.51E-08
+  - sw P[53] symbol_ber_lane0 6.59E-07
+  - sw P[53] symbol_ber_lane1 5.86E-07
+  - sw P[53] symbol_ber_lane2 1.08E-07
+  - sw P[53] symbol_ber_lane3 1.32E-08
+  - sw P[54] symbol_ber_lane0 1.20E-09
+  - sw P[54] symbol_ber_lane1 2.19E-08
+  - sw P[54] symbol_ber_lane2 1.29E-07
+  - sw P[54] symbol_ber_lane3 5.52E-08
+  - sw P[55] symbol_ber_lane0 1.57E-09
+  - sw P[55] symbol_ber_lane1 1.04E-10
+  - sw P[55] symbol_ber_lane2 2.08E-08
+  - sw P[55] symbol_ber_lane3 1.43E-07
+  - sw P[56] symbol_ber_lane0 1.08E-09
+  - sw P[56] symbol_ber_lane1 1.07E-09
+  - sw P[56] symbol_ber_lane2 5.90E-08
+  - sw P[56] symbol_ber_lane3 1.75E-09
+  - sw P[57] symbol_ber_lane0 6.76E-08
+  - sw P[57] symbol_ber_lane1 3.15E-08
+  - sw P[57] symbol_ber_lane2 2.66E-09
+  - sw P[57] symbol_ber_lane3 1.59E-10
+  - sw P[58] symbol_ber_lane0 1.02E-09
+  - sw P[58] symbol_ber_lane1 6.05E-08
+  - sw P[58] symbol_ber_lane2 1.56E-07
+  - sw P[58] symbol_ber_lane3 8.33E-08
+  - sw P[59] symbol_ber_lane0 2.85E-07
+  - sw P[59] symbol_ber_lane1 6.51E-09
+  - sw P[59] symbol_ber_lane2 3.85E-09
+  - sw P[59] symbol_ber_lane3 7.87E-10
+  - sw P[60] symbol_ber_lane0 4.29E-10
+  - sw P[60] symbol_ber_lane1 9.21E-10
+  - sw P[60] symbol_ber_lane2 4.92E-10
+  - sw P[60] symbol_ber_lane3 8.89E-10
+  - sw P[61] symbol_ber_lane0 2.17E-07
+  - sw P[61] symbol_ber_lane1 5.53E-08
+  - sw P[61] symbol_ber_lane2 6.48E-09
+  - sw P[61] symbol_ber_lane3 7.06E-10
+  - sw P[62] symbol_ber_lane0 6.26E-10
+  - sw P[62] symbol_ber_lane1 4.75E-09
+  - sw P[62] symbol_ber_lane2 1.04E-08
+  - sw P[62] symbol_ber_lane3 1.28E-07
+  - sw P[63] symbol_ber_lane0 1.94E-07
+  - sw P[63] symbol_ber_lane1 1.59E-08
+  - sw P[63] symbol_ber_lane2 4.48E-08
+  - sw P[63] symbol_ber_lane3 1.34E-09
+  - sw P[64] symbol_ber_lane0 2.98E-09
+  - sw P[64] symbol_ber_lane1 2.57E-08
+  - sw P[64] symbol_ber_lane2 6.69E-08
+  - sw P[64] symbol_ber_lane3 4.57E-07
+  - sw P[65] symbol_ber_lane0 1.29E-08
+  - sw P[65] symbol_ber_lane1 1.00E-08
+  - sw P[65] symbol_ber_lane2 2.53E-09
+  - sw P[65] symbol_ber_lane3 7.28E-10
+  - sw P[66] symbol_ber_lane0 1.03E-10
+  - sw P[66] symbol_ber_lane1 1.50E-10
+  - sw P[66] symbol_ber_lane2 8.46E-10
+  - sw P[66] symbol_ber_lane3 4.74E-11
+  - sw P[67] symbol_ber_lane0 2.17E-08
+  - sw P[67] symbol_ber_lane1 4.65E-08
+  - sw P[67] symbol_ber_lane2 3.63E-10
+  - sw P[67] symbol_ber_lane3 8.14E-10
+  - sw P[68] symbol_ber_lane0 3.46E-09
+  - sw P[68] symbol_ber_lane1 3.27E-08
+  - sw P[68] symbol_ber_lane2 1.75E-08
+  - sw P[68] symbol_ber_lane3 1.19E-07
+  - sw P[69] symbol_ber_lane0 2.60E-10
+  - sw P[69] symbol_ber_lane1 2.08E-09
+  - sw P[69] symbol_ber_lane2 1.29E-08
+  - sw P[69] symbol_ber_lane3 3.08E-10
+  - sw P[70] symbol_ber_lane0 4.65E-10
+  - sw P[70] symbol_ber_lane1 9.46E-11
+  - sw P[70] symbol_ber_lane2 3.33E-09
+  - sw P[70] symbol_ber_lane3 8.04E-10
+  - sw P[71] symbol_ber_lane0 1.31E-08
+  - sw P[71] symbol_ber_lane1 2.85E-08
+  - sw P[71] symbol_ber_lane2 4.78E-09
+  - sw P[71] symbol_ber_lane3 7.56E-09
+  - sw P[72] symbol_ber_lane0 2.52E-10
+  - sw P[72] symbol_ber_lane1 2.32E-08
+  - sw P[72] symbol_ber_lane2 1.17E-08
+  - sw P[72] symbol_ber_lane3 6.84E-08
+  - sw P[73] symbol_ber_lane0 1.57E-10
+  - sw P[73] symbol_ber_lane1 7.86E-12
+  - sw P[73] symbol_ber_lane2 5.74E-10
+  - sw P[73] symbol_ber_lane3 6.29E-11
+  - sw P[74] symbol_ber_lane0 4.13E-09
+  - sw P[74] symbol_ber_lane1 2.21E-09
+  - sw P[74] symbol_ber_lane2 5.50E-11
+  - sw P[74] symbol_ber_lane3 2.20E-10
+  - sw P[75] symbol_ber_lane0 1.65E-08
+  - sw P[75] symbol_ber_lane1 9.58E-09
+  - sw P[75] symbol_ber_lane2 3.81E-09
+  - sw P[75] symbol_ber_lane3 2.97E-09
+  - sw P[76] symbol_ber_lane0 9.35E-08
+  - sw P[76] symbol_ber_lane1 4.39E-10
+  - sw P[76] symbol_ber_lane2 1.57E-09
+  - sw P[76] symbol_ber_lane3 1.25E-08
+  - sw P[77] symbol_ber_lane0 2.00E-08
+  - sw P[77] symbol_ber_lane1 6.96E-08
+  - sw P[77] symbol_ber_lane2 9.09E-10
+  - sw P[77] symbol_ber_lane3 7.44E-10
+  - sw P[78] symbol_ber_lane0 6.19E-10
+  - sw P[78] symbol_ber_lane1 6.42E-08
+  - sw P[78] symbol_ber_lane2 1.89E-07
+  - sw P[78] symbol_ber_lane3 7.39E-07
+  - sw P[79] symbol_ber_lane0 1.55E-08
+  - sw P[79] symbol_ber_lane1 1.45E-07
+  - sw P[79] symbol_ber_lane2 2.23E-08
+  - sw P[79] symbol_ber_lane3 1.53E-09
+  - sw P[80] symbol_ber_lane0 5.93E-09
+  - sw P[80] symbol_ber_lane1 1.17E-08
+  - sw P[80] symbol_ber_lane2 8.96E-08
+  - sw P[80] symbol_ber_lane3 1.14E-07
+2025-11-26 13:09:24 --> check_sw_symbol_ber_lane --> 检查射手端口每条lan的symbol_ber --> succeed
+2025-11-26 13:09:24 --> check_ca_symbol_ber_lane --> 检查天龙每条lan的symbol_ber --> start
+天龙shca_0每条lan的symbol_ber:
+  - 172.16.104.77_shca_0_symbol_ber_lane0 8.98E-09
+  - 172.16.104.77_shca_0_symbol_ber_lane1 2.08E-09
+  - 172.16.104.77_shca_0_symbol_ber_lane2 3.88E-09
+  - 172.16.104.77_shca_0_symbol_ber_lane3 1.36E-08
+  - 172.16.104.82_shca_0_symbol_ber_lane0 9.75E-10
+  - 172.16.104.82_shca_0_symbol_ber_lane1 1.62E-08
+  - 172.16.104.82_shca_0_symbol_ber_lane2 1.26E-09
+  - 172.16.104.82_shca_0_symbol_ber_lane3 1.54E-09
+  - 172.16.104.81_shca_0_symbol_ber_lane0 1.73E-08
+  - 172.16.104.81_shca_0_symbol_ber_lane1 5.45E-09
+  - 172.16.104.81_shca_0_symbol_ber_lane2 2.81E-08
+  - 172.16.104.81_shca_0_symbol_ber_lane3 4.91E-08
+  - 172.16.104.73_shca_0_symbol_ber_lane0 5.81E-09
+  - 172.16.104.73_shca_0_symbol_ber_lane1 5.25E-10
+  - 172.16.104.73_shca_0_symbol_ber_lane2 1.37E-09
+  - 172.16.104.73_shca_0_symbol_ber_lane3 1.54E-10
+  - 172.16.104.72_shca_0_symbol_ber_lane0 8.01E-09
+  - 172.16.104.72_shca_0_symbol_ber_lane1 1.96E-10
+  - 172.16.104.72_shca_0_symbol_ber_lane2 1.49E-07
+  - 172.16.104.72_shca_0_symbol_ber_lane3 4.50E-10
+  - 172.16.104.86_shca_0_symbol_ber_lane0 7.66E-08
+  - 172.16.104.86_shca_0_symbol_ber_lane1 8.62E-08
+  - 172.16.104.86_shca_0_symbol_ber_lane2 9.64E-08
+  - 172.16.104.86_shca_0_symbol_ber_lane3 4.47E-07
+  - 172.16.104.87_shca_0_symbol_ber_lane0 2.38E-09
+  - 172.16.104.87_shca_0_symbol_ber_lane1 1.19E-09
+  - 172.16.104.87_shca_0_symbol_ber_lane2 5.19E-10
+  - 172.16.104.87_shca_0_symbol_ber_lane3 2.89E-10
+  - 172.16.104.83_shca_0_symbol_ber_lane0 6.55E-08
+  - 172.16.104.83_shca_0_symbol_ber_lane1 2.15E-08
+  - 172.16.104.83_shca_0_symbol_ber_lane2 5.45E-09
+  - 172.16.104.83_shca_0_symbol_ber_lane3 9.02E-08
+  - 172.16.104.78_shca_0_symbol_ber_lane0 2.15E-08
+  - 172.16.104.78_shca_0_symbol_ber_lane1 8.73E-10
+  - 172.16.104.78_shca_0_symbol_ber_lane2 9.21E-10
+  - 172.16.104.78_shca_0_symbol_ber_lane3 1.67E-08
+  - 172.16.104.74_shca_0_symbol_ber_lane0 6.93E-10
+  - 172.16.104.74_shca_0_symbol_ber_lane1 2.04E-09
+  - 172.16.104.74_shca_0_symbol_ber_lane2 3.79E-09
+  - 172.16.104.74_shca_0_symbol_ber_lane3 1.35E-09
+  - 172.16.104.88_shca_0_symbol_ber_lane0 1.55E-10
+  - 172.16.104.88_shca_0_symbol_ber_lane1 3.74E-09
+  - 172.16.104.88_shca_0_symbol_ber_lane2 1.09E-09
+  - 172.16.104.88_shca_0_symbol_ber_lane3 2.85E-07
+  - 172.16.104.79_shca_0_symbol_ber_lane0 1.19E-08
+  - 172.16.104.79_shca_0_symbol_ber_lane1 2.70E-08
+  - 172.16.104.79_shca_0_symbol_ber_lane2 4.76E-08
+  - 172.16.104.79_shca_0_symbol_ber_lane3 5.72E-09
+  - 172.16.104.84_shca_0_symbol_ber_lane0 2.42E-08
+  - 172.16.104.84_shca_0_symbol_ber_lane1 1.76E-09
+  - 172.16.104.84_shca_0_symbol_ber_lane2 6.22E-09
+  - 172.16.104.84_shca_0_symbol_ber_lane3 4.68E-10
+  - 172.16.104.75_shca_0_symbol_ber_lane0 1.96E-10
+  - 172.16.104.75_shca_0_symbol_ber_lane1 4.58E-09
+  - 172.16.104.75_shca_0_symbol_ber_lane2 1.27E-10
+  - 172.16.104.75_shca_0_symbol_ber_lane3 7.93E-11
+  - 172.16.104.90_shca_0_symbol_ber_lane0 7.53E-09
+  - 172.16.104.90_shca_0_symbol_ber_lane1 2.14E-11
+  - 172.16.104.90_shca_0_symbol_ber_lane2 3.05E-09
+  - 172.16.104.90_shca_0_symbol_ber_lane3 8.58E-09
+  - 172.16.104.80_shca_0_symbol_ber_lane0 2.10E-09
+  - 172.16.104.80_shca_0_symbol_ber_lane1 2.65E-09
+  - 172.16.104.80_shca_0_symbol_ber_lane2 4.57E-07
+  - 172.16.104.80_shca_0_symbol_ber_lane3 1.26E-09
+  - 172.16.104.76_shca_0_symbol_ber_lane0 3.68E-09
+  - 172.16.104.76_shca_0_symbol_ber_lane1 3.33E-10
+  - 172.16.104.76_shca_0_symbol_ber_lane2 2.86E-09
+  - 172.16.104.76_shca_0_symbol_ber_lane3 1.62E-09
+  - 172.16.104.85_shca_0_symbol_ber_lane0 1.45E-08
+  - 172.16.104.85_shca_0_symbol_ber_lane1 7.11E-08
+  - 172.16.104.85_shca_0_symbol_ber_lane2 1.54E-07
+  - 172.16.104.85_shca_0_symbol_ber_lane3 8.69E-09
+  - 172.16.104.89_shca_0_symbol_ber_lane0 1.59E-11
+  - 172.16.104.89_shca_0_symbol_ber_lane1 7.43E-11
+  - 172.16.104.89_shca_0_symbol_ber_lane2 6.62E-08
+  - 172.16.104.89_shca_0_symbol_ber_lane3 4.85E-09
+  - 172.16.104.71_shca_0_symbol_ber_lane0 2.21E-09
+  - 172.16.104.71_shca_0_symbol_ber_lane1 1.71E-09
+  - 172.16.104.71_shca_0_symbol_ber_lane2 1.44E-10
+  - 172.16.104.71_shca_0_symbol_ber_lane3 4.84E-08
+天龙shca_1每条lan的symbol_ber:
+  - 172.16.104.77_shca_1_symbol_ber_lane0 1.19E-08
+  - 172.16.104.77_shca_1_symbol_ber_lane1 9.26E-10
+  - 172.16.104.77_shca_1_symbol_ber_lane2 3.73E-08
+  - 172.16.104.77_shca_1_symbol_ber_lane3 2.68E-10
+  - 172.16.104.82_shca_1_symbol_ber_lane0 1.61E-08
+  - 172.16.104.82_shca_1_symbol_ber_lane1 2.94E-09
+  - 172.16.104.82_shca_1_symbol_ber_lane2 5.25E-10
+  - 172.16.104.82_shca_1_symbol_ber_lane3 1.93E-09
+  - 172.16.104.81_shca_1_symbol_ber_lane0 1.20E-09
+  - 172.16.104.81_shca_1_symbol_ber_lane1 2.02E-09
+  - 172.16.104.81_shca_1_symbol_ber_lane2 9.46E-10
+  - 172.16.104.81_shca_1_symbol_ber_lane3 2.28E-09
+  - 172.16.104.73_shca_1_symbol_ber_lane0 2.37E-09
+  - 172.16.104.73_shca_1_symbol_ber_lane1 3.07E-08
+  - 172.16.104.73_shca_1_symbol_ber_lane2 2.35E-09
+  - 172.16.104.73_shca_1_symbol_ber_lane3 9.38E-09
+  - 172.16.104.72_shca_1_symbol_ber_lane0 2.75E-08
+  - 172.16.104.72_shca_1_symbol_ber_lane1 3.97E-06
+  - 172.16.104.72_shca_1_symbol_ber_lane2 4.29E-09
+  - 172.16.104.72_shca_1_symbol_ber_lane3 1.19E-08
+  - 172.16.104.86_shca_1_symbol_ber_lane0 2.24E-09
+  - 172.16.104.86_shca_1_symbol_ber_lane1 4.51E-09
+  - 172.16.104.86_shca_1_symbol_ber_lane2 6.54E-09
+  - 172.16.104.86_shca_1_symbol_ber_lane3 6.90E-08
+  - 172.16.104.87_shca_1_symbol_ber_lane0 5.27E-09
+  - 172.16.104.87_shca_1_symbol_ber_lane1 1.64E-09
+  - 172.16.104.87_shca_1_symbol_ber_lane2 1.18E-09
+  - 172.16.104.87_shca_1_symbol_ber_lane3 1.06E-08
+  - 172.16.104.83_shca_1_symbol_ber_lane0 8.26E-09
+  - 172.16.104.83_shca_1_symbol_ber_lane1 8.46E-08
+  - 172.16.104.83_shca_1_symbol_ber_lane2 2.03E-08
+  - 172.16.104.83_shca_1_symbol_ber_lane3 1.39E-06
+  - 172.16.104.74_shca_1_symbol_ber_lane0 4.40E-08
+  - 172.16.104.74_shca_1_symbol_ber_lane1 1.57E-08
+  - 172.16.104.74_shca_1_symbol_ber_lane2 8.58E-08
+  - 172.16.104.74_shca_1_symbol_ber_lane3 2.59E-08
+  - 172.16.104.78_shca_1_symbol_ber_lane0 4.74E-09
+  - 172.16.104.78_shca_1_symbol_ber_lane1 1.92E-08
+  - 172.16.104.78_shca_1_symbol_ber_lane2 1.06E-08
+  - 172.16.104.78_shca_1_symbol_ber_lane3 2.41E-09
+  - 172.16.104.88_shca_1_symbol_ber_lane0 3.53E-10
+  - 172.16.104.88_shca_1_symbol_ber_lane1 1.10E-09
+  - 172.16.104.88_shca_1_symbol_ber_lane2 3.47E-08
+  - 172.16.104.88_shca_1_symbol_ber_lane3 2.49E-09
+  - 172.16.104.79_shca_1_symbol_ber_lane0 3.55E-09
+  - 172.16.104.79_shca_1_symbol_ber_lane1 2.14E-09
+  - 172.16.104.79_shca_1_symbol_ber_lane2 8.73E-10
+  - 172.16.104.79_shca_1_symbol_ber_lane3 1.05E-08
+  - 172.16.104.84_shca_1_symbol_ber_lane0 1.34E-09
+  - 172.16.104.84_shca_1_symbol_ber_lane1 5.08E-10
+  - 172.16.104.84_shca_1_symbol_ber_lane2 1.44E-09
+  - 172.16.104.84_shca_1_symbol_ber_lane3 2.31E-10
+  - 172.16.104.90_shca_1_symbol_ber_lane0 6.01E-10
+  - 172.16.104.90_shca_1_symbol_ber_lane1 3.09E-09
+  - 172.16.104.90_shca_1_symbol_ber_lane2 3.58E-10
+  - 172.16.104.90_shca_1_symbol_ber_lane3 6.22E-11
+  - 172.16.104.75_shca_1_symbol_ber_lane0 3.59E-09
+  - 172.16.104.75_shca_1_symbol_ber_lane1 1.11E-08
+  - 172.16.104.75_shca_1_symbol_ber_lane2 9.00E-08
+  - 172.16.104.75_shca_1_symbol_ber_lane3 9.19E-10
+  - 172.16.104.80_shca_1_symbol_ber_lane0 2.62E-10
+  - 172.16.104.80_shca_1_symbol_ber_lane1 1.74E-10
+  - 172.16.104.80_shca_1_symbol_ber_lane2 1.71E-09
+  - 172.16.104.80_shca_1_symbol_ber_lane3 2.10E-10
+  - 172.16.104.76_shca_1_symbol_ber_lane0 6.15E-10
+  - 172.16.104.76_shca_1_symbol_ber_lane1 1.21E-08
+  - 172.16.104.76_shca_1_symbol_ber_lane2 3.23E-09
+  - 172.16.104.76_shca_1_symbol_ber_lane3 6.07E-09
+  - 172.16.104.85_shca_1_symbol_ber_lane0 1.80E-08
+  - 172.16.104.85_shca_1_symbol_ber_lane1 7.43E-09
+  - 172.16.104.85_shca_1_symbol_ber_lane2 1.41E-09
+  - 172.16.104.85_shca_1_symbol_ber_lane3 3.23E-10
+  - 172.16.104.89_shca_1_symbol_ber_lane0 5.17E-09
+  - 172.16.104.89_shca_1_symbol_ber_lane1 3.64E-08
+  - 172.16.104.89_shca_1_symbol_ber_lane2 1.10E-08
+  - 172.16.104.89_shca_1_symbol_ber_lane3 3.94E-07
+  - 172.16.104.71_shca_1_symbol_ber_lane0 15E-255
+  - 172.16.104.71_shca_1_symbol_ber_lane1 1.44E-10
+  - 172.16.104.71_shca_1_symbol_ber_lane2 1.12E-09
+  - 172.16.104.71_shca_1_symbol_ber_lane3 3.10E-07
+2025-11-26 13:09:25 --> check_ca_symbol_ber_lane --> 检查天龙每条lan的symbol_ber --> succeed
+2025-11-26 13:09:25 --> test_all_reduce_perf --> 联机all_reduce_perf测试 --> start
+# nThreads: 1 nGpus: 1 nRanks: 1 minBytes: 1048576 maxBytes: 17179869184 step: 2(factor) warmupIters: 5 iters: 20 agg iters: 1 validation: 1 graph: 0
+#
+# Using devices
+#   Rank  0 Pid  36619 on 6102216807828646 device  0 [0000:09:00.0] BW500SM
+#   Rank  1 Pid  36620 on 6102216807828646 device  1 [0000:36:00.0] BW500SM
+#   Rank  2 Pid  36621 on 6102216807828646 device  2 [0000:55:00.0] BW500SM
+#   Rank  3 Pid  36622 on 6102216807828646 device  3 [0000:77:00.0] BW500SM
+#   Rank  4 Pid  36623 on 6102216807828646 device  4 [0000:85:00.0] BW500SM
+#   Rank  5 Pid  36624 on 6102216807828646 device  5 [0000:b5:00.0] BW500SM
+#   Rank  6 Pid  36625 on 6102216807828646 device  6 [0000:d5:00.0] BW500SM
+#   Rank  7 Pid  36626 on 6102216807828646 device  7 [0000:f5:00.0] BW500SM
+#   Rank  8 Pid  13223 on 6102225607806626B device  0 [0000:09:00.0] BW500SM
+#   Rank  9 Pid  13224 on 6102225607806626B device  1 [0000:36:00.0] BW500SM
+#   Rank 10 Pid  13225 on 6102225607806626B device  2 [0000:55:00.0] BW500SM
+#   Rank 11 Pid  13226 on 6102225607806626B device  3 [0000:77:00.0] BW500SM
+#   Rank 12 Pid  13227 on 6102225607806626B device  4 [0000:85:00.0] BW500SM
+#   Rank 13 Pid  13228 on 6102225607806626B device  5 [0000:b5:00.0] BW500SM
+#   Rank 14 Pid  13229 on 6102225607806626B device  6 [0000:d5:00.0] BW500SM
+#   Rank 15 Pid  13230 on 6102225607806626B device  7 [0000:f5:00.0] BW500SM
+#   Rank 16 Pid  13169 on 6102225607806609A device  0 [0000:09:00.0] BW500SM
+#   Rank 17 Pid  13170 on 6102225607806609A device  1 [0000:36:00.0] BW500SM
+#   Rank 18 Pid  13171 on 6102225607806609A device  2 [0000:55:00.0] BW500SM
+#   Rank 19 Pid  13172 on 6102225607806609A device  3 [0000:77:00.0] BW500SM
+#   Rank 20 Pid  13173 on 6102225607806609A device  4 [0000:85:00.0] BW500SM
+#   Rank 21 Pid  13174 on 6102225607806609A device  5 [0000:b5:00.0] BW500SM
+#   Rank 22 Pid  13175 on 6102225607806609A device  6 [0000:d5:00.0] BW500SM
+#   Rank 23 Pid  13176 on 6102225607806609A device  7 [0000:f5:00.0] BW500SM
+#   Rank 24 Pid  13229 on 6102225607806609B device  0 [0000:09:00.0] BW500SM
+#   Rank 25 Pid  13230 on 6102225607806609B device  1 [0000:36:00.0] BW500SM
+#   Rank 26 Pid  13231 on 6102225607806609B device  2 [0000:55:00.0] BW500SM
+#   Rank 27 Pid  13232 on 6102225607806609B device  3 [0000:77:00.0] BW500SM
+#   Rank 28 Pid  13233 on 6102225607806609B device  4 [0000:85:00.0] BW500SM
+#   Rank 29 Pid  13234 on 6102225607806609B device  5 [0000:b5:00.0] BW500SM
+#   Rank 30 Pid  13235 on 6102225607806609B device  6 [0000:d5:00.0] BW500SM
+#   Rank 31 Pid  13236 on 6102225607806609B device  7 [0000:f5:00.0] BW500SM
+#   Rank 32 Pid  13159 on 6102225607806627A device  0 [0000:09:00.0] BW500SM
+#   Rank 33 Pid  13160 on 6102225607806627A device  1 [0000:36:00.0] BW500SM
+#   Rank 34 Pid  13161 on 6102225607806627A device  2 [0000:55:00.0] BW500SM
+#   Rank 35 Pid  13162 on 6102225607806627A device  3 [0000:77:00.0] BW500SM
+#   Rank 36 Pid  13163 on 6102225607806627A device  4 [0000:85:00.0] BW500SM
+#   Rank 37 Pid  13164 on 6102225607806627A device  5 [0000:b5:00.0] BW500SM
+#   Rank 38 Pid  13165 on 6102225607806627A device  6 [0000:d5:00.0] BW500SM
+#   Rank 39 Pid  13166 on 6102225607806627A device  7 [0000:f5:00.0] BW500SM
+#   Rank 40 Pid  13111 on 6102225607806627B device  0 [0000:09:00.0] BW500SM
+#   Rank 41 Pid  13112 on 6102225607806627B device  1 [0000:36:00.0] BW500SM
+#   Rank 42 Pid  13113 on 6102225607806627B device  2 [0000:55:00.0] BW500SM
+#   Rank 43 Pid  13114 on 6102225607806627B device  3 [0000:77:00.0] BW500SM
+#   Rank 44 Pid  13115 on 6102225607806627B device  4 [0000:85:00.0] BW500SM
+#   Rank 45 Pid  13116 on 6102225607806627B device  5 [0000:b5:00.0] BW500SM
+#   Rank 46 Pid  13117 on 6102225607806627B device  6 [0000:d5:00.0] BW500SM
+#   Rank 47 Pid  13118 on 6102225607806627B device  7 [0000:f5:00.0] BW500SM
+#   Rank 48 Pid  13344 on 6102225607806608A device  0 [0000:09:00.0] BW500SM
+#   Rank 49 Pid  13345 on 6102225607806608A device  1 [0000:36:00.0] BW500SM
+#   Rank 50 Pid  13346 on 6102225607806608A device  2 [0000:55:00.0] BW500SM
+#   Rank 51 Pid  13347 on 6102225607806608A device  3 [0000:77:00.0] BW500SM
+#   Rank 52 Pid  13348 on 6102225607806608A device  4 [0000:85:00.0] BW500SM
+#   Rank 53 Pid  13349 on 6102225607806608A device  5 [0000:b5:00.0] BW500SM
+#   Rank 54 Pid  13350 on 6102225607806608A device  6 [0000:d5:00.0] BW500SM
+#   Rank 55 Pid  13351 on 6102225607806608A device  7 [0000:f5:00.0] BW500SM
+#   Rank 56 Pid  13058 on 6102225607806608B device  0 [0000:09:00.0] BW500SM
+#   Rank 57 Pid  13059 on 6102225607806608B device  1 [0000:36:00.0] BW500SM
+#   Rank 58 Pid  13060 on 6102225607806608B device  2 [0000:55:00.0] BW500SM
+#   Rank 59 Pid  13061 on 6102225607806608B device  3 [0000:77:00.0] BW500SM
+#   Rank 60 Pid  13062 on 6102225607806608B device  4 [0000:85:00.0] BW500SM
+#   Rank 61 Pid  13063 on 6102225607806608B device  5 [0000:b5:00.0] BW500SM
+#   Rank 62 Pid  13064 on 6102225607806608B device  6 [0000:d5:00.0] BW500SM
+#   Rank 63 Pid  13065 on 6102225607806608B device  7 [0000:f5:00.0] BW500SM
+#   Rank 64 Pid  13181 on 6102206207806645A device  0 [0000:09:00.0] BW500SM
+#   Rank 65 Pid  13182 on 6102206207806645A device  1 [0000:36:00.0] BW500SM
+#   Rank 66 Pid  13183 on 6102206207806645A device  2 [0000:55:00.0] BW500SM
+#   Rank 67 Pid  13184 on 6102206207806645A device  3 [0000:77:00.0] BW500SM
+#   Rank 68 Pid  13185 on 6102206207806645A device  4 [0000:85:00.0] BW500SM
+#   Rank 69 Pid  13186 on 6102206207806645A device  5 [0000:b5:00.0] BW500SM
+#   Rank 70 Pid  13187 on 6102206207806645A device  6 [0000:d5:00.0] BW500SM
+#   Rank 71 Pid  13188 on 6102206207806645A device  7 [0000:f5:00.0] BW500SM
+#   Rank 72 Pid  13378 on 6102206207806645B device  0 [0000:09:00.0] BW500SM
+#   Rank 73 Pid  13379 on 6102206207806645B device  1 [0000:36:00.0] BW500SM
+#   Rank 74 Pid  13380 on 6102206207806645B device  2 [0000:55:00.0] BW500SM
+#   Rank 75 Pid  13381 on 6102206207806645B device  3 [0000:77:00.0] BW500SM
+#   Rank 76 Pid  13382 on 6102206207806645B device  4 [0000:85:00.0] BW500SM
+#   Rank 77 Pid  13383 on 6102206207806645B device  5 [0000:b5:00.0] BW500SM
+#   Rank 78 Pid  13384 on 6102206207806645B device  6 [0000:d5:00.0] BW500SM
+#   Rank 79 Pid  13385 on 6102206207806645B device  7 [0000:f5:00.0] BW500SM
+#   Rank 80 Pid  13170 on 6102225607806607A device  0 [0000:09:00.0] BW500SM
+#   Rank 81 Pid  13171 on 6102225607806607A device  1 [0000:36:00.0] BW500SM
+#   Rank 82 Pid  13172 on 6102225607806607A device  2 [0000:55:00.0] BW500SM
+#   Rank 83 Pid  13173 on 6102225607806607A device  3 [0000:77:00.0] BW500SM
+#   Rank 84 Pid  13174 on 6102225607806607A device  4 [0000:85:00.0] BW500SM
+#   Rank 85 Pid  13175 on 6102225607806607A device  5 [0000:b5:00.0] BW500SM
+#   Rank 86 Pid  13176 on 6102225607806607A device  6 [0000:d5:00.0] BW500SM
+#   Rank 87 Pid  13177 on 6102225607806607A device  7 [0000:f5:00.0] BW500SM
+#   Rank 88 Pid  13366 on 6102225607806607B device  0 [0000:09:00.0] BW500SM
+#   Rank 89 Pid  13367 on 6102225607806607B device  1 [0000:36:00.0] BW500SM
+#   Rank 90 Pid  13368 on 6102225607806607B device  2 [0000:55:00.0] BW500SM
+#   Rank 91 Pid  13369 on 6102225607806607B device  3 [0000:77:00.0] BW500SM
+#   Rank 92 Pid  13370 on 6102225607806607B device  4 [0000:85:00.0] BW500SM
+#   Rank 93 Pid  13371 on 6102225607806607B device  5 [0000:b5:00.0] BW500SM
+#   Rank 94 Pid  13372 on 6102225607806607B device  6 [0000:d5:00.0] BW500SM
+#   Rank 95 Pid  13373 on 6102225607806607B device  7 [0000:f5:00.0] BW500SM
+#   Rank 96 Pid  13027 on 6102225607806629A device  0 [0000:09:00.0] BW500SM
+#   Rank 97 Pid  13028 on 6102225607806629A device  1 [0000:36:00.0] BW500SM
+#   Rank 98 Pid  13029 on 6102225607806629A device  2 [0000:55:00.0] BW500SM
+#   Rank 99 Pid  13030 on 6102225607806629A device  3 [0000:77:00.0] BW500SM
+#   Rank 100 Pid  13031 on 6102225607806629A device  4 [0000:85:00.0] BW500SM
+#   Rank 101 Pid  13032 on 6102225607806629A device  5 [0000:b5:00.0] BW500SM
+#   Rank 102 Pid  13033 on 6102225607806629A device  6 [0000:d5:00.0] BW500SM
+#   Rank 103 Pid  13034 on 6102225607806629A device  7 [0000:f5:00.0] BW500SM
+#   Rank 104 Pid  13203 on 6102225607806629B device  0 [0000:09:00.0] BW500SM
+#   Rank 105 Pid  13204 on 6102225607806629B device  1 [0000:36:00.0] BW500SM
+#   Rank 106 Pid  13205 on 6102225607806629B device  2 [0000:55:00.0] BW500SM
+#   Rank 107 Pid  13206 on 6102225607806629B device  3 [0000:77:00.0] BW500SM
+#   Rank 108 Pid  13207 on 6102225607806629B device  4 [0000:85:00.0] BW500SM
+#   Rank 109 Pid  13208 on 6102225607806629B device  5 [0000:b5:00.0] BW500SM
+#   Rank 110 Pid  13209 on 6102225607806629B device  6 [0000:d5:00.0] BW500SM
+#   Rank 111 Pid  13210 on 6102225607806629B device  7 [0000:f5:00.0] BW500SM
+#   Rank 112 Pid  13001 on 6102225607806606A device  0 [0000:09:00.0] BW500SM
+#   Rank 113 Pid  13002 on 6102225607806606A device  1 [0000:36:00.0] BW500SM
+#   Rank 114 Pid  13003 on 6102225607806606A device  2 [0000:55:00.0] BW500SM
+#   Rank 115 Pid  13004 on 6102225607806606A device  3 [0000:77:00.0] BW500SM
+#   Rank 116 Pid  13005 on 6102225607806606A device  4 [0000:85:00.0] BW500SM
+#   Rank 117 Pid  13006 on 6102225607806606A device  5 [0000:b5:00.0] BW500SM
+#   Rank 118 Pid  13007 on 6102225607806606A device  6 [0000:d5:00.0] BW500SM
+#   Rank 119 Pid  13008 on 6102225607806606A device  7 [0000:f5:00.0] BW500SM
+#   Rank 120 Pid  13302 on 6102225607806606B device  0 [0000:09:00.0] BW500SM
+#   Rank 121 Pid  13303 on 6102225607806606B device  1 [0000:36:00.0] BW500SM
+#   Rank 122 Pid  13304 on 6102225607806606B device  2 [0000:55:00.0] BW500SM
+#   Rank 123 Pid  13305 on 6102225607806606B device  3 [0000:77:00.0] BW500SM
+#   Rank 124 Pid  13306 on 6102225607806606B device  4 [0000:85:00.0] BW500SM
+#   Rank 125 Pid  13307 on 6102225607806606B device  5 [0000:b5:00.0] BW500SM
+#   Rank 126 Pid  13308 on 6102225607806606B device  6 [0000:d5:00.0] BW500SM
+#   Rank 127 Pid  13309 on 6102225607806606B device  7 [0000:f5:00.0] BW500SM
+#   Rank 128 Pid  13104 on 6102225607806630A device  0 [0000:09:00.0] BW500SM
+#   Rank 129 Pid  13105 on 6102225607806630A device  1 [0000:36:00.0] BW500SM
+#   Rank 130 Pid  13106 on 6102225607806630A device  2 [0000:55:00.0] BW500SM
+#   Rank 131 Pid  13107 on 6102225607806630A device  3 [0000:77:00.0] BW500SM
+#   Rank 132 Pid  13108 on 6102225607806630A device  4 [0000:85:00.0] BW500SM
+#   Rank 133 Pid  13109 on 6102225607806630A device  5 [0000:b5:00.0] BW500SM
+#   Rank 134 Pid  13110 on 6102225607806630A device  6 [0000:d5:00.0] BW500SM
+#   Rank 135 Pid  13111 on 6102225607806630A device  7 [0000:f5:00.0] BW500SM
+#   Rank 136 Pid  13171 on 6102225607806630B device  0 [0000:09:00.0] BW500SM
+#   Rank 137 Pid  13172 on 6102225607806630B device  1 [0000:36:00.0] BW500SM
+#   Rank 138 Pid  13173 on 6102225607806630B device  2 [0000:55:00.0] BW500SM
+#   Rank 139 Pid  13174 on 6102225607806630B device  3 [0000:77:00.0] BW500SM
+#   Rank 140 Pid  13175 on 6102225607806630B device  4 [0000:85:00.0] BW500SM
+#   Rank 141 Pid  13176 on 6102225607806630B device  5 [0000:b5:00.0] BW500SM
+#   Rank 142 Pid  13177 on 6102225607806630B device  6 [0000:d5:00.0] BW500SM
+#   Rank 143 Pid  13178 on 6102225607806630B device  7 [0000:f5:00.0] BW500SM
+#   Rank 144 Pid  13121 on 6102206207806646A device  0 [0000:09:00.0] BW500SM
+#   Rank 145 Pid  13122 on 6102206207806646A device  1 [0000:36:00.0] BW500SM
+#   Rank 146 Pid  13123 on 6102206207806646A device  2 [0000:55:00.0] BW500SM
+#   Rank 147 Pid  13124 on 6102206207806646A device  3 [0000:77:00.0] BW500SM
+#   Rank 148 Pid  13125 on 6102206207806646A device  4 [0000:85:00.0] BW500SM
+#   Rank 149 Pid  13126 on 6102206207806646A device  5 [0000:b5:00.0] BW500SM
+#   Rank 150 Pid  13127 on 6102206207806646A device  6 [0000:d5:00.0] BW500SM
+#   Rank 151 Pid  13128 on 6102206207806646A device  7 [0000:f5:00.0] BW500SM
+#   Rank 152 Pid  13275 on 6102206207806646B device  0 [0000:09:00.0] BW500SM
+#   Rank 153 Pid  13276 on 6102206207806646B device  1 [0000:36:00.0] BW500SM
+#   Rank 154 Pid  13277 on 6102206207806646B device  2 [0000:55:00.0] BW500SM
+#   Rank 155 Pid  13278 on 6102206207806646B device  3 [0000:77:00.0] BW500SM
+#   Rank 156 Pid  13279 on 6102206207806646B device  4 [0000:85:00.0] BW500SM
+#   Rank 157 Pid  13280 on 6102206207806646B device  5 [0000:b5:00.0] BW500SM
+#   Rank 158 Pid  13281 on 6102206207806646B device  6 [0000:d5:00.0] BW500SM
+#   Rank 159 Pid  13282 on 6102206207806646B device  7 [0000:f5:00.0] BW500SM
+#
+#                                                              out-of-place                       in-place          
+#       size         count      type   redop    root     time   algbw   busbw #wrong     time   algbw   busbw #wrong
+#        (B)    (elements)                               (us)  (GB/s)  (GB/s)            (us)  (GB/s)  (GB/s)       
+     1048576        262144     float     sum      -1   2680.8    0.39    0.78      0   2392.2    0.44    0.87      0
+     2097152        524288     float     sum      -1   3250.7    0.65    1.28      0   3336.3    0.63    1.25      0
+     4194304       1048576     float     sum      -1   6518.1    0.64    1.28      0   6565.1    0.64    1.27      0
+     8388608       2097152     float     sum      -1    39363    0.21    0.42      0    39572    0.21    0.42      0
+    16777216       4194304     float     sum      -1    39774    0.42    0.84      0    40022    0.42    0.83      0
+    33554432       8388608     float     sum      -1    39380    0.85    1.69      0    39330    0.85    1.70      0
+    67108864      16777216     float     sum      -1    40009    1.68    3.33      0    40143    1.67    3.32      0
+   134217728      33554432     float     sum      -1    45375    2.96    5.88      0    45379    2.96    5.88      0
+   268435456      67108864     float     sum      -1    45147    5.95   11.82      0    45718    5.87   11.67      0
+   536870912     134217728     float     sum      -1    56431    9.51   18.91      0    56571    9.49   18.86      0
+  1073741824     268435456     float     sum      -1    60549   17.73   35.24      0    60759   17.67   35.12      0
+  2147483648     536870912     float     sum      -1    75568   28.42   56.48      0    75671   28.38   56.40      0
+  4294967296    1073741824     float     sum      -1   121069   35.48   70.51      0   121045   35.48   70.52      0
+  8589934592    2147483648     float     sum      -1   242424   35.43   70.42      0   242534   35.42   70.39      0
+ 17179869184    4294967296     float     sum      -1   479326   35.84   71.24      0   479334   35.84   71.23      0
+# Errors with asterisks indicate errors that have exceeded the maximum threshold.
+# Out of bounds values : 0 OK
+# Avg bus bandwidth    : 23.3291 
+#
+2025-11-26 13:10:40 --> test_all_reduce_perf --> 联机all_reduce_perf测试 --> succeed
+2025-11-26 13:10:40 --> check_sw_perfquery --> 检查射手端口计数器信息 --> start
+射手端口计数器:
+  - sw P[1] SymbolErrorCounter -> 0
+  - sw P[1] LinkDownedCounter -> 0
+  - sw P[1] PortRcvErrors -> 0
+  - sw P[1] PortXmitDiscards -> 0
+  - sw P[1] LocalLinkIntegrityErrors -> 0
+  - sw P[1] ExcessiveBufferOverrunErrors -> 0
+  - sw P[1] VL15Dropped -> 0
+  - sw P[1] QP1Dropped -> 0
+  - sw P[2] SymbolErrorCounter -> 0
+  - sw P[2] LinkDownedCounter -> 0
+  - sw P[2] PortRcvErrors -> 0
+  - sw P[2] PortXmitDiscards -> 0
+  - sw P[2] LocalLinkIntegrityErrors -> 0
+  - sw P[2] ExcessiveBufferOverrunErrors -> 0
+  - sw P[2] VL15Dropped -> 0
+  - sw P[2] QP1Dropped -> 0
+  - sw P[3] SymbolErrorCounter -> 0
+  - sw P[3] LinkDownedCounter -> 0
+  - sw P[3] PortRcvErrors -> 0
+  - sw P[3] PortXmitDiscards -> 0
+  - sw P[3] LocalLinkIntegrityErrors -> 0
+  - sw P[3] ExcessiveBufferOverrunErrors -> 0
+  - sw P[3] VL15Dropped -> 0
+  - sw P[3] QP1Dropped -> 0
+  - sw P[4] SymbolErrorCounter -> 0
+  - sw P[4] LinkDownedCounter -> 0
+  - sw P[4] PortRcvErrors -> 0
+  - sw P[4] PortXmitDiscards -> 0
+  - sw P[4] LocalLinkIntegrityErrors -> 0
+  - sw P[4] ExcessiveBufferOverrunErrors -> 0
+  - sw P[4] VL15Dropped -> 0
+  - sw P[4] QP1Dropped -> 0
+  - sw P[5] SymbolErrorCounter -> 0
+  - sw P[5] LinkDownedCounter -> 0
+  - sw P[5] PortRcvErrors -> 0
+  - sw P[5] PortXmitDiscards -> 0
+  - sw P[5] LocalLinkIntegrityErrors -> 0
+  - sw P[5] ExcessiveBufferOverrunErrors -> 0
+  - sw P[5] VL15Dropped -> 0
+  - sw P[5] QP1Dropped -> 0
+  - sw P[6] SymbolErrorCounter -> 0
+  - sw P[6] LinkDownedCounter -> 0
+  - sw P[6] PortRcvErrors -> 0
+  - sw P[6] PortXmitDiscards -> 0
+  - sw P[6] LocalLinkIntegrityErrors -> 0
+  - sw P[6] ExcessiveBufferOverrunErrors -> 0
+  - sw P[6] VL15Dropped -> 0
+  - sw P[6] QP1Dropped -> 0
+  - sw P[7] SymbolErrorCounter -> 0
+  - sw P[7] LinkDownedCounter -> 0
+  - sw P[7] PortRcvErrors -> 0
+  - sw P[7] PortXmitDiscards -> 0
+  - sw P[7] LocalLinkIntegrityErrors -> 0
+  - sw P[7] ExcessiveBufferOverrunErrors -> 0
+  - sw P[7] VL15Dropped -> 0
+  - sw P[7] QP1Dropped -> 0
+  - sw P[8] SymbolErrorCounter -> 0
+  - sw P[8] LinkDownedCounter -> 0
+  - sw P[8] PortRcvErrors -> 0
+  - sw P[8] PortXmitDiscards -> 0
+  - sw P[8] LocalLinkIntegrityErrors -> 0
+  - sw P[8] ExcessiveBufferOverrunErrors -> 0
+  - sw P[8] VL15Dropped -> 0
+  - sw P[8] QP1Dropped -> 0
+  - sw P[9] SymbolErrorCounter -> 0
+  - sw P[9] LinkDownedCounter -> 0
+  - sw P[9] PortRcvErrors -> 0
+  - sw P[9] PortXmitDiscards -> 0
+  - sw P[9] LocalLinkIntegrityErrors -> 0
+  - sw P[9] ExcessiveBufferOverrunErrors -> 0
+  - sw P[9] VL15Dropped -> 0
+  - sw P[9] QP1Dropped -> 0
+  - sw P[10] SymbolErrorCounter -> 0
+  - sw P[10] LinkDownedCounter -> 0
+  - sw P[10] PortRcvErrors -> 0
+  - sw P[10] PortXmitDiscards -> 0
+  - sw P[10] LocalLinkIntegrityErrors -> 0
+  - sw P[10] ExcessiveBufferOverrunErrors -> 0
+  - sw P[10] VL15Dropped -> 0
+  - sw P[10] QP1Dropped -> 0
+  - sw P[11] SymbolErrorCounter -> 0
+  - sw P[11] LinkDownedCounter -> 0
+  - sw P[11] PortRcvErrors -> 0
+  - sw P[11] PortXmitDiscards -> 0
+  - sw P[11] LocalLinkIntegrityErrors -> 0
+  - sw P[11] ExcessiveBufferOverrunErrors -> 0
+  - sw P[11] VL15Dropped -> 0
+  - sw P[11] QP1Dropped -> 0
+  - sw P[12] SymbolErrorCounter -> 0
+  - sw P[12] LinkDownedCounter -> 0
+  - sw P[12] PortRcvErrors -> 0
+  - sw P[12] PortXmitDiscards -> 0
+  - sw P[12] LocalLinkIntegrityErrors -> 0
+  - sw P[12] ExcessiveBufferOverrunErrors -> 0
+  - sw P[12] VL15Dropped -> 0
+  - sw P[12] QP1Dropped -> 0
+  - sw P[13] SymbolErrorCounter -> 0
+  - sw P[13] LinkDownedCounter -> 0
+  - sw P[13] PortRcvErrors -> 0
+  - sw P[13] PortXmitDiscards -> 0
+  - sw P[13] LocalLinkIntegrityErrors -> 0
+  - sw P[13] ExcessiveBufferOverrunErrors -> 0
+  - sw P[13] VL15Dropped -> 0
+  - sw P[13] QP1Dropped -> 0
+  - sw P[14] SymbolErrorCounter -> 0
+  - sw P[14] LinkDownedCounter -> 0
+  - sw P[14] PortRcvErrors -> 0
+  - sw P[14] PortXmitDiscards -> 0
+  - sw P[14] LocalLinkIntegrityErrors -> 0
+  - sw P[14] ExcessiveBufferOverrunErrors -> 0
+  - sw P[14] VL15Dropped -> 0
+  - sw P[14] QP1Dropped -> 0
+  - sw P[15] SymbolErrorCounter -> 0
+  - sw P[15] LinkDownedCounter -> 0
+  - sw P[15] PortRcvErrors -> 0
+  - sw P[15] PortXmitDiscards -> 0
+  - sw P[15] LocalLinkIntegrityErrors -> 0
+  - sw P[15] ExcessiveBufferOverrunErrors -> 0
+  - sw P[15] VL15Dropped -> 0
+  - sw P[15] QP1Dropped -> 0
+  - sw P[16] SymbolErrorCounter -> 0
+  - sw P[16] LinkDownedCounter -> 0
+  - sw P[16] PortRcvErrors -> 0
+  - sw P[16] PortXmitDiscards -> 0
+  - sw P[16] LocalLinkIntegrityErrors -> 0
+  - sw P[16] ExcessiveBufferOverrunErrors -> 0
+  - sw P[16] VL15Dropped -> 0
+  - sw P[16] QP1Dropped -> 0
+  - sw P[17] SymbolErrorCounter -> 0
+  - sw P[17] LinkDownedCounter -> 0
+  - sw P[17] PortRcvErrors -> 0
+  - sw P[17] PortXmitDiscards -> 0
+  - sw P[17] LocalLinkIntegrityErrors -> 0
+  - sw P[17] ExcessiveBufferOverrunErrors -> 0
+  - sw P[17] VL15Dropped -> 0
+  - sw P[17] QP1Dropped -> 0
+  - sw P[18] SymbolErrorCounter -> 0
+  - sw P[18] LinkDownedCounter -> 0
+  - sw P[18] PortRcvErrors -> 0
+  - sw P[18] PortXmitDiscards -> 0
+  - sw P[18] LocalLinkIntegrityErrors -> 0
+  - sw P[18] ExcessiveBufferOverrunErrors -> 0
+  - sw P[18] VL15Dropped -> 0
+  - sw P[18] QP1Dropped -> 0
+  - sw P[19] SymbolErrorCounter -> 0
+  - sw P[19] LinkDownedCounter -> 0
+  - sw P[19] PortRcvErrors -> 0
+  - sw P[19] PortXmitDiscards -> 0
+  - sw P[19] LocalLinkIntegrityErrors -> 0
+  - sw P[19] ExcessiveBufferOverrunErrors -> 0
+  - sw P[19] VL15Dropped -> 0
+  - sw P[19] QP1Dropped -> 0
+  - sw P[20] SymbolErrorCounter -> 0
+  - sw P[20] LinkDownedCounter -> 0
+  - sw P[20] PortRcvErrors -> 0
+  - sw P[20] PortXmitDiscards -> 0
+  - sw P[20] LocalLinkIntegrityErrors -> 0
+  - sw P[20] ExcessiveBufferOverrunErrors -> 0
+  - sw P[20] VL15Dropped -> 0
+  - sw P[20] QP1Dropped -> 0
+  - sw P[21] SymbolErrorCounter -> 0
+  - sw P[21] LinkDownedCounter -> 0
+  - sw P[21] PortRcvErrors -> 0
+  - sw P[21] PortXmitDiscards -> 0
+  - sw P[21] LocalLinkIntegrityErrors -> 0
+  - sw P[21] ExcessiveBufferOverrunErrors -> 0
+  - sw P[21] VL15Dropped -> 0
+  - sw P[21] QP1Dropped -> 0
+  - sw P[22] SymbolErrorCounter -> 0
+  - sw P[22] LinkDownedCounter -> 0
+  - sw P[22] PortRcvErrors -> 0
+  - sw P[22] PortXmitDiscards -> 0
+  - sw P[22] LocalLinkIntegrityErrors -> 0
+  - sw P[22] ExcessiveBufferOverrunErrors -> 0
+  - sw P[22] VL15Dropped -> 0
+  - sw P[22] QP1Dropped -> 0
+  - sw P[23] SymbolErrorCounter -> 0
+  - sw P[23] LinkDownedCounter -> 0
+  - sw P[23] PortRcvErrors -> 0
+  - sw P[23] PortXmitDiscards -> 0
+  - sw P[23] LocalLinkIntegrityErrors -> 0
+  - sw P[23] ExcessiveBufferOverrunErrors -> 0
+  - sw P[23] VL15Dropped -> 0
+  - sw P[23] QP1Dropped -> 0
+  - sw P[24] SymbolErrorCounter -> 0
+  - sw P[24] LinkDownedCounter -> 0
+  - sw P[24] PortRcvErrors -> 0
+  - sw P[24] PortXmitDiscards -> 0
+  - sw P[24] LocalLinkIntegrityErrors -> 0
+  - sw P[24] ExcessiveBufferOverrunErrors -> 0
+  - sw P[24] VL15Dropped -> 0
+  - sw P[24] QP1Dropped -> 0
+  - sw P[25] SymbolErrorCounter -> 0
+  - sw P[25] LinkDownedCounter -> 0
+  - sw P[25] PortRcvErrors -> 0
+  - sw P[25] PortXmitDiscards -> 0
+  - sw P[25] LocalLinkIntegrityErrors -> 0
+  - sw P[25] ExcessiveBufferOverrunErrors -> 0
+  - sw P[25] VL15Dropped -> 0
+  - sw P[25] QP1Dropped -> 0
+  - sw P[26] SymbolErrorCounter -> 0
+  - sw P[26] LinkDownedCounter -> 0
+  - sw P[26] PortRcvErrors -> 0
+  - sw P[26] PortXmitDiscards -> 0
+  - sw P[26] LocalLinkIntegrityErrors -> 0
+  - sw P[26] ExcessiveBufferOverrunErrors -> 0
+  - sw P[26] VL15Dropped -> 0
+  - sw P[26] QP1Dropped -> 0
+  - sw P[27] SymbolErrorCounter -> 0
+  - sw P[27] LinkDownedCounter -> 0
+  - sw P[27] PortRcvErrors -> 0
+  - sw P[27] PortXmitDiscards -> 0
+  - sw P[27] LocalLinkIntegrityErrors -> 0
+  - sw P[27] ExcessiveBufferOverrunErrors -> 0
+  - sw P[27] VL15Dropped -> 0
+  - sw P[27] QP1Dropped -> 0
+  - sw P[28] SymbolErrorCounter -> 0
+  - sw P[28] LinkDownedCounter -> 0
+  - sw P[28] PortRcvErrors -> 0
+  - sw P[28] PortXmitDiscards -> 0
+  - sw P[28] LocalLinkIntegrityErrors -> 0
+  - sw P[28] ExcessiveBufferOverrunErrors -> 0
+  - sw P[28] VL15Dropped -> 0
+  - sw P[28] QP1Dropped -> 0
+  - sw P[29] SymbolErrorCounter -> 0
+  - sw P[29] LinkDownedCounter -> 0
+  - sw P[29] PortRcvErrors -> 0
+  - sw P[29] PortXmitDiscards -> 0
+  - sw P[29] LocalLinkIntegrityErrors -> 0
+  - sw P[29] ExcessiveBufferOverrunErrors -> 0
+  - sw P[29] VL15Dropped -> 0
+  - sw P[29] QP1Dropped -> 0
+  - sw P[30] SymbolErrorCounter -> 0
+  - sw P[30] LinkDownedCounter -> 0
+  - sw P[30] PortRcvErrors -> 0
+  - sw P[30] PortXmitDiscards -> 0
+  - sw P[30] LocalLinkIntegrityErrors -> 0
+  - sw P[30] ExcessiveBufferOverrunErrors -> 0
+  - sw P[30] VL15Dropped -> 0
+  - sw P[30] QP1Dropped -> 0
+  - sw P[31] SymbolErrorCounter -> 0
+  - sw P[31] LinkDownedCounter -> 0
+  - sw P[31] PortRcvErrors -> 0
+  - sw P[31] PortXmitDiscards -> 0
+  - sw P[31] LocalLinkIntegrityErrors -> 0
+  - sw P[31] ExcessiveBufferOverrunErrors -> 0
+  - sw P[31] VL15Dropped -> 0
+  - sw P[31] QP1Dropped -> 0
+  - sw P[32] SymbolErrorCounter -> 0
+  - sw P[32] LinkDownedCounter -> 0
+  - sw P[32] PortRcvErrors -> 0
+  - sw P[32] PortXmitDiscards -> 0
+  - sw P[32] LocalLinkIntegrityErrors -> 0
+  - sw P[32] ExcessiveBufferOverrunErrors -> 0
+  - sw P[32] VL15Dropped -> 0
+  - sw P[32] QP1Dropped -> 0
+  - sw P[33] SymbolErrorCounter -> 0
+  - sw P[33] LinkDownedCounter -> 0
+  - sw P[33] PortRcvErrors -> 0
+  - sw P[33] PortXmitDiscards -> 0
+  - sw P[33] LocalLinkIntegrityErrors -> 0
+  - sw P[33] ExcessiveBufferOverrunErrors -> 0
+  - sw P[33] VL15Dropped -> 0
+  - sw P[33] QP1Dropped -> 0
+  - sw P[34] SymbolErrorCounter -> 0
+  - sw P[34] LinkDownedCounter -> 0
+  - sw P[34] PortRcvErrors -> 0
+  - sw P[34] PortXmitDiscards -> 0
+  - sw P[34] LocalLinkIntegrityErrors -> 0
+  - sw P[34] ExcessiveBufferOverrunErrors -> 0
+  - sw P[34] VL15Dropped -> 0
+  - sw P[34] QP1Dropped -> 0
+  - sw P[35] SymbolErrorCounter -> 0
+  - sw P[35] LinkDownedCounter -> 0
+  - sw P[35] PortRcvErrors -> 0
+  - sw P[35] PortXmitDiscards -> 0
+  - sw P[35] LocalLinkIntegrityErrors -> 0
+  - sw P[35] ExcessiveBufferOverrunErrors -> 0
+  - sw P[35] VL15Dropped -> 0
+  - sw P[35] QP1Dropped -> 0
+  - sw P[36] SymbolErrorCounter -> 0
+  - sw P[36] LinkDownedCounter -> 0
+  - sw P[36] PortRcvErrors -> 0
+  - sw P[36] PortXmitDiscards -> 0
+  - sw P[36] LocalLinkIntegrityErrors -> 0
+  - sw P[36] ExcessiveBufferOverrunErrors -> 0
+  - sw P[36] VL15Dropped -> 0
+  - sw P[36] QP1Dropped -> 0
+  - sw P[37] SymbolErrorCounter -> 0
+  - sw P[37] LinkDownedCounter -> 0
+  - sw P[37] PortRcvErrors -> 0
+  - sw P[37] PortXmitDiscards -> 0
+  - sw P[37] LocalLinkIntegrityErrors -> 0
+  - sw P[37] ExcessiveBufferOverrunErrors -> 0
+  - sw P[37] VL15Dropped -> 0
+  - sw P[37] QP1Dropped -> 0
+  - sw P[38] SymbolErrorCounter -> 0
+  - sw P[38] LinkDownedCounter -> 0
+  - sw P[38] PortRcvErrors -> 0
+  - sw P[38] PortXmitDiscards -> 0
+  - sw P[38] LocalLinkIntegrityErrors -> 0
+  - sw P[38] ExcessiveBufferOverrunErrors -> 0
+  - sw P[38] VL15Dropped -> 0
+  - sw P[38] QP1Dropped -> 0
+  - sw P[39] SymbolErrorCounter -> 0
+  - sw P[39] LinkDownedCounter -> 0
+  - sw P[39] PortRcvErrors -> 0
+  - sw P[39] PortXmitDiscards -> 0
+  - sw P[39] LocalLinkIntegrityErrors -> 0
+  - sw P[39] ExcessiveBufferOverrunErrors -> 0
+  - sw P[39] VL15Dropped -> 0
+  - sw P[39] QP1Dropped -> 0
+  - sw P[40] SymbolErrorCounter -> 0
+  - sw P[40] LinkDownedCounter -> 0
+  - sw P[40] PortRcvErrors -> 0
+  - sw P[40] PortXmitDiscards -> 0
+  - sw P[40] LocalLinkIntegrityErrors -> 0
+  - sw P[40] ExcessiveBufferOverrunErrors -> 0
+  - sw P[40] VL15Dropped -> 0
+  - sw P[40] QP1Dropped -> 0
+  - sw P[41] SymbolErrorCounter -> 0
+  - sw P[41] LinkDownedCounter -> 0
+  - sw P[41] PortRcvErrors -> 0
+  - sw P[41] PortXmitDiscards -> 0
+  - sw P[41] LocalLinkIntegrityErrors -> 0
+  - sw P[41] ExcessiveBufferOverrunErrors -> 0
+  - sw P[41] VL15Dropped -> 0
+  - sw P[41] QP1Dropped -> 0
+  - sw P[42] SymbolErrorCounter -> 0
+  - sw P[42] LinkDownedCounter -> 0
+  - sw P[42] PortRcvErrors -> 0
+  - sw P[42] PortXmitDiscards -> 0
+  - sw P[42] LocalLinkIntegrityErrors -> 0
+  - sw P[42] ExcessiveBufferOverrunErrors -> 0
+  - sw P[42] VL15Dropped -> 0
+  - sw P[42] QP1Dropped -> 0
+  - sw P[43] SymbolErrorCounter -> 0
+  - sw P[43] LinkDownedCounter -> 0
+  - sw P[43] PortRcvErrors -> 0
+  - sw P[43] PortXmitDiscards -> 0
+  - sw P[43] LocalLinkIntegrityErrors -> 0
+  - sw P[43] ExcessiveBufferOverrunErrors -> 0
+  - sw P[43] VL15Dropped -> 0
+  - sw P[43] QP1Dropped -> 0
+  - sw P[44] SymbolErrorCounter -> 0
+  - sw P[44] LinkDownedCounter -> 0
+  - sw P[44] PortRcvErrors -> 0
+  - sw P[44] PortXmitDiscards -> 0
+  - sw P[44] LocalLinkIntegrityErrors -> 0
+  - sw P[44] ExcessiveBufferOverrunErrors -> 0
+  - sw P[44] VL15Dropped -> 0
+  - sw P[44] QP1Dropped -> 0
+  - sw P[45] SymbolErrorCounter -> 0
+  - sw P[45] LinkDownedCounter -> 0
+  - sw P[45] PortRcvErrors -> 0
+  - sw P[45] PortXmitDiscards -> 0
+  - sw P[45] LocalLinkIntegrityErrors -> 0
+  - sw P[45] ExcessiveBufferOverrunErrors -> 0
+  - sw P[45] VL15Dropped -> 0
+  - sw P[45] QP1Dropped -> 0
+  - sw P[46] SymbolErrorCounter -> 0
+  - sw P[46] LinkDownedCounter -> 0
+  - sw P[46] PortRcvErrors -> 0
+  - sw P[46] PortXmitDiscards -> 0
+  - sw P[46] LocalLinkIntegrityErrors -> 0
+  - sw P[46] ExcessiveBufferOverrunErrors -> 0
+  - sw P[46] VL15Dropped -> 0
+  - sw P[46] QP1Dropped -> 0
+  - sw P[47] SymbolErrorCounter -> 0
+  - sw P[47] LinkDownedCounter -> 0
+  - sw P[47] PortRcvErrors -> 0
+  - sw P[47] PortXmitDiscards -> 0
+  - sw P[47] LocalLinkIntegrityErrors -> 0
+  - sw P[47] ExcessiveBufferOverrunErrors -> 0
+  - sw P[47] VL15Dropped -> 0
+  - sw P[47] QP1Dropped -> 0
+  - sw P[48] SymbolErrorCounter -> 0
+  - sw P[48] LinkDownedCounter -> 0
+  - sw P[48] PortRcvErrors -> 0
+  - sw P[48] PortXmitDiscards -> 0
+  - sw P[48] LocalLinkIntegrityErrors -> 0
+  - sw P[48] ExcessiveBufferOverrunErrors -> 0
+  - sw P[48] VL15Dropped -> 0
+  - sw P[48] QP1Dropped -> 0
+  - sw P[49] SymbolErrorCounter -> 0
+  - sw P[49] LinkDownedCounter -> 0
+  - sw P[49] PortRcvErrors -> 0
+  - sw P[49] PortXmitDiscards -> 0
+  - sw P[49] LocalLinkIntegrityErrors -> 0
+  - sw P[49] ExcessiveBufferOverrunErrors -> 0
+  - sw P[49] VL15Dropped -> 0
+  - sw P[49] QP1Dropped -> 0
+  - sw P[50] SymbolErrorCounter -> 0
+  - sw P[50] LinkDownedCounter -> 0
+  - sw P[50] PortRcvErrors -> 0
+  - sw P[50] PortXmitDiscards -> 0
+  - sw P[50] LocalLinkIntegrityErrors -> 0
+  - sw P[50] ExcessiveBufferOverrunErrors -> 0
+  - sw P[50] VL15Dropped -> 0
+  - sw P[50] QP1Dropped -> 0
+  - sw P[51] SymbolErrorCounter -> 0
+  - sw P[51] LinkDownedCounter -> 0
+  - sw P[51] PortRcvErrors -> 0
+  - sw P[51] PortXmitDiscards -> 0
+  - sw P[51] LocalLinkIntegrityErrors -> 0
+  - sw P[51] ExcessiveBufferOverrunErrors -> 0
+  - sw P[51] VL15Dropped -> 0
+  - sw P[51] QP1Dropped -> 0
+  - sw P[52] SymbolErrorCounter -> 0
+  - sw P[52] LinkDownedCounter -> 0
+  - sw P[52] PortRcvErrors -> 0
+  - sw P[52] PortXmitDiscards -> 0
+  - sw P[52] LocalLinkIntegrityErrors -> 0
+  - sw P[52] ExcessiveBufferOverrunErrors -> 0
+  - sw P[52] VL15Dropped -> 0
+  - sw P[52] QP1Dropped -> 0
+  - sw P[53] SymbolErrorCounter -> 0
+  - sw P[53] LinkDownedCounter -> 0
+  - sw P[53] PortRcvErrors -> 0
+  - sw P[53] PortXmitDiscards -> 0
+  - sw P[53] LocalLinkIntegrityErrors -> 0
+  - sw P[53] ExcessiveBufferOverrunErrors -> 0
+  - sw P[53] VL15Dropped -> 0
+  - sw P[53] QP1Dropped -> 0
+  - sw P[54] SymbolErrorCounter -> 0
+  - sw P[54] LinkDownedCounter -> 0
+  - sw P[54] PortRcvErrors -> 0
+  - sw P[54] PortXmitDiscards -> 0
+  - sw P[54] LocalLinkIntegrityErrors -> 0
+  - sw P[54] ExcessiveBufferOverrunErrors -> 0
+  - sw P[54] VL15Dropped -> 0
+  - sw P[54] QP1Dropped -> 0
+  - sw P[55] SymbolErrorCounter -> 0
+  - sw P[55] LinkDownedCounter -> 0
+  - sw P[55] PortRcvErrors -> 0
+  - sw P[55] PortXmitDiscards -> 0
+  - sw P[55] LocalLinkIntegrityErrors -> 0
+  - sw P[55] ExcessiveBufferOverrunErrors -> 0
+  - sw P[55] VL15Dropped -> 0
+  - sw P[55] QP1Dropped -> 0
+  - sw P[56] SymbolErrorCounter -> 0
+  - sw P[56] LinkDownedCounter -> 0
+  - sw P[56] PortRcvErrors -> 0
+  - sw P[56] PortXmitDiscards -> 0
+  - sw P[56] LocalLinkIntegrityErrors -> 0
+  - sw P[56] ExcessiveBufferOverrunErrors -> 0
+  - sw P[56] VL15Dropped -> 0
+  - sw P[56] QP1Dropped -> 0
+  - sw P[57] SymbolErrorCounter -> 0
+  - sw P[57] LinkDownedCounter -> 0
+  - sw P[57] PortRcvErrors -> 0
+  - sw P[57] PortXmitDiscards -> 0
+  - sw P[57] LocalLinkIntegrityErrors -> 0
+  - sw P[57] ExcessiveBufferOverrunErrors -> 0
+  - sw P[57] VL15Dropped -> 0
+  - sw P[57] QP1Dropped -> 0
+  - sw P[58] SymbolErrorCounter -> 0
+  - sw P[58] LinkDownedCounter -> 0
+  - sw P[58] PortRcvErrors -> 0
+  - sw P[58] PortXmitDiscards -> 0
+  - sw P[58] LocalLinkIntegrityErrors -> 0
+  - sw P[58] ExcessiveBufferOverrunErrors -> 0
+  - sw P[58] VL15Dropped -> 0
+  - sw P[58] QP1Dropped -> 0
+  - sw P[59] SymbolErrorCounter -> 0
+  - sw P[59] LinkDownedCounter -> 0
+  - sw P[59] PortRcvErrors -> 0
+  - sw P[59] PortXmitDiscards -> 0
+  - sw P[59] LocalLinkIntegrityErrors -> 0
+  - sw P[59] ExcessiveBufferOverrunErrors -> 0
+  - sw P[59] VL15Dropped -> 0
+  - sw P[59] QP1Dropped -> 0
+  - sw P[60] SymbolErrorCounter -> 0
+  - sw P[60] LinkDownedCounter -> 0
+  - sw P[60] PortRcvErrors -> 0
+  - sw P[60] PortXmitDiscards -> 0
+  - sw P[60] LocalLinkIntegrityErrors -> 0
+  - sw P[60] ExcessiveBufferOverrunErrors -> 0
+  - sw P[60] VL15Dropped -> 0
+  - sw P[60] QP1Dropped -> 0
+  - sw P[61] SymbolErrorCounter -> 0
+  - sw P[61] LinkDownedCounter -> 0
+  - sw P[61] PortRcvErrors -> 0
+  - sw P[61] PortXmitDiscards -> 0
+  - sw P[61] LocalLinkIntegrityErrors -> 0
+  - sw P[61] ExcessiveBufferOverrunErrors -> 0
+  - sw P[61] VL15Dropped -> 0
+  - sw P[61] QP1Dropped -> 0
+  - sw P[62] SymbolErrorCounter -> 0
+  - sw P[62] LinkDownedCounter -> 0
+  - sw P[62] PortRcvErrors -> 0
+  - sw P[62] PortXmitDiscards -> 0
+  - sw P[62] LocalLinkIntegrityErrors -> 0
+  - sw P[62] ExcessiveBufferOverrunErrors -> 0
+  - sw P[62] VL15Dropped -> 0
+  - sw P[62] QP1Dropped -> 0
+  - sw P[63] SymbolErrorCounter -> 0
+  - sw P[63] LinkDownedCounter -> 0
+  - sw P[63] PortRcvErrors -> 0
+  - sw P[63] PortXmitDiscards -> 0
+  - sw P[63] LocalLinkIntegrityErrors -> 0
+  - sw P[63] ExcessiveBufferOverrunErrors -> 0
+  - sw P[63] VL15Dropped -> 0
+  - sw P[63] QP1Dropped -> 0
+  - sw P[64] SymbolErrorCounter -> 0
+  - sw P[64] LinkDownedCounter -> 0
+  - sw P[64] PortRcvErrors -> 0
+  - sw P[64] PortXmitDiscards -> 0
+  - sw P[64] LocalLinkIntegrityErrors -> 0
+  - sw P[64] ExcessiveBufferOverrunErrors -> 0
+  - sw P[64] VL15Dropped -> 0
+  - sw P[64] QP1Dropped -> 0
+  - sw P[65] SymbolErrorCounter -> 0
+  - sw P[65] LinkDownedCounter -> 0
+  - sw P[65] PortRcvErrors -> 0
+  - sw P[65] PortXmitDiscards -> 0
+  - sw P[65] LocalLinkIntegrityErrors -> 0
+  - sw P[65] ExcessiveBufferOverrunErrors -> 0
+  - sw P[65] VL15Dropped -> 0
+  - sw P[65] QP1Dropped -> 0
+  - sw P[66] SymbolErrorCounter -> 0
+  - sw P[66] LinkDownedCounter -> 0
+  - sw P[66] PortRcvErrors -> 0
+  - sw P[66] PortXmitDiscards -> 0
+  - sw P[66] LocalLinkIntegrityErrors -> 0
+  - sw P[66] ExcessiveBufferOverrunErrors -> 0
+  - sw P[66] VL15Dropped -> 0
+  - sw P[66] QP1Dropped -> 0
+  - sw P[67] SymbolErrorCounter -> 0
+  - sw P[67] LinkDownedCounter -> 0
+  - sw P[67] PortRcvErrors -> 0
+  - sw P[67] PortXmitDiscards -> 0
+  - sw P[67] LocalLinkIntegrityErrors -> 0
+  - sw P[67] ExcessiveBufferOverrunErrors -> 0
+  - sw P[67] VL15Dropped -> 0
+  - sw P[67] QP1Dropped -> 0
+  - sw P[68] SymbolErrorCounter -> 0
+  - sw P[68] LinkDownedCounter -> 0
+  - sw P[68] PortRcvErrors -> 0
+  - sw P[68] PortXmitDiscards -> 0
+  - sw P[68] LocalLinkIntegrityErrors -> 0
+  - sw P[68] ExcessiveBufferOverrunErrors -> 0
+  - sw P[68] VL15Dropped -> 0
+  - sw P[68] QP1Dropped -> 0
+  - sw P[69] SymbolErrorCounter -> 0
+  - sw P[69] LinkDownedCounter -> 0
+  - sw P[69] PortRcvErrors -> 0
+  - sw P[69] PortXmitDiscards -> 0
+  - sw P[69] LocalLinkIntegrityErrors -> 0
+  - sw P[69] ExcessiveBufferOverrunErrors -> 0
+  - sw P[69] VL15Dropped -> 0
+  - sw P[69] QP1Dropped -> 0
+  - sw P[70] SymbolErrorCounter -> 0
+  - sw P[70] LinkDownedCounter -> 0
+  - sw P[70] PortRcvErrors -> 0
+  - sw P[70] PortXmitDiscards -> 0
+  - sw P[70] LocalLinkIntegrityErrors -> 0
+  - sw P[70] ExcessiveBufferOverrunErrors -> 0
+  - sw P[70] VL15Dropped -> 0
+  - sw P[70] QP1Dropped -> 0
+  - sw P[71] SymbolErrorCounter -> 0
+  - sw P[71] LinkDownedCounter -> 0
+  - sw P[71] PortRcvErrors -> 0
+  - sw P[71] PortXmitDiscards -> 0
+  - sw P[71] LocalLinkIntegrityErrors -> 0
+  - sw P[71] ExcessiveBufferOverrunErrors -> 0
+  - sw P[71] VL15Dropped -> 0
+  - sw P[71] QP1Dropped -> 0
+  - sw P[72] SymbolErrorCounter -> 0
+  - sw P[72] LinkDownedCounter -> 0
+  - sw P[72] PortRcvErrors -> 0
+  - sw P[72] PortXmitDiscards -> 0
+  - sw P[72] LocalLinkIntegrityErrors -> 0
+  - sw P[72] ExcessiveBufferOverrunErrors -> 0
+  - sw P[72] VL15Dropped -> 0
+  - sw P[72] QP1Dropped -> 0
+  - sw P[73] SymbolErrorCounter -> 0
+  - sw P[73] LinkDownedCounter -> 0
+  - sw P[73] PortRcvErrors -> 0
+  - sw P[73] PortXmitDiscards -> 0
+  - sw P[73] LocalLinkIntegrityErrors -> 0
+  - sw P[73] ExcessiveBufferOverrunErrors -> 0
+  - sw P[73] VL15Dropped -> 0
+  - sw P[73] QP1Dropped -> 0
+  - sw P[74] SymbolErrorCounter -> 0
+  - sw P[74] LinkDownedCounter -> 0
+  - sw P[74] PortRcvErrors -> 0
+  - sw P[74] PortXmitDiscards -> 0
+  - sw P[74] LocalLinkIntegrityErrors -> 0
+  - sw P[74] ExcessiveBufferOverrunErrors -> 0
+  - sw P[74] VL15Dropped -> 0
+  - sw P[74] QP1Dropped -> 0
+  - sw P[75] SymbolErrorCounter -> 0
+  - sw P[75] LinkDownedCounter -> 0
+  - sw P[75] PortRcvErrors -> 0
+  - sw P[75] PortXmitDiscards -> 0
+  - sw P[75] LocalLinkIntegrityErrors -> 0
+  - sw P[75] ExcessiveBufferOverrunErrors -> 0
+  - sw P[75] VL15Dropped -> 0
+  - sw P[75] QP1Dropped -> 0
+  - sw P[76] SymbolErrorCounter -> 0
+  - sw P[76] LinkDownedCounter -> 0
+  - sw P[76] PortRcvErrors -> 0
+  - sw P[76] PortXmitDiscards -> 0
+  - sw P[76] LocalLinkIntegrityErrors -> 0
+  - sw P[76] ExcessiveBufferOverrunErrors -> 0
+  - sw P[76] VL15Dropped -> 0
+  - sw P[76] QP1Dropped -> 0
+  - sw P[77] SymbolErrorCounter -> 0
+  - sw P[77] LinkDownedCounter -> 0
+  - sw P[77] PortRcvErrors -> 0
+  - sw P[77] PortXmitDiscards -> 0
+  - sw P[77] LocalLinkIntegrityErrors -> 0
+  - sw P[77] ExcessiveBufferOverrunErrors -> 0
+  - sw P[77] VL15Dropped -> 0
+  - sw P[77] QP1Dropped -> 0
+  - sw P[78] SymbolErrorCounter -> 0
+  - sw P[78] LinkDownedCounter -> 0
+  - sw P[78] PortRcvErrors -> 0
+  - sw P[78] PortXmitDiscards -> 0
+  - sw P[78] LocalLinkIntegrityErrors -> 0
+  - sw P[78] ExcessiveBufferOverrunErrors -> 0
+  - sw P[78] VL15Dropped -> 0
+  - sw P[78] QP1Dropped -> 0
+  - sw P[79] SymbolErrorCounter -> 0
+  - sw P[79] LinkDownedCounter -> 0
+  - sw P[79] PortRcvErrors -> 0
+  - sw P[79] PortXmitDiscards -> 0
+  - sw P[79] LocalLinkIntegrityErrors -> 0
+  - sw P[79] ExcessiveBufferOverrunErrors -> 0
+  - sw P[79] VL15Dropped -> 0
+  - sw P[79] QP1Dropped -> 0
+  - sw P[80] SymbolErrorCounter -> 0
+  - sw P[80] LinkDownedCounter -> 0
+  - sw P[80] PortRcvErrors -> 0
+  - sw P[80] PortXmitDiscards -> 0
+  - sw P[80] LocalLinkIntegrityErrors -> 0
+  - sw P[80] ExcessiveBufferOverrunErrors -> 0
+  - sw P[80] VL15Dropped -> 0
+  - sw P[80] QP1Dropped -> 0
+2025-11-26 13:10:40 --> check_sw_perfquery --> 检查射手端口计数器信息 --> succeed
+2025-11-26 13:10:40 --> check_ca_perfquery --> 检查天龙计数器信息 --> start
+天龙shca_0计数器:
+  - 172.16.104.77_shca_0_SymbolErrorCounter -> 0
+  - 172.16.104.77_shca_0_LinkDownedCounter -> 0
+  - 172.16.104.77_shca_0_PortRcvErrors -> 0
+  - 172.16.104.77_shca_0_PortXmitDiscards -> 0
+  - 172.16.104.77_shca_0_LocalLinkIntegrityErrors -> 0
+  - 172.16.104.77_shca_0_ExcessiveBufferOverrunErrors -> 0
+  - 172.16.104.77_shca_0_VL15Dropped -> 0
+  - 172.16.104.77_shca_0_QP1Dropped -> 0
+  - 172.16.104.72_shca_0_SymbolErrorCounter -> 0
+  - 172.16.104.72_shca_0_LinkDownedCounter -> 0
+  - 172.16.104.72_shca_0_PortRcvErrors -> 0
+  - 172.16.104.72_shca_0_PortXmitDiscards -> 0
+  - 172.16.104.72_shca_0_LocalLinkIntegrityErrors -> 0
+  - 172.16.104.72_shca_0_ExcessiveBufferOverrunErrors -> 0
+  - 172.16.104.72_shca_0_VL15Dropped -> 0
+  - 172.16.104.72_shca_0_QP1Dropped -> 0
+  - 172.16.104.82_shca_0_SymbolErrorCounter -> 0
+  - 172.16.104.82_shca_0_LinkDownedCounter -> 0
+  - 172.16.104.82_shca_0_PortRcvErrors -> 0
+  - 172.16.104.82_shca_0_PortXmitDiscards -> 0
+  - 172.16.104.82_shca_0_LocalLinkIntegrityErrors -> 0
+  - 172.16.104.82_shca_0_ExcessiveBufferOverrunErrors -> 0
+  - 172.16.104.82_shca_0_VL15Dropped -> 0
+  - 172.16.104.82_shca_0_QP1Dropped -> 0
+  - 172.16.104.73_shca_0_SymbolErrorCounter -> 0
+  - 172.16.104.73_shca_0_LinkDownedCounter -> 0
+  - 172.16.104.73_shca_0_PortRcvErrors -> 0
+  - 172.16.104.73_shca_0_PortXmitDiscards -> 0
+  - 172.16.104.73_shca_0_LocalLinkIntegrityErrors -> 0
+  - 172.16.104.73_shca_0_ExcessiveBufferOverrunErrors -> 0
+  - 172.16.104.73_shca_0_VL15Dropped -> 0
+  - 172.16.104.73_shca_0_QP1Dropped -> 0
+  - 172.16.104.81_shca_0_SymbolErrorCounter -> 0
+  - 172.16.104.81_shca_0_LinkDownedCounter -> 0
+  - 172.16.104.81_shca_0_PortRcvErrors -> 0
+  - 172.16.104.81_shca_0_PortXmitDiscards -> 0
+  - 172.16.104.81_shca_0_LocalLinkIntegrityErrors -> 0
+  - 172.16.104.81_shca_0_ExcessiveBufferOverrunErrors -> 0
+  - 172.16.104.81_shca_0_VL15Dropped -> 0
+  - 172.16.104.81_shca_0_QP1Dropped -> 0
+  - 172.16.104.86_shca_0_SymbolErrorCounter -> 0
+  - 172.16.104.86_shca_0_LinkDownedCounter -> 0
+  - 172.16.104.86_shca_0_PortRcvErrors -> 0
+  - 172.16.104.86_shca_0_PortXmitDiscards -> 0
+  - 172.16.104.86_shca_0_LocalLinkIntegrityErrors -> 0
+  - 172.16.104.86_shca_0_ExcessiveBufferOverrunErrors -> 0
+  - 172.16.104.86_shca_0_VL15Dropped -> 0
+  - 172.16.104.86_shca_0_QP1Dropped -> 0
+  - 172.16.104.87_shca_0_SymbolErrorCounter -> 0
+  - 172.16.104.87_shca_0_LinkDownedCounter -> 0
+  - 172.16.104.87_shca_0_PortRcvErrors -> 0
+  - 172.16.104.87_shca_0_PortXmitDiscards -> 0
+  - 172.16.104.87_shca_0_LocalLinkIntegrityErrors -> 0
+  - 172.16.104.87_shca_0_ExcessiveBufferOverrunErrors -> 0
+  - 172.16.104.87_shca_0_VL15Dropped -> 0
+  - 172.16.104.87_shca_0_QP1Dropped -> 0
+  - 172.16.104.78_shca_0_SymbolErrorCounter -> 0
+  - 172.16.104.78_shca_0_LinkDownedCounter -> 0
+  - 172.16.104.78_shca_0_PortRcvErrors -> 0
+  - 172.16.104.78_shca_0_PortXmitDiscards -> 0
+  - 172.16.104.78_shca_0_LocalLinkIntegrityErrors -> 0
+  - 172.16.104.78_shca_0_ExcessiveBufferOverrunErrors -> 0
+  - 172.16.104.78_shca_0_VL15Dropped -> 0
+  - 172.16.104.78_shca_0_QP1Dropped -> 0
+  - 172.16.104.83_shca_0_SymbolErrorCounter -> 0
+  - 172.16.104.83_shca_0_LinkDownedCounter -> 0
+  - 172.16.104.83_shca_0_PortRcvErrors -> 0
+  - 172.16.104.83_shca_0_PortXmitDiscards -> 0
+  - 172.16.104.83_shca_0_LocalLinkIntegrityErrors -> 0
+  - 172.16.104.83_shca_0_ExcessiveBufferOverrunErrors -> 0
+  - 172.16.104.83_shca_0_VL15Dropped -> 0
+  - 172.16.104.83_shca_0_QP1Dropped -> 0
+  - 172.16.104.84_shca_0_SymbolErrorCounter -> 0
+  - 172.16.104.84_shca_0_LinkDownedCounter -> 0
+  - 172.16.104.84_shca_0_PortRcvErrors -> 0
+  - 172.16.104.84_shca_0_PortXmitDiscards -> 0
+  - 172.16.104.84_shca_0_LocalLinkIntegrityErrors -> 0
+  - 172.16.104.84_shca_0_ExcessiveBufferOverrunErrors -> 0
+  - 172.16.104.84_shca_0_VL15Dropped -> 0
+  - 172.16.104.84_shca_0_QP1Dropped -> 0
+  - 172.16.104.79_shca_0_SymbolErrorCounter -> 0
+  - 172.16.104.79_shca_0_LinkDownedCounter -> 0
+  - 172.16.104.79_shca_0_PortRcvErrors -> 0
+  - 172.16.104.79_shca_0_PortXmitDiscards -> 0
+  - 172.16.104.79_shca_0_LocalLinkIntegrityErrors -> 0
+  - 172.16.104.79_shca_0_ExcessiveBufferOverrunErrors -> 0
+  - 172.16.104.79_shca_0_VL15Dropped -> 0
+  - 172.16.104.79_shca_0_QP1Dropped -> 0
+  - 172.16.104.88_shca_0_SymbolErrorCounter -> 0
+  - 172.16.104.88_shca_0_LinkDownedCounter -> 0
+  - 172.16.104.88_shca_0_PortRcvErrors -> 0
+  - 172.16.104.88_shca_0_PortXmitDiscards -> 0
+  - 172.16.104.88_shca_0_LocalLinkIntegrityErrors -> 0
+  - 172.16.104.88_shca_0_ExcessiveBufferOverrunErrors -> 0
+  - 172.16.104.88_shca_0_VL15Dropped -> 0
+  - 172.16.104.88_shca_0_QP1Dropped -> 0
+  - 172.16.104.74_shca_0_SymbolErrorCounter -> 0
+  - 172.16.104.74_shca_0_LinkDownedCounter -> 0
+  - 172.16.104.74_shca_0_PortRcvErrors -> 0
+  - 172.16.104.74_shca_0_PortXmitDiscards -> 0
+  - 172.16.104.74_shca_0_LocalLinkIntegrityErrors -> 0
+  - 172.16.104.74_shca_0_ExcessiveBufferOverrunErrors -> 0
+  - 172.16.104.74_shca_0_VL15Dropped -> 0
+  - 172.16.104.74_shca_0_QP1Dropped -> 0
+  - 172.16.104.90_shca_0_SymbolErrorCounter -> 0
+  - 172.16.104.90_shca_0_LinkDownedCounter -> 0
+  - 172.16.104.90_shca_0_PortRcvErrors -> 0
+  - 172.16.104.90_shca_0_PortXmitDiscards -> 0
+  - 172.16.104.90_shca_0_LocalLinkIntegrityErrors -> 0
+  - 172.16.104.90_shca_0_ExcessiveBufferOverrunErrors -> 0
+  - 172.16.104.90_shca_0_VL15Dropped -> 0
+  - 172.16.104.90_shca_0_QP1Dropped -> 0
+  - 172.16.104.75_shca_0_SymbolErrorCounter -> 0
+  - 172.16.104.75_shca_0_LinkDownedCounter -> 0
+  - 172.16.104.75_shca_0_PortRcvErrors -> 0
+  - 172.16.104.75_shca_0_PortXmitDiscards -> 0
+  - 172.16.104.75_shca_0_LocalLinkIntegrityErrors -> 0
+  - 172.16.104.75_shca_0_ExcessiveBufferOverrunErrors -> 0
+  - 172.16.104.75_shca_0_VL15Dropped -> 0
+  - 172.16.104.75_shca_0_QP1Dropped -> 0
+  - 172.16.104.89_shca_0_SymbolErrorCounter -> 0
+  - 172.16.104.89_shca_0_LinkDownedCounter -> 0
+  - 172.16.104.89_shca_0_PortRcvErrors -> 0
+  - 172.16.104.89_shca_0_PortXmitDiscards -> 0
+  - 172.16.104.89_shca_0_LocalLinkIntegrityErrors -> 0
+  - 172.16.104.89_shca_0_ExcessiveBufferOverrunErrors -> 0
+  - 172.16.104.89_shca_0_VL15Dropped -> 0
+  - 172.16.104.89_shca_0_QP1Dropped -> 0
+  - 172.16.104.80_shca_0_SymbolErrorCounter -> 0
+  - 172.16.104.80_shca_0_LinkDownedCounter -> 0
+  - 172.16.104.80_shca_0_PortRcvErrors -> 0
+  - 172.16.104.80_shca_0_PortXmitDiscards -> 0
+  - 172.16.104.80_shca_0_LocalLinkIntegrityErrors -> 0
+  - 172.16.104.80_shca_0_ExcessiveBufferOverrunErrors -> 0
+  - 172.16.104.80_shca_0_VL15Dropped -> 0
+  - 172.16.104.80_shca_0_QP1Dropped -> 0
+  - 172.16.104.71_shca_0_SymbolErrorCounter -> 0
+  - 172.16.104.71_shca_0_LinkDownedCounter -> 0
+  - 172.16.104.71_shca_0_PortRcvErrors -> 0
+  - 172.16.104.71_shca_0_PortXmitDiscards -> 0
+  - 172.16.104.71_shca_0_LocalLinkIntegrityErrors -> 0
+  - 172.16.104.71_shca_0_ExcessiveBufferOverrunErrors -> 0
+  - 172.16.104.71_shca_0_VL15Dropped -> 0
+  - 172.16.104.71_shca_0_QP1Dropped -> 0
+  - 172.16.104.76_shca_0_SymbolErrorCounter -> 0
+  - 172.16.104.76_shca_0_LinkDownedCounter -> 0
+  - 172.16.104.76_shca_0_PortRcvErrors -> 0
+  - 172.16.104.76_shca_0_PortXmitDiscards -> 0
+  - 172.16.104.76_shca_0_LocalLinkIntegrityErrors -> 0
+  - 172.16.104.76_shca_0_ExcessiveBufferOverrunErrors -> 0
+  - 172.16.104.76_shca_0_VL15Dropped -> 0
+  - 172.16.104.76_shca_0_QP1Dropped -> 0
+  - 172.16.104.85_shca_0_SymbolErrorCounter -> 0
+  - 172.16.104.85_shca_0_LinkDownedCounter -> 0
+  - 172.16.104.85_shca_0_PortRcvErrors -> 0
+  - 172.16.104.85_shca_0_PortXmitDiscards -> 0
+  - 172.16.104.85_shca_0_LocalLinkIntegrityErrors -> 0
+  - 172.16.104.85_shca_0_ExcessiveBufferOverrunErrors -> 0
+  - 172.16.104.85_shca_0_VL15Dropped -> 0
+  - 172.16.104.85_shca_0_QP1Dropped -> 0
+天龙shca_1计数器:
+  - 172.16.104.81_shca_1_SymbolErrorCounter -> 0
+  - 172.16.104.81_shca_1_LinkDownedCounter -> 0
+  - 172.16.104.81_shca_1_PortRcvErrors -> 0
+  - 172.16.104.81_shca_1_PortXmitDiscards -> 0
+  - 172.16.104.81_shca_1_LocalLinkIntegrityErrors -> 0
+  - 172.16.104.81_shca_1_ExcessiveBufferOverrunErrors -> 0
+  - 172.16.104.81_shca_1_VL15Dropped -> 0
+  - 172.16.104.81_shca_1_QP1Dropped -> 0
+  - 172.16.104.77_shca_1_SymbolErrorCounter -> 0
+  - 172.16.104.77_shca_1_LinkDownedCounter -> 0
+  - 172.16.104.77_shca_1_PortRcvErrors -> 0
+  - 172.16.104.77_shca_1_PortXmitDiscards -> 0
+  - 172.16.104.77_shca_1_LocalLinkIntegrityErrors -> 0
+  - 172.16.104.77_shca_1_ExcessiveBufferOverrunErrors -> 0
+  - 172.16.104.77_shca_1_VL15Dropped -> 0
+  - 172.16.104.77_shca_1_QP1Dropped -> 0
+  - 172.16.104.82_shca_1_SymbolErrorCounter -> 0
+  - 172.16.104.82_shca_1_LinkDownedCounter -> 0
+  - 172.16.104.82_shca_1_PortRcvErrors -> 0
+  - 172.16.104.82_shca_1_PortXmitDiscards -> 0
+  - 172.16.104.82_shca_1_LocalLinkIntegrityErrors -> 0
+  - 172.16.104.82_shca_1_ExcessiveBufferOverrunErrors -> 0
+  - 172.16.104.82_shca_1_VL15Dropped -> 0
+  - 172.16.104.82_shca_1_QP1Dropped -> 0
+  - 172.16.104.73_shca_1_SymbolErrorCounter -> 0
+  - 172.16.104.73_shca_1_LinkDownedCounter -> 0
+  - 172.16.104.73_shca_1_PortRcvErrors -> 0
+  - 172.16.104.73_shca_1_PortXmitDiscards -> 0
+  - 172.16.104.73_shca_1_LocalLinkIntegrityErrors -> 0
+  - 172.16.104.73_shca_1_ExcessiveBufferOverrunErrors -> 0
+  - 172.16.104.73_shca_1_VL15Dropped -> 0
+  - 172.16.104.73_shca_1_QP1Dropped -> 0
+  - 172.16.104.86_shca_1_SymbolErrorCounter -> 0
+  - 172.16.104.86_shca_1_LinkDownedCounter -> 0
+  - 172.16.104.86_shca_1_PortRcvErrors -> 0
+  - 172.16.104.86_shca_1_PortXmitDiscards -> 0
+  - 172.16.104.86_shca_1_LocalLinkIntegrityErrors -> 0
+  - 172.16.104.86_shca_1_ExcessiveBufferOverrunErrors -> 0
+  - 172.16.104.86_shca_1_VL15Dropped -> 0
+  - 172.16.104.86_shca_1_QP1Dropped -> 0
+  - 172.16.104.72_shca_1_SymbolErrorCounter -> 0
+  - 172.16.104.72_shca_1_LinkDownedCounter -> 0
+  - 172.16.104.72_shca_1_PortRcvErrors -> 0
+  - 172.16.104.72_shca_1_PortXmitDiscards -> 0
+  - 172.16.104.72_shca_1_LocalLinkIntegrityErrors -> 0
+  - 172.16.104.72_shca_1_ExcessiveBufferOverrunErrors -> 0
+  - 172.16.104.72_shca_1_VL15Dropped -> 0
+  - 172.16.104.72_shca_1_QP1Dropped -> 0
+  - 172.16.104.78_shca_1_SymbolErrorCounter -> 0
+  - 172.16.104.78_shca_1_LinkDownedCounter -> 0
+  - 172.16.104.78_shca_1_PortRcvErrors -> 0
+  - 172.16.104.78_shca_1_PortXmitDiscards -> 0
+  - 172.16.104.78_shca_1_LocalLinkIntegrityErrors -> 0
+  - 172.16.104.78_shca_1_ExcessiveBufferOverrunErrors -> 0
+  - 172.16.104.78_shca_1_VL15Dropped -> 0
+  - 172.16.104.78_shca_1_QP1Dropped -> 0
+  - 172.16.104.87_shca_1_SymbolErrorCounter -> 0
+  - 172.16.104.87_shca_1_LinkDownedCounter -> 0
+  - 172.16.104.87_shca_1_PortRcvErrors -> 0
+  - 172.16.104.87_shca_1_PortXmitDiscards -> 0
+  - 172.16.104.87_shca_1_LocalLinkIntegrityErrors -> 0
+  - 172.16.104.87_shca_1_ExcessiveBufferOverrunErrors -> 0
+  - 172.16.104.87_shca_1_VL15Dropped -> 0
+  - 172.16.104.87_shca_1_QP1Dropped -> 0
+  - 172.16.104.83_shca_1_SymbolErrorCounter -> 0
+  - 172.16.104.83_shca_1_LinkDownedCounter -> 0
+  - 172.16.104.83_shca_1_PortRcvErrors -> 0
+  - 172.16.104.83_shca_1_PortXmitDiscards -> 0
+  - 172.16.104.83_shca_1_LocalLinkIntegrityErrors -> 0
+  - 172.16.104.83_shca_1_ExcessiveBufferOverrunErrors -> 0
+  - 172.16.104.83_shca_1_VL15Dropped -> 0
+  - 172.16.104.83_shca_1_QP1Dropped -> 0
+  - 172.16.104.74_shca_1_SymbolErrorCounter -> 0
+  - 172.16.104.74_shca_1_LinkDownedCounter -> 0
+  - 172.16.104.74_shca_1_PortRcvErrors -> 0
+  - 172.16.104.74_shca_1_PortXmitDiscards -> 0
+  - 172.16.104.74_shca_1_LocalLinkIntegrityErrors -> 0
+  - 172.16.104.74_shca_1_ExcessiveBufferOverrunErrors -> 0
+  - 172.16.104.74_shca_1_VL15Dropped -> 0
+  - 172.16.104.74_shca_1_QP1Dropped -> 0
+  - 172.16.104.84_shca_1_SymbolErrorCounter -> 0
+  - 172.16.104.84_shca_1_LinkDownedCounter -> 0
+  - 172.16.104.84_shca_1_PortRcvErrors -> 0
+  - 172.16.104.84_shca_1_PortXmitDiscards -> 0
+  - 172.16.104.84_shca_1_LocalLinkIntegrityErrors -> 0
+  - 172.16.104.84_shca_1_ExcessiveBufferOverrunErrors -> 0
+  - 172.16.104.84_shca_1_VL15Dropped -> 0
+  - 172.16.104.84_shca_1_QP1Dropped -> 0
+  - 172.16.104.88_shca_1_SymbolErrorCounter -> 0
+  - 172.16.104.88_shca_1_LinkDownedCounter -> 0
+  - 172.16.104.88_shca_1_PortRcvErrors -> 0
+  - 172.16.104.88_shca_1_PortXmitDiscards -> 0
+  - 172.16.104.88_shca_1_LocalLinkIntegrityErrors -> 0
+  - 172.16.104.88_shca_1_ExcessiveBufferOverrunErrors -> 0
+  - 172.16.104.88_shca_1_VL15Dropped -> 0
+  - 172.16.104.88_shca_1_QP1Dropped -> 0
+  - 172.16.104.79_shca_1_SymbolErrorCounter -> 0
+  - 172.16.104.79_shca_1_LinkDownedCounter -> 0
+  - 172.16.104.79_shca_1_PortRcvErrors -> 0
+  - 172.16.104.79_shca_1_PortXmitDiscards -> 0
+  - 172.16.104.79_shca_1_LocalLinkIntegrityErrors -> 0
+  - 172.16.104.79_shca_1_ExcessiveBufferOverrunErrors -> 0
+  - 172.16.104.79_shca_1_VL15Dropped -> 0
+  - 172.16.104.79_shca_1_QP1Dropped -> 0
+  - 172.16.104.90_shca_1_SymbolErrorCounter -> 0
+  - 172.16.104.90_shca_1_LinkDownedCounter -> 0
+  - 172.16.104.90_shca_1_PortRcvErrors -> 0
+  - 172.16.104.90_shca_1_PortXmitDiscards -> 0
+  - 172.16.104.90_shca_1_LocalLinkIntegrityErrors -> 0
+  - 172.16.104.90_shca_1_ExcessiveBufferOverrunErrors -> 0
+  - 172.16.104.90_shca_1_VL15Dropped -> 0
+  - 172.16.104.90_shca_1_QP1Dropped -> 0
+  - 172.16.104.75_shca_1_SymbolErrorCounter -> 0
+  - 172.16.104.75_shca_1_LinkDownedCounter -> 0
+  - 172.16.104.75_shca_1_PortRcvErrors -> 0
+  - 172.16.104.75_shca_1_PortXmitDiscards -> 0
+  - 172.16.104.75_shca_1_LocalLinkIntegrityErrors -> 0
+  - 172.16.104.75_shca_1_ExcessiveBufferOverrunErrors -> 0
+  - 172.16.104.75_shca_1_VL15Dropped -> 0
+  - 172.16.104.75_shca_1_QP1Dropped -> 0
+  - 172.16.104.80_shca_1_SymbolErrorCounter -> 0
+  - 172.16.104.80_shca_1_LinkDownedCounter -> 0
+  - 172.16.104.80_shca_1_PortRcvErrors -> 0
+  - 172.16.104.80_shca_1_PortXmitDiscards -> 0
+  - 172.16.104.80_shca_1_LocalLinkIntegrityErrors -> 0
+  - 172.16.104.80_shca_1_ExcessiveBufferOverrunErrors -> 0
+  - 172.16.104.80_shca_1_VL15Dropped -> 0
+  - 172.16.104.80_shca_1_QP1Dropped -> 0
+  - 172.16.104.89_shca_1_SymbolErrorCounter -> 0
+  - 172.16.104.89_shca_1_LinkDownedCounter -> 0
+  - 172.16.104.89_shca_1_PortRcvErrors -> 0
+  - 172.16.104.89_shca_1_PortXmitDiscards -> 0
+  - 172.16.104.89_shca_1_LocalLinkIntegrityErrors -> 0
+  - 172.16.104.89_shca_1_ExcessiveBufferOverrunErrors -> 0
+  - 172.16.104.89_shca_1_VL15Dropped -> 0
+  - 172.16.104.89_shca_1_QP1Dropped -> 0
+  - 172.16.104.76_shca_1_SymbolErrorCounter -> 0
+  - 172.16.104.76_shca_1_LinkDownedCounter -> 0
+  - 172.16.104.76_shca_1_PortRcvErrors -> 0
+  - 172.16.104.76_shca_1_PortXmitDiscards -> 0
+  - 172.16.104.76_shca_1_LocalLinkIntegrityErrors -> 0
+  - 172.16.104.76_shca_1_ExcessiveBufferOverrunErrors -> 0
+  - 172.16.104.76_shca_1_VL15Dropped -> 0
+  - 172.16.104.76_shca_1_QP1Dropped -> 0
+  - 172.16.104.85_shca_1_SymbolErrorCounter -> 0
+  - 172.16.104.85_shca_1_LinkDownedCounter -> 0
+  - 172.16.104.85_shca_1_PortRcvErrors -> 0
+  - 172.16.104.85_shca_1_PortXmitDiscards -> 0
+  - 172.16.104.85_shca_1_LocalLinkIntegrityErrors -> 0
+  - 172.16.104.85_shca_1_ExcessiveBufferOverrunErrors -> 0
+  - 172.16.104.85_shca_1_VL15Dropped -> 0
+  - 172.16.104.85_shca_1_QP1Dropped -> 0
+  - 172.16.104.71_shca_1_SymbolErrorCounter -> 0
+  - 172.16.104.71_shca_1_LinkDownedCounter -> 0
+  - 172.16.104.71_shca_1_PortRcvErrors -> 0
+  - 172.16.104.71_shca_1_PortXmitDiscards -> 0
+  - 172.16.104.71_shca_1_LocalLinkIntegrityErrors -> 0
+  - 172.16.104.71_shca_1_ExcessiveBufferOverrunErrors -> 0
+  - 172.16.104.71_shca_1_VL15Dropped -> 0
+  - 172.16.104.71_shca_1_QP1Dropped -> 0
+2025-11-26 13:10:42 --> check_ca_perfquery --> 检查天龙计数器信息 --> succeed
+2025-11-26 13:10:42 --> check_sw_raw_ber --> 检查射手端口原始误码率 --> start
+射手端口原始误码率:
+  - sw P[1] raw_ber 15E-255
+  - sw P[2] raw_ber 15E-255
+  - sw P[3] raw_ber 15E-255
+  - sw P[4] raw_ber 15E-255
+  - sw P[5] raw_ber 15E-255
+  - sw P[6] raw_ber 15E-255
+  - sw P[7] raw_ber 15E-255
+  - sw P[8] raw_ber 15E-255
+  - sw P[9] raw_ber 15E-255
+  - sw P[10] raw_ber 15E-255
+  - sw P[11] raw_ber 15E-255
+  - sw P[12] raw_ber 15E-255
+  - sw P[13] raw_ber 15E-255
+  - sw P[14] raw_ber 15E-255
+  - sw P[15] raw_ber 15E-255
+  - sw P[16] raw_ber 15E-255
+  - sw P[17] raw_ber 15E-255
+  - sw P[18] raw_ber 15E-255
+  - sw P[19] raw_ber 15E-255
+  - sw P[20] raw_ber 15E-255
+  - sw P[21] raw_ber 15E-255
+  - sw P[22] raw_ber 15E-255
+  - sw P[23] raw_ber 15E-255
+  - sw P[24] raw_ber 15E-255
+  - sw P[25] raw_ber 15E-255
+  - sw P[26] raw_ber 15E-255
+  - sw P[27] raw_ber 15E-255
+  - sw P[28] raw_ber 15E-255
+  - sw P[29] raw_ber 15E-255
+  - sw P[30] raw_ber 15E-255
+  - sw P[31] raw_ber 15E-255
+  - sw P[32] raw_ber 15E-255
+  - sw P[33] raw_ber 15E-255
+  - sw P[34] raw_ber 15E-255
+  - sw P[35] raw_ber 15E-255
+  - sw P[36] raw_ber 15E-255
+  - sw P[37] raw_ber 15E-255
+  - sw P[38] raw_ber 15E-255
+  - sw P[39] raw_ber 15E-255
+  - sw P[40] raw_ber 15E-255
+  - sw P[41] raw_ber 15E-255
+  - sw P[42] raw_ber 15E-255
+  - sw P[43] raw_ber 15E-255
+  - sw P[44] raw_ber 15E-255
+  - sw P[45] raw_ber 15E-255
+  - sw P[46] raw_ber 15E-255
+  - sw P[47] raw_ber 15E-255
+  - sw P[48] raw_ber 15E-255
+  - sw P[49] raw_ber 15E-255
+  - sw P[50] raw_ber 15E-255
+  - sw P[51] raw_ber 15E-255
+  - sw P[52] raw_ber 15E-255
+  - sw P[53] raw_ber 15E-255
+  - sw P[54] raw_ber 15E-255
+  - sw P[55] raw_ber 15E-255
+  - sw P[56] raw_ber 15E-255
+  - sw P[57] raw_ber 15E-255
+  - sw P[58] raw_ber 15E-255
+  - sw P[59] raw_ber 15E-255
+  - sw P[60] raw_ber 15E-255
+  - sw P[61] raw_ber 15E-255
+  - sw P[62] raw_ber 15E-255
+  - sw P[63] raw_ber 15E-255
+  - sw P[64] raw_ber 15E-255
+  - sw P[65] raw_ber 15E-255
+  - sw P[66] raw_ber 15E-255
+  - sw P[67] raw_ber 15E-255
+  - sw P[68] raw_ber 15E-255
+  - sw P[69] raw_ber 15E-255
+  - sw P[70] raw_ber 15E-255
+  - sw P[71] raw_ber 15E-255
+  - sw P[72] raw_ber 15E-255
+  - sw P[73] raw_ber 15E-255
+  - sw P[74] raw_ber 15E-255
+  - sw P[75] raw_ber 15E-255
+  - sw P[76] raw_ber 15E-255
+  - sw P[77] raw_ber 15E-255
+  - sw P[78] raw_ber 15E-255
+  - sw P[79] raw_ber 15E-255
+  - sw P[80] raw_ber 15E-255
+2025-11-26 13:10:43 --> check_sw_raw_ber --> 检查射手端口原始误码率 --> succeed
+2025-11-26 13:10:43 --> check_sw_eff_ber --> 检查射手端口有效误码率 --> start
+射手端口有效误码率:
+  - sw P[1] eff_ber 15E-255
+  - sw P[2] eff_ber 15E-255
+  - sw P[3] eff_ber 15E-255
+  - sw P[4] eff_ber 15E-255
+  - sw P[5] eff_ber 15E-255
+  - sw P[6] eff_ber 15E-255
+  - sw P[7] eff_ber 15E-255
+  - sw P[8] eff_ber 15E-255
+  - sw P[9] eff_ber 15E-255
+  - sw P[10] eff_ber 15E-255
+  - sw P[11] eff_ber 15E-255
+  - sw P[12] eff_ber 15E-255
+  - sw P[13] eff_ber 15E-255
+  - sw P[14] eff_ber 15E-255
+  - sw P[15] eff_ber 15E-255
+  - sw P[16] eff_ber 15E-255
+  - sw P[17] eff_ber 15E-255
+  - sw P[18] eff_ber 15E-255
+  - sw P[19] eff_ber 15E-255
+  - sw P[20] eff_ber 15E-255
+  - sw P[21] eff_ber 15E-255
+  - sw P[22] eff_ber 15E-255
+  - sw P[23] eff_ber 15E-255
+  - sw P[24] eff_ber 15E-255
+  - sw P[25] eff_ber 15E-255
+  - sw P[26] eff_ber 15E-255
+  - sw P[27] eff_ber 15E-255
+  - sw P[28] eff_ber 15E-255
+  - sw P[29] eff_ber 15E-255
+  - sw P[30] eff_ber 15E-255
+  - sw P[31] eff_ber 15E-255
+  - sw P[32] eff_ber 15E-255
+  - sw P[33] eff_ber 15E-255
+  - sw P[34] eff_ber 15E-255
+  - sw P[35] eff_ber 15E-255
+  - sw P[36] eff_ber 15E-255
+  - sw P[37] eff_ber 15E-255
+  - sw P[38] eff_ber 15E-255
+  - sw P[39] eff_ber 15E-255
+  - sw P[40] eff_ber 15E-255
+  - sw P[41] eff_ber 15E-255
+  - sw P[42] eff_ber 15E-255
+  - sw P[43] eff_ber 15E-255
+  - sw P[44] eff_ber 15E-255
+  - sw P[45] eff_ber 15E-255
+  - sw P[46] eff_ber 15E-255
+  - sw P[47] eff_ber 15E-255
+  - sw P[48] eff_ber 15E-255
+  - sw P[49] eff_ber 15E-255
+  - sw P[50] eff_ber 15E-255
+  - sw P[51] eff_ber 15E-255
+  - sw P[52] eff_ber 15E-255
+  - sw P[53] eff_ber 15E-255
+  - sw P[54] eff_ber 15E-255
+  - sw P[55] eff_ber 15E-255
+  - sw P[56] eff_ber 15E-255
+  - sw P[57] eff_ber 15E-255
+  - sw P[58] eff_ber 15E-255
+  - sw P[59] eff_ber 15E-255
+  - sw P[60] eff_ber 15E-255
+  - sw P[61] eff_ber 15E-255
+  - sw P[62] eff_ber 15E-255
+  - sw P[63] eff_ber 15E-255
+  - sw P[64] eff_ber 15E-255
+  - sw P[65] eff_ber 15E-255
+  - sw P[66] eff_ber 15E-255
+  - sw P[67] eff_ber 15E-255
+  - sw P[68] eff_ber 15E-255
+  - sw P[69] eff_ber 15E-255
+  - sw P[70] eff_ber 15E-255
+  - sw P[71] eff_ber 15E-255
+  - sw P[72] eff_ber 15E-255
+  - sw P[73] eff_ber 15E-255
+  - sw P[74] eff_ber 15E-255
+  - sw P[75] eff_ber 15E-255
+  - sw P[76] eff_ber 15E-255
+  - sw P[77] eff_ber 15E-255
+  - sw P[78] eff_ber 15E-255
+  - sw P[79] eff_ber 15E-255
+  - sw P[80] eff_ber 15E-255
+2025-11-26 13:10:43 --> check_sw_eff_ber --> 检查射手端口有效误码率 --> succeed
+2025-11-26 13:10:43 --> check_sw_cable_temp --> 检查线缆温度 --> start
+线缆温度:
+  - sw P[1] cable_temp 31
+  - sw P[2] cable_temp 33
+  - sw P[3] cable_temp 34
+  - sw P[4] cable_temp 33
+  - sw P[5] cable_temp 31
+  - sw P[6] cable_temp 36
+  - sw P[7] cable_temp 37
+  - sw P[8] cable_temp 34
+  - sw P[9] cable_temp 34
+  - sw P[10] cable_temp 34
+  - sw P[11] cable_temp 40
+  - sw P[12] cable_temp 34
+  - sw P[13] cable_temp 33
+  - sw P[14] cable_temp 36
+  - sw P[15] cable_temp 35
+  - sw P[16] cable_temp 39
+  - sw P[17] cable_temp 35
+  - sw P[18] cable_temp 35
+  - sw P[19] cable_temp 38
+  - sw P[20] cable_temp 34
+2025-11-26 13:10:46 --> check_sw_cable_temp --> 检查线缆温度 --> succeed
+2025-11-26 13:10:46 --> check_sw_port_temp --> 检查射手端口温度 --> start
+交换模块温度:
+  - sw P[2] temp 34℃
+  - sw P[3] temp 40℃
+  - sw P[4] temp 40℃
+  - sw P[5] temp 40℃
+  - sw P[6] temp 38℃
+  - sw P[7] temp 37℃
+  - sw P[8] temp 36℃
+  - sw P[9] temp 37℃
+  - sw P[10] temp 39℃
+  - sw P[11] temp 37℃
+  - sw P[12] temp 39℃
+  - sw P[13] temp 37℃
+  - sw P[14] temp 41℃
+  - sw P[15] temp 40℃
+  - sw P[16] temp 42℃
+  - sw P[17] temp 38℃
+  - sw P[18] temp 40℃
+  - sw P[19] temp 42℃
+  - sw P[20] temp 38℃
+  - sw P[21] temp 38℃
+  - sw P[22] temp 36℃
+  - sw P[23] temp 35℃
+  - sw P[24] temp 34℃
+  - sw P[25] temp 35℃
+  - sw P[26] temp 35℃
+  - sw P[27] temp 35℃
+  - sw P[28] temp 35℃
+  - sw P[29] temp 34℃
+  - sw P[30] temp 36℃
+  - sw P[31] temp 31℃
+  - sw P[32] temp 38℃
+  - sw P[33] temp 41℃
+  - sw P[34] temp 37℃
+  - sw P[35] temp 34℃
+  - sw P[36] temp 40℃
+  - sw P[37] temp 39℃
+  - sw P[38] temp 35℃
+  - sw P[39] temp 35℃
+  - sw P[40] temp 38℃
+  - sw P[41] temp 36℃
+2025-11-26 13:10:46 --> check_sw_port_temp --> 检查射手端口温度 --> succeed
+2025-11-26 13:10:46 --> check_ca_temp --> 检查天龙温度 --> start
+天龙shca_0温度检查:
+  - 172.16.104.77_shca_0_temp -> 45°C
+  - 172.16.104.81_shca_0_temp -> 43°C
+  - 172.16.104.82_shca_0_temp -> 44°C
+  - 172.16.104.73_shca_0_temp -> 44°C
+  - 172.16.104.72_shca_0_temp -> 43°C
+  - 172.16.104.86_shca_0_temp -> 44°C
+  - 172.16.104.87_shca_0_temp -> 44°C
+  - 172.16.104.78_shca_0_temp -> 44°C
+  - 172.16.104.74_shca_0_temp -> 45°C
+  - 172.16.104.88_shca_0_temp -> 43°C
+  - 172.16.104.83_shca_0_temp -> 44°C
+  - 172.16.104.79_shca_0_temp -> 45°C
+  - 172.16.104.84_shca_0_temp -> 43°C
+  - 172.16.104.90_shca_0_temp -> 45°C
+  - 172.16.104.75_shca_0_temp -> 44°C
+  - 172.16.104.80_shca_0_temp -> 43°C
+  - 172.16.104.76_shca_0_temp -> 44°C
+  - 172.16.104.71_shca_0_temp -> 43°C
+  - 172.16.104.85_shca_0_temp -> 43°C
+  - 172.16.104.89_shca_0_temp -> 43°C
+天龙shca_1温度检查:
+  - 172.16.104.81_shca_1_temp -> 41°C
+  - 172.16.104.77_shca_1_temp -> 44°C
+  - 172.16.104.82_shca_1_temp -> 44°C
+  - 172.16.104.86_shca_1_temp -> 45°C
+  - 172.16.104.73_shca_1_temp -> 45°C
+  - 172.16.104.78_shca_1_temp -> 44°C
+  - 172.16.104.87_shca_1_temp -> 44°C
+  - 172.16.104.83_shca_1_temp -> 43°C
+  - 172.16.104.72_shca_1_temp -> 44°C
+  - 172.16.104.84_shca_1_temp -> 43°C
+  - 172.16.104.79_shca_1_temp -> 45°C
+  - 172.16.104.88_shca_1_temp -> 44°C
+  - 172.16.104.90_shca_1_temp -> 44°C
+  - 172.16.104.75_shca_1_temp -> 43°C
+  - 172.16.104.74_shca_1_temp -> 44°C
+  - 172.16.104.80_shca_1_temp -> 44°C
+  - 172.16.104.76_shca_1_temp -> 44°C
+  - 172.16.104.71_shca_1_temp -> 44°C
+  - 172.16.104.85_shca_1_temp -> 43°C
+  - 172.16.104.89_shca_1_temp -> 43°C
+2025-11-26 13:10:47 --> check_ca_temp --> 检查天龙温度 --> succeed
+2025-11-26 13:10:47 --> check_ca_raw_ber --> 检查天龙原始误码率 --> start
+天龙shca_0原始误码率:
+  - 172.16.104.77_shca_0_raw_ber 15E-255
+  - 172.16.104.81_shca_0_raw_ber 15E-255
+  - 172.16.104.82_shca_0_raw_ber 15E-255
+  - 172.16.104.73_shca_0_raw_ber 15E-255
+  - 172.16.104.72_shca_0_raw_ber 15E-255
+  - 172.16.104.86_shca_0_raw_ber 15E-255
+  - 172.16.104.78_shca_0_raw_ber 15E-255
+  - 172.16.104.87_shca_0_raw_ber 15E-255
+  - 172.16.104.83_shca_0_raw_ber 15E-255
+  - 172.16.104.79_shca_0_raw_ber 15E-255
+  - 172.16.104.84_shca_0_raw_ber 15E-255
+  - 172.16.104.88_shca_0_raw_ber 15E-255
+  - 172.16.104.74_shca_0_raw_ber 15E-255
+  - 172.16.104.75_shca_0_raw_ber 15E-255
+  - 172.16.104.90_shca_0_raw_ber 15E-255
+  - 172.16.104.80_shca_0_raw_ber 15E-255
+  - 172.16.104.76_shca_0_raw_ber 15E-255
+  - 172.16.104.85_shca_0_raw_ber 15E-255
+  - 172.16.104.71_shca_0_raw_ber 15E-255
+  - 172.16.104.89_shca_0_raw_ber 15E-255
+天龙shca_1原始误码率:
+  - 172.16.104.82_shca_1_raw_ber 15E-255
+  - 172.16.104.78_shca_1_raw_ber 15E-255
+  - 172.16.104.83_shca_1_raw_ber 15E-255
+  - 172.16.104.74_shca_1_raw_ber 15E-255
+  - 172.16.104.73_shca_1_raw_ber 15E-255
+  - 172.16.104.84_shca_1_raw_ber 15E-255
+  - 172.16.104.79_shca_1_raw_ber 15E-255
+  - 172.16.104.87_shca_1_raw_ber 15E-255
+  - 172.16.104.88_shca_1_raw_ber 15E-255
+  - 172.16.104.75_shca_1_raw_ber 15E-255
+  - 172.16.104.80_shca_1_raw_ber 15E-255
+  - 172.16.104.89_shca_1_raw_ber 15E-255
+  - 172.16.104.76_shca_1_raw_ber 15E-255
+  - 172.16.104.85_shca_1_raw_ber 15E-255
+  - 172.16.104.90_shca_1_raw_ber 15E-255
+  - 172.16.104.81_shca_1_raw_ber 15E-255
+  - 172.16.104.71_shca_1_raw_ber 15E-255
+  - 172.16.104.86_shca_1_raw_ber 15E-255
+  - 172.16.104.72_shca_1_raw_ber 15E-255
+  - 172.16.104.77_shca_1_raw_ber 15E-255
+2025-11-26 13:10:48 --> check_ca_raw_ber --> 检查天龙原始误码率 --> succeed
+2025-11-26 13:10:48 --> check_ca_eff_ber --> 检查天龙有效误码率 --> start
+天龙shca_0有效误码率:
+  - 172.16.104.81_shca_0_eff_ber 15E-255
+  - 172.16.104.77_shca_0_eff_ber 15E-255
+  - 172.16.104.82_shca_0_eff_ber 15E-255
+  - 172.16.104.73_shca_0_eff_ber 15E-255
+  - 172.16.104.86_shca_0_eff_ber 15E-255
+  - 172.16.104.87_shca_0_eff_ber 15E-255
+  - 172.16.104.83_shca_0_eff_ber 15E-255
+  - 172.16.104.72_shca_0_eff_ber 15E-255
+  - 172.16.104.74_shca_0_eff_ber 15E-255
+  - 172.16.104.78_shca_0_eff_ber 15E-255
+  - 172.16.104.84_shca_0_eff_ber 15E-255
+  - 172.16.104.88_shca_0_eff_ber 15E-255
+  - 172.16.104.79_shca_0_eff_ber 15E-255
+  - 172.16.104.90_shca_0_eff_ber 15E-255
+  - 172.16.104.75_shca_0_eff_ber 15E-255
+  - 172.16.104.80_shca_0_eff_ber 15E-255
+  - 172.16.104.76_shca_0_eff_ber 15E-255
+  - 172.16.104.71_shca_0_eff_ber 15E-255
+  - 172.16.104.85_shca_0_eff_ber 15E-255
+  - 172.16.104.89_shca_0_eff_ber 15E-255
+天龙shca_1有效误码率:
+  - 172.16.104.78_shca_1_eff_ber 15E-255
+  - 172.16.104.82_shca_1_eff_ber 15E-255
+  - 172.16.104.83_shca_1_eff_ber 15E-255
+  - 172.16.104.74_shca_1_eff_ber 15E-255
+  - 172.16.104.73_shca_1_eff_ber 15E-255
+  - 172.16.104.79_shca_1_eff_ber 15E-255
+  - 172.16.104.87_shca_1_eff_ber 15E-255
+  - 172.16.104.84_shca_1_eff_ber 15E-255
+  - 172.16.104.88_shca_1_eff_ber 15E-255
+  - 172.16.104.75_shca_1_eff_ber 15E-255
+  - 172.16.104.80_shca_1_eff_ber 15E-255
+  - 172.16.104.85_shca_1_eff_ber 15E-255
+  - 172.16.104.89_shca_1_eff_ber 15E-255
+  - 172.16.104.76_shca_1_eff_ber 15E-255
+  - 172.16.104.90_shca_1_eff_ber 15E-255
+  - 172.16.104.81_shca_1_eff_ber 15E-255
+  - 172.16.104.86_shca_1_eff_ber 15E-255
+  - 172.16.104.71_shca_1_eff_ber 15E-255
+  - 172.16.104.72_shca_1_eff_ber 15E-255
+  - 172.16.104.77_shca_1_eff_ber 15E-255
+2025-11-26 13:10:49 --> check_ca_eff_ber --> 检查天龙有效误码率 --> succeed
+2025-11-26 13:10:49 --> check_sw_ce_max_lane --> 检查射手端口每条lan的ce max --> start
+射手端口每条lan的ce_max:
+  - sw P[1] ce_max_lane0 3
+  - sw P[1] ce_max_lane1 4
+  - sw P[1] ce_max_lane2 2
+  - sw P[1] ce_max_lane3 4
+  - sw P[2] ce_max_lane0 2
+  - sw P[2] ce_max_lane1 2
+  - sw P[2] ce_max_lane2 6
+  - sw P[2] ce_max_lane3 7
+  - sw P[3] ce_max_lane0 3
+  - sw P[3] ce_max_lane1 2
+  - sw P[3] ce_max_lane2 2
+  - sw P[3] ce_max_lane3 2
+  - sw P[4] ce_max_lane0 2
+  - sw P[4] ce_max_lane1 3
+  - sw P[4] ce_max_lane2 4
+  - sw P[4] ce_max_lane3 4
+  - sw P[5] ce_max_lane0 2
+  - sw P[5] ce_max_lane1 3
+  - sw P[5] ce_max_lane2 2
+  - sw P[5] ce_max_lane3 4
+  - sw P[6] ce_max_lane0 2
+  - sw P[6] ce_max_lane1 3
+  - sw P[6] ce_max_lane2 4
+  - sw P[6] ce_max_lane3 4
+  - sw P[7] ce_max_lane0 2
+  - sw P[7] ce_max_lane1 4
+  - sw P[7] ce_max_lane2 3
+  - sw P[7] ce_max_lane3 2
+  - sw P[8] ce_max_lane0 2
+  - sw P[8] ce_max_lane1 2
+  - sw P[8] ce_max_lane2 4
+  - sw P[8] ce_max_lane3 4
+  - sw P[9] ce_max_lane0 3
+  - sw P[9] ce_max_lane1 4
+  - sw P[9] ce_max_lane2 2
+  - sw P[9] ce_max_lane3 4
+  - sw P[10] ce_max_lane0 2
+  - sw P[10] ce_max_lane1 2
+  - sw P[10] ce_max_lane2 4
+  - sw P[10] ce_max_lane3 4
+  - sw P[11] ce_max_lane0 3
+  - sw P[11] ce_max_lane1 4
+  - sw P[11] ce_max_lane2 3
+  - sw P[11] ce_max_lane3 2
+  - sw P[12] ce_max_lane0 2
+  - sw P[12] ce_max_lane1 4
+  - sw P[12] ce_max_lane2 6
+  - sw P[12] ce_max_lane3 4
+  - sw P[13] ce_max_lane0 7
+  - sw P[13] ce_max_lane1 3
+  - sw P[13] ce_max_lane2 2
+  - sw P[13] ce_max_lane3 2
+  - sw P[14] ce_max_lane0 4
+  - sw P[14] ce_max_lane1 2
+  - sw P[14] ce_max_lane2 4
+  - sw P[14] ce_max_lane3 4
+  - sw P[15] ce_max_lane0 4
+  - sw P[15] ce_max_lane1 2
+  - sw P[15] ce_max_lane2 2
+  - sw P[15] ce_max_lane3 3
+  - sw P[16] ce_max_lane0 2
+  - sw P[16] ce_max_lane1 3
+  - sw P[16] ce_max_lane2 2
+  - sw P[16] ce_max_lane3 3
+  - sw P[17] ce_max_lane0 2
+  - sw P[17] ce_max_lane1 3
+  - sw P[17] ce_max_lane2 2
+  - sw P[17] ce_max_lane3 4
+  - sw P[18] ce_max_lane0 2
+  - sw P[18] ce_max_lane1 2
+  - sw P[18] ce_max_lane2 2
+  - sw P[18] ce_max_lane3 4
+  - sw P[19] ce_max_lane0 4
+  - sw P[19] ce_max_lane1 4
+  - sw P[19] ce_max_lane2 2
+  - sw P[19] ce_max_lane3 2
+  - sw P[20] ce_max_lane0 3
+  - sw P[20] ce_max_lane1 2
+  - sw P[20] ce_max_lane2 4
+  - sw P[20] ce_max_lane3 4
+  - sw P[21] ce_max_lane0 4
+  - sw P[21] ce_max_lane1 4
+  - sw P[21] ce_max_lane2 4
+  - sw P[21] ce_max_lane3 4
+  - sw P[22] ce_max_lane0 4
+  - sw P[22] ce_max_lane1 4
+  - sw P[22] ce_max_lane2 4
+  - sw P[22] ce_max_lane3 3
+  - sw P[23] ce_max_lane0 3
+  - sw P[23] ce_max_lane1 3
+  - sw P[23] ce_max_lane2 6
+  - sw P[23] ce_max_lane3 3
+  - sw P[24] ce_max_lane0 3
+  - sw P[24] ce_max_lane1 2
+  - sw P[24] ce_max_lane2 3
+  - sw P[24] ce_max_lane3 4
+  - sw P[25] ce_max_lane0 4
+  - sw P[25] ce_max_lane1 4
+  - sw P[25] ce_max_lane2 3
+  - sw P[25] ce_max_lane3 3
+  - sw P[26] ce_max_lane0 2
+  - sw P[26] ce_max_lane1 4
+  - sw P[26] ce_max_lane2 5
+  - sw P[26] ce_max_lane3 4
+  - sw P[27] ce_max_lane0 4
+  - sw P[27] ce_max_lane1 3
+  - sw P[27] ce_max_lane2 2
+  - sw P[27] ce_max_lane3 4
+  - sw P[28] ce_max_lane0 2
+  - sw P[28] ce_max_lane1 3
+  - sw P[28] ce_max_lane2 3
+  - sw P[28] ce_max_lane3 4
+  - sw P[29] ce_max_lane0 2
+  - sw P[29] ce_max_lane1 3
+  - sw P[29] ce_max_lane2 2
+  - sw P[29] ce_max_lane3 2
+  - sw P[30] ce_max_lane0 3
+  - sw P[30] ce_max_lane1 4
+  - sw P[30] ce_max_lane2 3
+  - sw P[30] ce_max_lane3 5
+  - sw P[31] ce_max_lane0 3
+  - sw P[31] ce_max_lane1 4
+  - sw P[31] ce_max_lane2 3
+  - sw P[31] ce_max_lane3 3
+  - sw P[32] ce_max_lane0 4
+  - sw P[32] ce_max_lane1 2
+  - sw P[32] ce_max_lane2 3
+  - sw P[32] ce_max_lane3 3
+  - sw P[33] ce_max_lane0 2
+  - sw P[33] ce_max_lane1 4
+  - sw P[33] ce_max_lane2 2
+  - sw P[33] ce_max_lane3 2
+  - sw P[34] ce_max_lane0 2
+  - sw P[34] ce_max_lane1 3
+  - sw P[34] ce_max_lane2 3
+  - sw P[34] ce_max_lane3 3
+  - sw P[35] ce_max_lane0 2
+  - sw P[35] ce_max_lane1 2
+  - sw P[35] ce_max_lane2 2
+  - sw P[35] ce_max_lane3 2
+  - sw P[36] ce_max_lane0 2
+  - sw P[36] ce_max_lane1 2
+  - sw P[36] ce_max_lane2 5
+  - sw P[36] ce_max_lane3 4
+  - sw P[37] ce_max_lane0 3
+  - sw P[37] ce_max_lane1 4
+  - sw P[37] ce_max_lane2 2
+  - sw P[37] ce_max_lane3 4
+  - sw P[38] ce_max_lane0 3
+  - sw P[38] ce_max_lane1 4
+  - sw P[38] ce_max_lane2 3
+  - sw P[38] ce_max_lane3 5
+  - sw P[39] ce_max_lane0 3
+  - sw P[39] ce_max_lane1 3
+  - sw P[39] ce_max_lane2 2
+  - sw P[39] ce_max_lane3 2
+  - sw P[40] ce_max_lane0 2
+  - sw P[40] ce_max_lane1 2
+  - sw P[40] ce_max_lane2 4
+  - sw P[40] ce_max_lane3 6
+  - sw P[41] ce_max_lane0 3
+  - sw P[41] ce_max_lane1 4
+  - sw P[41] ce_max_lane2 2
+  - sw P[41] ce_max_lane3 2
+  - sw P[42] ce_max_lane0 2
+  - sw P[42] ce_max_lane1 2
+  - sw P[42] ce_max_lane2 4
+  - sw P[42] ce_max_lane3 2
+  - sw P[43] ce_max_lane0 3
+  - sw P[43] ce_max_lane1 2
+  - sw P[43] ce_max_lane2 4
+  - sw P[43] ce_max_lane3 2
+  - sw P[44] ce_max_lane0 2
+  - sw P[44] ce_max_lane1 2
+  - sw P[44] ce_max_lane2 4
+  - sw P[44] ce_max_lane3 8
+  - sw P[45] ce_max_lane0 2
+  - sw P[45] ce_max_lane1 4
+  - sw P[45] ce_max_lane2 2
+  - sw P[45] ce_max_lane3 2
+  - sw P[46] ce_max_lane0 2
+  - sw P[46] ce_max_lane1 2
+  - sw P[46] ce_max_lane2 2
+  - sw P[46] ce_max_lane3 2
+  - sw P[47] ce_max_lane0 3
+  - sw P[47] ce_max_lane1 2
+  - sw P[47] ce_max_lane2 2
+  - sw P[47] ce_max_lane3 3
+  - sw P[48] ce_max_lane0 2
+  - sw P[48] ce_max_lane1 2
+  - sw P[48] ce_max_lane2 2
+  - sw P[48] ce_max_lane3 2
+  - sw P[49] ce_max_lane0 3
+  - sw P[49] ce_max_lane1 3
+  - sw P[49] ce_max_lane2 2
+  - sw P[49] ce_max_lane3 2
+  - sw P[50] ce_max_lane0 2
+  - sw P[50] ce_max_lane1 2
+  - sw P[50] ce_max_lane2 3
+  - sw P[50] ce_max_lane3 2
+  - sw P[51] ce_max_lane0 4
+  - sw P[51] ce_max_lane1 3
+  - sw P[51] ce_max_lane2 2
+  - sw P[51] ce_max_lane3 3
+  - sw P[52] ce_max_lane0 2
+  - sw P[52] ce_max_lane1 2
+  - sw P[52] ce_max_lane2 5
+  - sw P[52] ce_max_lane3 3
+  - sw P[53] ce_max_lane0 4
+  - sw P[53] ce_max_lane1 4
+  - sw P[53] ce_max_lane2 4
+  - sw P[53] ce_max_lane3 2
+  - sw P[54] ce_max_lane0 2
+  - sw P[54] ce_max_lane1 3
+  - sw P[54] ce_max_lane2 4
+  - sw P[54] ce_max_lane3 4
+  - sw P[55] ce_max_lane0 2
+  - sw P[55] ce_max_lane1 2
+  - sw P[55] ce_max_lane2 2
+  - sw P[55] ce_max_lane3 4
+  - sw P[56] ce_max_lane0 2
+  - sw P[56] ce_max_lane1 2
+  - sw P[56] ce_max_lane2 2
+  - sw P[56] ce_max_lane3 2
+  - sw P[57] ce_max_lane0 3
+  - sw P[57] ce_max_lane1 3
+  - sw P[57] ce_max_lane2 2
+  - sw P[57] ce_max_lane3 2
+  - sw P[58] ce_max_lane0 2
+  - sw P[58] ce_max_lane1 4
+  - sw P[58] ce_max_lane2 4
+  - sw P[58] ce_max_lane3 3
+  - sw P[59] ce_max_lane0 4
+  - sw P[59] ce_max_lane1 2
+  - sw P[59] ce_max_lane2 2
+  - sw P[59] ce_max_lane3 2
+  - sw P[60] ce_max_lane0 2
+  - sw P[60] ce_max_lane1 2
+  - sw P[60] ce_max_lane2 2
+  - sw P[60] ce_max_lane3 2
+  - sw P[61] ce_max_lane0 4
+  - sw P[61] ce_max_lane1 3
+  - sw P[61] ce_max_lane2 2
+  - sw P[61] ce_max_lane3 2
+  - sw P[62] ce_max_lane0 2
+  - sw P[62] ce_max_lane1 2
+  - sw P[62] ce_max_lane2 2
+  - sw P[62] ce_max_lane3 4
+  - sw P[63] ce_max_lane0 5
+  - sw P[63] ce_max_lane1 4
+  - sw P[63] ce_max_lane2 4
+  - sw P[63] ce_max_lane3 2
+  - sw P[64] ce_max_lane0 2
+  - sw P[64] ce_max_lane1 3
+  - sw P[64] ce_max_lane2 3
+  - sw P[64] ce_max_lane3 4
+  - sw P[65] ce_max_lane0 2
+  - sw P[65] ce_max_lane1 2
+  - sw P[65] ce_max_lane2 2
+  - sw P[65] ce_max_lane3 2
+  - sw P[66] ce_max_lane0 2
+  - sw P[66] ce_max_lane1 2
+  - sw P[66] ce_max_lane2 2
+  - sw P[66] ce_max_lane3 2
+  - sw P[67] ce_max_lane0 3
+  - sw P[67] ce_max_lane1 4
+  - sw P[67] ce_max_lane2 2
+  - sw P[67] ce_max_lane3 2
+  - sw P[68] ce_max_lane0 2
+  - sw P[68] ce_max_lane1 2
+  - sw P[68] ce_max_lane2 3
+  - sw P[68] ce_max_lane3 4
+  - sw P[69] ce_max_lane0 2
+  - sw P[69] ce_max_lane1 2
+  - sw P[69] ce_max_lane2 2
+  - sw P[69] ce_max_lane3 2
+  - sw P[70] ce_max_lane0 2
+  - sw P[70] ce_max_lane1 2
+  - sw P[70] ce_max_lane2 2
+  - sw P[70] ce_max_lane3 2
+  - sw P[71] ce_max_lane0 2
+  - sw P[71] ce_max_lane1 4
+  - sw P[71] ce_max_lane2 2
+  - sw P[71] ce_max_lane3 3
+  - sw P[72] ce_max_lane0 2
+  - sw P[72] ce_max_lane1 3
+  - sw P[72] ce_max_lane2 2
+  - sw P[72] ce_max_lane3 4
+  - sw P[73] ce_max_lane0 2
+  - sw P[73] ce_max_lane1 2
+  - sw P[73] ce_max_lane2 2
+  - sw P[73] ce_max_lane3 2
+  - sw P[74] ce_max_lane0 2
+  - sw P[74] ce_max_lane1 2
+  - sw P[74] ce_max_lane2 2
+  - sw P[74] ce_max_lane3 2
+  - sw P[75] ce_max_lane0 3
+  - sw P[75] ce_max_lane1 2
+  - sw P[75] ce_max_lane2 2
+  - sw P[75] ce_max_lane3 2
+  - sw P[76] ce_max_lane0 3
+  - sw P[76] ce_max_lane1 2
+  - sw P[76] ce_max_lane2 2
+  - sw P[76] ce_max_lane3 2
+  - sw P[77] ce_max_lane0 3
+  - sw P[77] ce_max_lane1 2
+  - sw P[77] ce_max_lane2 2
+  - sw P[77] ce_max_lane3 2
+  - sw P[78] ce_max_lane0 2
+  - sw P[78] ce_max_lane1 3
+  - sw P[78] ce_max_lane2 3
+  - sw P[78] ce_max_lane3 4
+  - sw P[79] ce_max_lane0 3
+  - sw P[79] ce_max_lane1 4
+  - sw P[79] ce_max_lane2 2
+  - sw P[79] ce_max_lane3 2
+  - sw P[80] ce_max_lane0 2
+  - sw P[80] ce_max_lane1 2
+  - sw P[80] ce_max_lane2 4
+  - sw P[80] ce_max_lane3 4
+2025-11-26 13:10:50 --> check_sw_ce_max_lane --> 检查射手端口每条lan的ce max --> succeed
+2025-11-26 13:10:50 --> check_ca_ce_max_lane --> 检查天龙每条lan的ce_max --> start
+天龙shca_0每条lan的ce_max:
+  - 172.16.104.77_shca_0_ce_max_lane0 3
+  - 172.16.104.77_shca_0_ce_max_lane1 2
+  - 172.16.104.77_shca_0_ce_max_lane2 2
+  - 172.16.104.77_shca_0_ce_max_lane3 2
+  - 172.16.104.82_shca_0_ce_max_lane0 2
+  - 172.16.104.82_shca_0_ce_max_lane1 3
+  - 172.16.104.82_shca_0_ce_max_lane2 2
+  - 172.16.104.82_shca_0_ce_max_lane3 2
+  - 172.16.104.86_shca_0_ce_max_lane0 3
+  - 172.16.104.86_shca_0_ce_max_lane1 3
+  - 172.16.104.86_shca_0_ce_max_lane2 4
+  - 172.16.104.86_shca_0_ce_max_lane3 4
+  - 172.16.104.81_shca_0_ce_max_lane0 4
+  - 172.16.104.81_shca_0_ce_max_lane1 2
+  - 172.16.104.81_shca_0_ce_max_lane2 3
+  - 172.16.104.81_shca_0_ce_max_lane3 4
+  - 172.16.104.73_shca_0_ce_max_lane0 2
+  - 172.16.104.73_shca_0_ce_max_lane1 2
+  - 172.16.104.73_shca_0_ce_max_lane2 2
+  - 172.16.104.73_shca_0_ce_max_lane3 2
+  - 172.16.104.87_shca_0_ce_max_lane0 2
+  - 172.16.104.87_shca_0_ce_max_lane1 2
+  - 172.16.104.87_shca_0_ce_max_lane2 2
+  - 172.16.104.87_shca_0_ce_max_lane3 2
+  - 172.16.104.78_shca_0_ce_max_lane0 3
+  - 172.16.104.78_shca_0_ce_max_lane1 2
+  - 172.16.104.78_shca_0_ce_max_lane2 2
+  - 172.16.104.78_shca_0_ce_max_lane3 2
+  - 172.16.104.83_shca_0_ce_max_lane0 3
+  - 172.16.104.83_shca_0_ce_max_lane1 2
+  - 172.16.104.83_shca_0_ce_max_lane2 2
+  - 172.16.104.83_shca_0_ce_max_lane3 3
+  - 172.16.104.72_shca_0_ce_max_lane0 2
+  - 172.16.104.72_shca_0_ce_max_lane1 2
+  - 172.16.104.72_shca_0_ce_max_lane2 4
+  - 172.16.104.72_shca_0_ce_max_lane3 2
+  - 172.16.104.74_shca_0_ce_max_lane0 2
+  - 172.16.104.74_shca_0_ce_max_lane1 2
+  - 172.16.104.74_shca_0_ce_max_lane2 2
+  - 172.16.104.74_shca_0_ce_max_lane3 2
+  - 172.16.104.84_shca_0_ce_max_lane0 2
+  - 172.16.104.84_shca_0_ce_max_lane1 2
+  - 172.16.104.84_shca_0_ce_max_lane2 2
+  - 172.16.104.84_shca_0_ce_max_lane3 2
+  - 172.16.104.79_shca_0_ce_max_lane0 3
+  - 172.16.104.79_shca_0_ce_max_lane1 2
+  - 172.16.104.79_shca_0_ce_max_lane2 4
+  - 172.16.104.79_shca_0_ce_max_lane3 2
+  - 172.16.104.88_shca_0_ce_max_lane0 2
+  - 172.16.104.88_shca_0_ce_max_lane1 2
+  - 172.16.104.88_shca_0_ce_max_lane2 2
+  - 172.16.104.88_shca_0_ce_max_lane3 3
+  - 172.16.104.75_shca_0_ce_max_lane0 2
+  - 172.16.104.75_shca_0_ce_max_lane1 2
+  - 172.16.104.75_shca_0_ce_max_lane2 2
+  - 172.16.104.75_shca_0_ce_max_lane3 2
+  - 172.16.104.90_shca_0_ce_max_lane0 2
+  - 172.16.104.90_shca_0_ce_max_lane1 2
+  - 172.16.104.90_shca_0_ce_max_lane2 2
+  - 172.16.104.90_shca_0_ce_max_lane3 2
+  - 172.16.104.80_shca_0_ce_max_lane0 2
+  - 172.16.104.80_shca_0_ce_max_lane1 2
+  - 172.16.104.80_shca_0_ce_max_lane2 4
+  - 172.16.104.80_shca_0_ce_max_lane3 2
+  - 172.16.104.76_shca_0_ce_max_lane0 2
+  - 172.16.104.76_shca_0_ce_max_lane1 2
+  - 172.16.104.76_shca_0_ce_max_lane2 2
+  - 172.16.104.76_shca_0_ce_max_lane3 2
+  - 172.16.104.85_shca_0_ce_max_lane0 3
+  - 172.16.104.85_shca_0_ce_max_lane1 4
+  - 172.16.104.85_shca_0_ce_max_lane2 4
+  - 172.16.104.85_shca_0_ce_max_lane3 2
+  - 172.16.104.89_shca_0_ce_max_lane0 2
+  - 172.16.104.89_shca_0_ce_max_lane1 2
+  - 172.16.104.89_shca_0_ce_max_lane2 3
+  - 172.16.104.89_shca_0_ce_max_lane3 2
+  - 172.16.104.71_shca_0_ce_max_lane0 2
+  - 172.16.104.71_shca_0_ce_max_lane1 2
+  - 172.16.104.71_shca_0_ce_max_lane2 2
+  - 172.16.104.71_shca_0_ce_max_lane3 2
+天龙shca_1每条lan的ce_max:
+  - 172.16.104.77_shca_1_ce_max_lane0 3
+  - 172.16.104.77_shca_1_ce_max_lane1 2
+  - 172.16.104.77_shca_1_ce_max_lane2 3
+  - 172.16.104.77_shca_1_ce_max_lane3 2
+  - 172.16.104.81_shca_1_ce_max_lane0 2
+  - 172.16.104.81_shca_1_ce_max_lane1 2
+  - 172.16.104.81_shca_1_ce_max_lane2 2
+  - 172.16.104.81_shca_1_ce_max_lane3 2
+  - 172.16.104.82_shca_1_ce_max_lane0 2
+  - 172.16.104.82_shca_1_ce_max_lane1 2
+  - 172.16.104.82_shca_1_ce_max_lane2 2
+  - 172.16.104.82_shca_1_ce_max_lane3 2
+  - 172.16.104.86_shca_1_ce_max_lane0 2
+  - 172.16.104.86_shca_1_ce_max_lane1 2
+  - 172.16.104.86_shca_1_ce_max_lane2 2
+  - 172.16.104.86_shca_1_ce_max_lane3 3
+  - 172.16.104.73_shca_1_ce_max_lane0 2
+  - 172.16.104.73_shca_1_ce_max_lane1 2
+  - 172.16.104.73_shca_1_ce_max_lane2 2
+  - 172.16.104.73_shca_1_ce_max_lane3 2
+  - 172.16.104.72_shca_1_ce_max_lane0 2
+  - 172.16.104.72_shca_1_ce_max_lane1 6
+  - 172.16.104.72_shca_1_ce_max_lane2 2
+  - 172.16.104.72_shca_1_ce_max_lane3 3
+  - 172.16.104.87_shca_1_ce_max_lane0 2
+  - 172.16.104.87_shca_1_ce_max_lane1 2
+  - 172.16.104.87_shca_1_ce_max_lane2 2
+  - 172.16.104.87_shca_1_ce_max_lane3 4
+  - 172.16.104.83_shca_1_ce_max_lane0 4
+  - 172.16.104.83_shca_1_ce_max_lane1 3
+  - 172.16.104.83_shca_1_ce_max_lane2 3
+  - 172.16.104.83_shca_1_ce_max_lane3 4
+  - 172.16.104.78_shca_1_ce_max_lane0 3
+  - 172.16.104.78_shca_1_ce_max_lane1 4
+  - 172.16.104.78_shca_1_ce_max_lane2 2
+  - 172.16.104.78_shca_1_ce_max_lane3 2
+  - 172.16.104.74_shca_1_ce_max_lane0 3
+  - 172.16.104.74_shca_1_ce_max_lane1 2
+  - 172.16.104.74_shca_1_ce_max_lane2 3
+  - 172.16.104.74_shca_1_ce_max_lane3 3
+  - 172.16.104.84_shca_1_ce_max_lane0 2
+  - 172.16.104.84_shca_1_ce_max_lane1 2
+  - 172.16.104.84_shca_1_ce_max_lane2 2
+  - 172.16.104.84_shca_1_ce_max_lane3 2
+  - 172.16.104.79_shca_1_ce_max_lane0 2
+  - 172.16.104.79_shca_1_ce_max_lane1 2
+  - 172.16.104.79_shca_1_ce_max_lane2 2
+  - 172.16.104.79_shca_1_ce_max_lane3 2
+  - 172.16.104.88_shca_1_ce_max_lane0 2
+  - 172.16.104.88_shca_1_ce_max_lane1 2
+  - 172.16.104.88_shca_1_ce_max_lane2 2
+  - 172.16.104.88_shca_1_ce_max_lane3 2
+  - 172.16.104.75_shca_1_ce_max_lane0 2
+  - 172.16.104.75_shca_1_ce_max_lane1 2
+  - 172.16.104.75_shca_1_ce_max_lane2 3
+  - 172.16.104.75_shca_1_ce_max_lane3 2
+  - 172.16.104.80_shca_1_ce_max_lane0 2
+  - 172.16.104.80_shca_1_ce_max_lane1 2
+  - 172.16.104.80_shca_1_ce_max_lane2 2
+  - 172.16.104.80_shca_1_ce_max_lane3 2
+  - 172.16.104.89_shca_1_ce_max_lane0 2
+  - 172.16.104.89_shca_1_ce_max_lane1 3
+  - 172.16.104.89_shca_1_ce_max_lane2 4
+  - 172.16.104.89_shca_1_ce_max_lane3 5
+  - 172.16.104.76_shca_1_ce_max_lane0 2
+  - 172.16.104.76_shca_1_ce_max_lane1 2
+  - 172.16.104.76_shca_1_ce_max_lane2 2
+  - 172.16.104.76_shca_1_ce_max_lane3 2
+  - 172.16.104.85_shca_1_ce_max_lane0 2
+  - 172.16.104.85_shca_1_ce_max_lane1 2
+  - 172.16.104.85_shca_1_ce_max_lane2 2
+  - 172.16.104.85_shca_1_ce_max_lane3 2
+  - 172.16.104.90_shca_1_ce_max_lane0 2
+  - 172.16.104.90_shca_1_ce_max_lane1 2
+  - 172.16.104.90_shca_1_ce_max_lane2 2
+  - 172.16.104.90_shca_1_ce_max_lane3 2
+  - 172.16.104.71_shca_1_ce_max_lane0 1
+  - 172.16.104.71_shca_1_ce_max_lane1 2
+  - 172.16.104.71_shca_1_ce_max_lane2 2
+  - 172.16.104.71_shca_1_ce_max_lane3 4
+2025-11-26 13:10:51 --> check_ca_ce_max_lane --> 检查天龙每条lan的ce_max --> succeed
+2025-11-26 13:10:51 --> check_sw_uce --> 检查射手端口uce --> start
+射手端口uce:
+  - sw P[1] uce 0
+  - sw P[2] uce 0
+  - sw P[3] uce 0
+  - sw P[4] uce 0
+  - sw P[5] uce 0
+  - sw P[6] uce 0
+  - sw P[7] uce 0
+  - sw P[8] uce 0
+  - sw P[9] uce 0
+  - sw P[10] uce 0
+  - sw P[11] uce 0
+  - sw P[12] uce 0
+  - sw P[13] uce 0
+  - sw P[14] uce 0
+  - sw P[15] uce 0
+  - sw P[16] uce 0
+  - sw P[17] uce 0
+  - sw P[18] uce 0
+  - sw P[19] uce 0
+  - sw P[20] uce 0
+  - sw P[21] uce 0
+  - sw P[22] uce 0
+  - sw P[23] uce 0
+  - sw P[24] uce 0
+  - sw P[25] uce 0
+  - sw P[26] uce 0
+  - sw P[27] uce 0
+  - sw P[28] uce 0
+  - sw P[29] uce 0
+  - sw P[30] uce 0
+  - sw P[31] uce 0
+  - sw P[32] uce 0
+  - sw P[33] uce 0
+  - sw P[34] uce 0
+  - sw P[35] uce 0
+  - sw P[36] uce 0
+  - sw P[37] uce 0
+  - sw P[38] uce 0
+  - sw P[39] uce 0
+  - sw P[40] uce 0
+  - sw P[41] uce 0
+  - sw P[42] uce 0
+  - sw P[43] uce 0
+  - sw P[44] uce 0
+  - sw P[45] uce 0
+  - sw P[46] uce 0
+  - sw P[47] uce 0
+  - sw P[48] uce 0
+  - sw P[49] uce 0
+  - sw P[50] uce 0
+  - sw P[51] uce 0
+  - sw P[52] uce 0
+  - sw P[53] uce 0
+  - sw P[54] uce 0
+  - sw P[55] uce 0
+  - sw P[56] uce 0
+  - sw P[57] uce 0
+  - sw P[58] uce 0
+  - sw P[59] uce 0
+  - sw P[60] uce 0
+  - sw P[61] uce 0
+  - sw P[62] uce 0
+  - sw P[63] uce 0
+  - sw P[64] uce 0
+  - sw P[65] uce 0
+  - sw P[66] uce 0
+  - sw P[67] uce 0
+  - sw P[68] uce 0
+  - sw P[69] uce 0
+  - sw P[70] uce 0
+  - sw P[71] uce 0
+  - sw P[72] uce 0
+  - sw P[73] uce 0
+  - sw P[74] uce 0
+  - sw P[75] uce 0
+  - sw P[76] uce 0
+  - sw P[77] uce 0
+  - sw P[78] uce 0
+  - sw P[79] uce 0
+  - sw P[80] uce 0
+2025-11-26 13:10:52 --> check_sw_uce --> 检查射手端口uce --> succeed
+2025-11-26 13:10:52 --> check_ca_uce --> 检查天龙uce --> start
+天龙shca_0原始误码率:
+  - 172.16.104.87_shca_0_uce 0
+  - 172.16.104.82_shca_0_uce 0
+  - 172.16.104.78_shca_0_uce 0
+  - 172.16.104.83_shca_0_uce 0
+  - 172.16.104.74_shca_0_uce 0
+  - 172.16.104.73_shca_0_uce 0
+  - 172.16.104.84_shca_0_uce 0
+  - 172.16.104.79_shca_0_uce 0
+  - 172.16.104.88_shca_0_uce 0
+  - 172.16.104.75_shca_0_uce 0
+  - 172.16.104.80_shca_0_uce 0
+  - 172.16.104.71_shca_0_uce 0
+  - 172.16.104.76_shca_0_uce 0
+  - 172.16.104.89_shca_0_uce 0
+  - 172.16.104.85_shca_0_uce 0
+  - 172.16.104.90_shca_0_uce 0
+  - 172.16.104.86_shca_0_uce 0
+  - 172.16.104.81_shca_0_uce 0
+  - 172.16.104.77_shca_0_uce 0
+  - 172.16.104.72_shca_0_uce 0
+天龙shca_1原始误码率:
+  - 172.16.104.82_shca_1_uce 0
+  - 172.16.104.81_shca_1_uce 0
+  - 172.16.104.73_shca_1_uce 0
+  - 172.16.104.72_shca_1_uce 0
+  - 172.16.104.77_shca_1_uce 0
+  - 172.16.104.86_shca_1_uce 0
+  - 172.16.104.78_shca_1_uce 0
+  - 172.16.104.83_shca_1_uce 0
+  - 172.16.104.87_shca_1_uce 0
+  - 172.16.104.74_shca_1_uce 0
+  - 172.16.104.84_shca_1_uce 0
+  - 172.16.104.88_shca_1_uce 0
+  - 172.16.104.79_shca_1_uce 0
+  - 172.16.104.75_shca_1_uce 0
+  - 172.16.104.90_shca_1_uce 0
+  - 172.16.104.80_shca_1_uce 0
+  - 172.16.104.89_shca_1_uce 0
+  - 172.16.104.76_shca_1_uce 0
+  - 172.16.104.85_shca_1_uce 0
+  - 172.16.104.71_shca_1_uce 0
+2025-11-26 13:10:53 --> check_ca_uce --> 检查天龙uce --> succeed
+2025-11-26 13:10:53 --> check_sw_symbol_ber_lane --> 检查射手端口每条lan的symbol_ber --> start
+射手端口每条lan的symbol_ber:
+  - sw P[1] symbol_ber_lane0 7.63E-08
+  - sw P[1] symbol_ber_lane1 4.19E-07
+  - sw P[1] symbol_ber_lane2 5.10E-09
+  - sw P[1] symbol_ber_lane3 1.96E-06
+  - sw P[2] symbol_ber_lane0 8.09E-09
+  - sw P[2] symbol_ber_lane1 1.21E-08
+  - sw P[2] symbol_ber_lane2 2.49E-05
+  - sw P[2] symbol_ber_lane3 5.49E-05
+  - sw P[3] symbol_ber_lane0 4.12E-08
+  - sw P[3] symbol_ber_lane1 5.51E-08
+  - sw P[3] symbol_ber_lane2 1.78E-09
+  - sw P[3] symbol_ber_lane3 4.49E-09
+  - sw P[4] symbol_ber_lane0 4.34E-08
+  - sw P[4] symbol_ber_lane1 7.84E-08
+  - sw P[4] symbol_ber_lane2 4.67E-06
+  - sw P[4] symbol_ber_lane3 4.27E-06
+  - sw P[5] symbol_ber_lane0 2.26E-08
+  - sw P[5] symbol_ber_lane1 1.49E-07
+  - sw P[5] symbol_ber_lane2 2.66E-09
+  - sw P[5] symbol_ber_lane3 1.50E-07
+  - sw P[6] symbol_ber_lane0 4.07E-09
+  - sw P[6] symbol_ber_lane1 5.73E-08
+  - sw P[6] symbol_ber_lane2 3.69E-06
+  - sw P[6] symbol_ber_lane3 2.43E-06
+  - sw P[7] symbol_ber_lane0 1.53E-07
+  - sw P[7] symbol_ber_lane1 4.70E-07
+  - sw P[7] symbol_ber_lane2 3.29E-07
+  - sw P[7] symbol_ber_lane3 2.39E-08
+  - sw P[8] symbol_ber_lane0 7.16E-09
+  - sw P[8] symbol_ber_lane1 1.91E-08
+  - sw P[8] symbol_ber_lane2 4.41E-07
+  - sw P[8] symbol_ber_lane3 3.59E-06
+  - sw P[9] symbol_ber_lane0 1.48E-07
+  - sw P[9] symbol_ber_lane1 2.07E-06
+  - sw P[9] symbol_ber_lane2 2.36E-09
+  - sw P[9] symbol_ber_lane3 1.39E-07
+  - sw P[10] symbol_ber_lane0 4.60E-08
+  - sw P[10] symbol_ber_lane1 2.22E-08
+  - sw P[10] symbol_ber_lane2 6.25E-07
+  - sw P[10] symbol_ber_lane3 2.37E-07
+  - sw P[11] symbol_ber_lane0 3.75E-08
+  - sw P[11] symbol_ber_lane1 1.83E-06
+  - sw P[11] symbol_ber_lane2 2.10E-07
+  - sw P[11] symbol_ber_lane3 1.11E-07
+  - sw P[12] symbol_ber_lane0 1.02E-07
+  - sw P[12] symbol_ber_lane1 1.38E-07
+  - sw P[12] symbol_ber_lane2 2.17E-05
+  - sw P[12] symbol_ber_lane3 7.13E-07
+  - sw P[13] symbol_ber_lane0 2.34E-05
+  - sw P[13] symbol_ber_lane1 1.24E-07
+  - sw P[13] symbol_ber_lane2 6.22E-09
+  - sw P[13] symbol_ber_lane3 5.03E-08
+  - sw P[14] symbol_ber_lane0 9.32E-07
+  - sw P[14] symbol_ber_lane1 8.09E-09
+  - sw P[14] symbol_ber_lane2 2.03E-07
+  - sw P[14] symbol_ber_lane3 7.04E-07
+  - sw P[15] symbol_ber_lane0 2.93E-06
+  - sw P[15] symbol_ber_lane1 4.72E-08
+  - sw P[15] symbol_ber_lane2 8.13E-09
+  - sw P[15] symbol_ber_lane3 1.01E-08
+  - sw P[16] symbol_ber_lane0 2.58E-08
+  - sw P[16] symbol_ber_lane1 1.06E-07
+  - sw P[16] symbol_ber_lane2 2.63E-08
+  - sw P[16] symbol_ber_lane3 7.76E-08
+  - sw P[17] symbol_ber_lane0 4.75E-09
+  - sw P[17] symbol_ber_lane1 2.00E-08
+  - sw P[17] symbol_ber_lane2 1.43E-09
+  - sw P[17] symbol_ber_lane3 3.41E-07
+  - sw P[18] symbol_ber_lane0 9.36E-10
+  - sw P[18] symbol_ber_lane1 6.83E-09
+  - sw P[18] symbol_ber_lane2 2.04E-08
+  - sw P[18] symbol_ber_lane3 6.57E-07
+  - sw P[19] symbol_ber_lane0 2.14E-07
+  - sw P[19] symbol_ber_lane1 2.71E-07
+  - sw P[19] symbol_ber_lane2 4.76E-08
+  - sw P[19] symbol_ber_lane3 5.91E-08
+  - sw P[20] symbol_ber_lane0 1.28E-07
+  - sw P[20] symbol_ber_lane1 1.11E-07
+  - sw P[20] symbol_ber_lane2 1.07E-07
+  - sw P[20] symbol_ber_lane3 3.09E-07
+  - sw P[21] symbol_ber_lane0 1.78E-06
+  - sw P[21] symbol_ber_lane1 2.28E-06
+  - sw P[21] symbol_ber_lane2 2.10E-06
+  - sw P[21] symbol_ber_lane3 7.05E-07
+  - sw P[22] symbol_ber_lane0 1.96E-06
+  - sw P[22] symbol_ber_lane1 9.58E-07
+  - sw P[22] symbol_ber_lane2 5.47E-07
+  - sw P[22] symbol_ber_lane3 3.94E-07
+  - sw P[23] symbol_ber_lane0 1.14E-07
+  - sw P[23] symbol_ber_lane1 1.02E-07
+  - sw P[23] symbol_ber_lane2 2.05E-05
+  - sw P[23] symbol_ber_lane3 1.48E-07
+  - sw P[24] symbol_ber_lane0 2.79E-07
+  - sw P[24] symbol_ber_lane1 1.29E-08
+  - sw P[24] symbol_ber_lane2 6.12E-08
+  - sw P[24] symbol_ber_lane3 2.96E-07
+  - sw P[25] symbol_ber_lane0 8.53E-07
+  - sw P[25] symbol_ber_lane1 5.07E-07
+  - sw P[25] symbol_ber_lane2 2.09E-07
+  - sw P[25] symbol_ber_lane3 4.00E-08
+  - sw P[26] symbol_ber_lane0 2.89E-08
+  - sw P[26] symbol_ber_lane1 1.28E-07
+  - sw P[26] symbol_ber_lane2 9.02E-06
+  - sw P[26] symbol_ber_lane3 2.13E-07
+  - sw P[27] symbol_ber_lane0 6.85E-07
+  - sw P[27] symbol_ber_lane1 1.47E-07
+  - sw P[27] symbol_ber_lane2 9.78E-09
+  - sw P[27] symbol_ber_lane3 1.01E-07
+  - sw P[28] symbol_ber_lane0 3.98E-08
+  - sw P[28] symbol_ber_lane1 6.02E-08
+  - sw P[28] symbol_ber_lane2 2.24E-07
+  - sw P[28] symbol_ber_lane3 2.32E-07
+  - sw P[29] symbol_ber_lane0 1.41E-08
+  - sw P[29] symbol_ber_lane1 1.22E-07
+  - sw P[29] symbol_ber_lane2 1.57E-08
+  - sw P[29] symbol_ber_lane3 1.11E-08
+  - sw P[30] symbol_ber_lane0 1.04E-07
+  - sw P[30] symbol_ber_lane1 1.95E-06
+  - sw P[30] symbol_ber_lane2 2.91E-07
+  - sw P[30] symbol_ber_lane3 2.65E-06
+  - sw P[31] symbol_ber_lane0 1.35E-07
+  - sw P[31] symbol_ber_lane1 1.59E-06
+  - sw P[31] symbol_ber_lane2 8.19E-08
+  - sw P[31] symbol_ber_lane3 1.21E-07
+  - sw P[32] symbol_ber_lane0 1.05E-07
+  - sw P[32] symbol_ber_lane1 1.32E-08
+  - sw P[32] symbol_ber_lane2 2.20E-07
+  - sw P[32] symbol_ber_lane3 2.39E-07
+  - sw P[33] symbol_ber_lane0 7.97E-08
+  - sw P[33] symbol_ber_lane1 9.92E-07
+  - sw P[33] symbol_ber_lane2 3.83E-09
+  - sw P[33] symbol_ber_lane3 6.60E-09
+  - sw P[34] symbol_ber_lane0 1.15E-08
+  - sw P[34] symbol_ber_lane1 2.30E-07
+  - sw P[34] symbol_ber_lane2 1.93E-07
+  - sw P[34] symbol_ber_lane3 9.74E-08
+  - sw P[35] symbol_ber_lane0 1.77E-08
+  - sw P[35] symbol_ber_lane1 1.93E-08
+  - sw P[35] symbol_ber_lane2 5.40E-09
+  - sw P[35] symbol_ber_lane3 1.01E-07
+  - sw P[36] symbol_ber_lane0 4.43E-09
+  - sw P[36] symbol_ber_lane1 2.95E-08
+  - sw P[36] symbol_ber_lane2 7.83E-07
+  - sw P[36] symbol_ber_lane3 2.31E-06
+  - sw P[37] symbol_ber_lane0 8.52E-08
+  - sw P[37] symbol_ber_lane1 4.65E-07
+  - sw P[37] symbol_ber_lane2 5.86E-09
+  - sw P[37] symbol_ber_lane3 7.85E-08
+  - sw P[38] symbol_ber_lane0 7.82E-08
+  - sw P[38] symbol_ber_lane1 8.55E-07
+  - sw P[38] symbol_ber_lane2 2.85E-07
+  - sw P[38] symbol_ber_lane3 1.02E-05
+  - sw P[39] symbol_ber_lane0 1.45E-07
+  - sw P[39] symbol_ber_lane1 1.78E-07
+  - sw P[39] symbol_ber_lane2 2.99E-08
+  - sw P[39] symbol_ber_lane3 1.90E-09
+  - sw P[40] symbol_ber_lane0 2.55E-08
+  - sw P[40] symbol_ber_lane1 2.40E-08
+  - sw P[40] symbol_ber_lane2 1.09E-06
+  - sw P[40] symbol_ber_lane3 2.32E-05
+  - sw P[41] symbol_ber_lane0 6.71E-08
+  - sw P[41] symbol_ber_lane1 4.79E-07
+  - sw P[41] symbol_ber_lane2 2.00E-08
+  - sw P[41] symbol_ber_lane3 7.12E-10
+  - sw P[42] symbol_ber_lane0 3.47E-10
+  - sw P[42] symbol_ber_lane1 4.14E-10
+  - sw P[42] symbol_ber_lane2 4.76E-08
+  - sw P[42] symbol_ber_lane3 8.90E-09
+  - sw P[43] symbol_ber_lane0 2.69E-08
+  - sw P[43] symbol_ber_lane1 1.70E-08
+  - sw P[43] symbol_ber_lane2 1.90E-07
+  - sw P[43] symbol_ber_lane3 3.50E-10
+  - sw P[44] symbol_ber_lane0 3.19E-09
+  - sw P[44] symbol_ber_lane1 1.49E-08
+  - sw P[44] symbol_ber_lane2 1.84E-07
+  - sw P[44] symbol_ber_lane3 5.74E-05
+  - sw P[45] symbol_ber_lane0 1.65E-08
+  - sw P[45] symbol_ber_lane1 1.19E-07
+  - sw P[45] symbol_ber_lane2 4.78E-09
+  - sw P[45] symbol_ber_lane3 1.88E-09
+  - sw P[46] symbol_ber_lane0 3.44E-09
+  - sw P[46] symbol_ber_lane1 3.74E-09
+  - sw P[46] symbol_ber_lane2 6.95E-09
+  - sw P[46] symbol_ber_lane3 2.10E-09
+  - sw P[47] symbol_ber_lane0 4.61E-08
+  - sw P[47] symbol_ber_lane1 1.26E-08
+  - sw P[47] symbol_ber_lane2 2.26E-09
+  - sw P[47] symbol_ber_lane3 3.75E-09
+  - sw P[48] symbol_ber_lane0 4.23E-11
+  - sw P[48] symbol_ber_lane1 1.04E-09
+  - sw P[48] symbol_ber_lane2 2.35E-09
+  - sw P[48] symbol_ber_lane3 2.65E-09
+  - sw P[49] symbol_ber_lane0 2.85E-08
+  - sw P[49] symbol_ber_lane1 4.43E-08
+  - sw P[49] symbol_ber_lane2 4.91E-09
+  - sw P[49] symbol_ber_lane3 1.34E-08
+  - sw P[50] symbol_ber_lane0 2.21E-10
+  - sw P[50] symbol_ber_lane1 5.95E-10
+  - sw P[50] symbol_ber_lane2 4.43E-08
+  - sw P[50] symbol_ber_lane3 1.02E-08
+  - sw P[51] symbol_ber_lane0 1.84E-07
+  - sw P[51] symbol_ber_lane1 4.22E-08
+  - sw P[51] symbol_ber_lane2 1.55E-08
+  - sw P[51] symbol_ber_lane3 1.52E-08
+  - sw P[52] symbol_ber_lane0 2.98E-09
+  - sw P[52] symbol_ber_lane1 1.07E-08
+  - sw P[52] symbol_ber_lane2 3.29E-07
+  - sw P[52] symbol_ber_lane3 2.55E-08
+  - sw P[53] symbol_ber_lane0 6.30E-07
+  - sw P[53] symbol_ber_lane1 5.58E-07
+  - sw P[53] symbol_ber_lane2 9.44E-08
+  - sw P[53] symbol_ber_lane3 1.22E-08
+  - sw P[54] symbol_ber_lane0 1.09E-09
+  - sw P[54] symbol_ber_lane1 2.27E-08
+  - sw P[54] symbol_ber_lane2 1.28E-07
+  - sw P[54] symbol_ber_lane3 5.33E-08
+  - sw P[55] symbol_ber_lane0 1.39E-09
+  - sw P[55] symbol_ber_lane1 1.15E-10
+  - sw P[55] symbol_ber_lane2 2.05E-08
+  - sw P[55] symbol_ber_lane3 1.81E-07
+  - sw P[56] symbol_ber_lane0 1.40E-09
+  - sw P[56] symbol_ber_lane1 1.35E-09
+  - sw P[56] symbol_ber_lane2 3.62E-08
+  - sw P[56] symbol_ber_lane3 2.14E-09
+  - sw P[57] symbol_ber_lane0 5.70E-08
+  - sw P[57] symbol_ber_lane1 2.90E-08
+  - sw P[57] symbol_ber_lane2 2.49E-09
+  - sw P[57] symbol_ber_lane3 1.57E-10
+  - sw P[58] symbol_ber_lane0 8.00E-10
+  - sw P[58] symbol_ber_lane1 6.29E-08
+  - sw P[58] symbol_ber_lane2 1.44E-07
+  - sw P[58] symbol_ber_lane3 8.53E-08
+  - sw P[59] symbol_ber_lane0 2.56E-07
+  - sw P[59] symbol_ber_lane1 6.27E-09
+  - sw P[59] symbol_ber_lane2 3.77E-09
+  - sw P[59] symbol_ber_lane3 6.79E-10
+  - sw P[60] symbol_ber_lane0 4.06E-10
+  - sw P[60] symbol_ber_lane1 8.33E-10
+  - sw P[60] symbol_ber_lane2 4.13E-10
+  - sw P[60] symbol_ber_lane3 9.22E-10
+  - sw P[61] symbol_ber_lane0 2.40E-07
+  - sw P[61] symbol_ber_lane1 5.48E-08
+  - sw P[61] symbol_ber_lane2 5.40E-09
+  - sw P[61] symbol_ber_lane3 6.32E-10
+  - sw P[62] symbol_ber_lane0 6.18E-10
+  - sw P[62] symbol_ber_lane1 5.14E-09
+  - sw P[62] symbol_ber_lane2 1.06E-08
+  - sw P[62] symbol_ber_lane3 1.55E-07
+  - sw P[63] symbol_ber_lane0 1.85E-07
+  - sw P[63] symbol_ber_lane1 1.47E-08
+  - sw P[63] symbol_ber_lane2 4.51E-08
+  - sw P[63] symbol_ber_lane3 1.27E-09
+  - sw P[64] symbol_ber_lane0 3.33E-09
+  - sw P[64] symbol_ber_lane1 2.83E-08
+  - sw P[64] symbol_ber_lane2 6.59E-08
+  - sw P[64] symbol_ber_lane3 5.08E-07
+  - sw P[65] symbol_ber_lane0 1.41E-08
+  - sw P[65] symbol_ber_lane1 1.31E-08
+  - sw P[65] symbol_ber_lane2 2.59E-09
+  - sw P[65] symbol_ber_lane3 9.78E-10
+  - sw P[66] symbol_ber_lane0 1.87E-10
+  - sw P[66] symbol_ber_lane1 2.05E-10
+  - sw P[66] symbol_ber_lane2 6.51E-10
+  - sw P[66] symbol_ber_lane3 7.14E-11
+  - sw P[67] symbol_ber_lane0 2.16E-08
+  - sw P[67] symbol_ber_lane1 5.17E-08
+  - sw P[67] symbol_ber_lane2 4.04E-10
+  - sw P[67] symbol_ber_lane3 6.10E-10
+  - sw P[68] symbol_ber_lane0 3.75E-09
+  - sw P[68] symbol_ber_lane1 3.73E-08
+  - sw P[68] symbol_ber_lane2 1.61E-08
+  - sw P[68] symbol_ber_lane3 1.12E-07
+  - sw P[69] symbol_ber_lane0 2.99E-10
+  - sw P[69] symbol_ber_lane1 2.22E-09
+  - sw P[69] symbol_ber_lane2 1.37E-08
+  - sw P[69] symbol_ber_lane3 3.36E-10
+  - sw P[70] symbol_ber_lane0 3.98E-10
+  - sw P[70] symbol_ber_lane1 1.32E-10
+  - sw P[70] symbol_ber_lane2 3.79E-09
+  - sw P[70] symbol_ber_lane3 8.42E-10
+  - sw P[71] symbol_ber_lane0 1.23E-08
+  - sw P[71] symbol_ber_lane1 2.84E-08
+  - sw P[71] symbol_ber_lane2 3.66E-09
+  - sw P[71] symbol_ber_lane3 7.41E-09
+  - sw P[72] symbol_ber_lane0 2.63E-10
+  - sw P[72] symbol_ber_lane1 2.03E-08
+  - sw P[72] symbol_ber_lane2 1.08E-08
+  - sw P[72] symbol_ber_lane3 6.45E-08
+  - sw P[73] symbol_ber_lane0 7.68E-11
+  - sw P[73] symbol_ber_lane1 3.11E-11
+  - sw P[73] symbol_ber_lane2 4.63E-10
+  - sw P[73] symbol_ber_lane3 8.14E-11
+  - sw P[74] symbol_ber_lane0 4.53E-09
+  - sw P[74] symbol_ber_lane1 2.79E-09
+  - sw P[74] symbol_ber_lane2 4.12E-11
+  - sw P[74] symbol_ber_lane3 2.42E-10
+  - sw P[75] symbol_ber_lane0 1.22E-08
+  - sw P[75] symbol_ber_lane1 1.00E-08
+  - sw P[75] symbol_ber_lane2 3.94E-09
+  - sw P[75] symbol_ber_lane3 2.83E-09
+  - sw P[76] symbol_ber_lane0 9.99E-08
+  - sw P[76] symbol_ber_lane1 5.29E-10
+  - sw P[76] symbol_ber_lane2 1.81E-09
+  - sw P[76] symbol_ber_lane3 1.35E-08
+  - sw P[77] symbol_ber_lane0 1.84E-08
+  - sw P[77] symbol_ber_lane1 6.40E-08
+  - sw P[77] symbol_ber_lane2 1.04E-09
+  - sw P[77] symbol_ber_lane3 9.52E-10
+  - sw P[78] symbol_ber_lane0 6.74E-10
+  - sw P[78] symbol_ber_lane1 6.08E-08
+  - sw P[78] symbol_ber_lane2 1.78E-07
+  - sw P[78] symbol_ber_lane3 7.09E-07
+  - sw P[79] symbol_ber_lane0 1.59E-08
+  - sw P[79] symbol_ber_lane1 1.51E-07
+  - sw P[79] symbol_ber_lane2 2.24E-08
+  - sw P[79] symbol_ber_lane3 1.83E-09
+  - sw P[80] symbol_ber_lane0 5.89E-09
+  - sw P[80] symbol_ber_lane1 1.11E-08
+  - sw P[80] symbol_ber_lane2 8.27E-08
+  - sw P[80] symbol_ber_lane3 1.18E-07
+2025-11-26 13:10:54 --> check_sw_symbol_ber_lane --> 检查射手端口每条lan的symbol_ber --> succeed
+2025-11-26 13:10:54 --> check_ca_symbol_ber_lane --> 检查天龙每条lan的symbol_ber --> start
+天龙shca_0每条lan的symbol_ber:
+  - 172.16.104.77_shca_0_symbol_ber_lane0 8.56E-09
+  - 172.16.104.77_shca_0_symbol_ber_lane1 1.89E-09
+  - 172.16.104.77_shca_0_symbol_ber_lane2 3.51E-09
+  - 172.16.104.77_shca_0_symbol_ber_lane3 1.45E-08
+  - 172.16.104.81_shca_0_symbol_ber_lane0 1.49E-08
+  - 172.16.104.81_shca_0_symbol_ber_lane1 6.20E-09
+  - 172.16.104.81_shca_0_symbol_ber_lane2 2.85E-08
+  - 172.16.104.81_shca_0_symbol_ber_lane3 4.84E-08
+  - 172.16.104.82_shca_0_symbol_ber_lane0 8.96E-10
+  - 172.16.104.82_shca_0_symbol_ber_lane1 1.70E-08
+  - 172.16.104.82_shca_0_symbol_ber_lane2 1.06E-09
+  - 172.16.104.82_shca_0_symbol_ber_lane3 1.38E-09
+  - 172.16.104.73_shca_0_symbol_ber_lane0 8.31E-09
+  - 172.16.104.73_shca_0_symbol_ber_lane1 5.41E-10
+  - 172.16.104.73_shca_0_symbol_ber_lane2 1.32E-09
+  - 172.16.104.73_shca_0_symbol_ber_lane3 1.76E-10
+  - 172.16.104.86_shca_0_symbol_ber_lane0 7.39E-08
+  - 172.16.104.86_shca_0_symbol_ber_lane1 8.76E-08
+  - 172.16.104.86_shca_0_symbol_ber_lane2 9.61E-08
+  - 172.16.104.86_shca_0_symbol_ber_lane3 4.39E-07
+  - 172.16.104.87_shca_0_symbol_ber_lane0 2.51E-09
+  - 172.16.104.87_shca_0_symbol_ber_lane1 9.36E-10
+  - 172.16.104.87_shca_0_symbol_ber_lane2 6.57E-10
+  - 172.16.104.87_shca_0_symbol_ber_lane3 2.55E-10
+  - 172.16.104.74_shca_0_symbol_ber_lane0 8.42E-10
+  - 172.16.104.74_shca_0_symbol_ber_lane1 2.12E-09
+  - 172.16.104.74_shca_0_symbol_ber_lane2 3.81E-09
+  - 172.16.104.74_shca_0_symbol_ber_lane3 1.26E-09
+  - 172.16.104.72_shca_0_symbol_ber_lane0 7.12E-09
+  - 172.16.104.72_shca_0_symbol_ber_lane1 1.79E-10
+  - 172.16.104.72_shca_0_symbol_ber_lane2 1.38E-07
+  - 172.16.104.72_shca_0_symbol_ber_lane3 4.93E-10
+  - 172.16.104.78_shca_0_symbol_ber_lane0 2.33E-08
+  - 172.16.104.78_shca_0_symbol_ber_lane1 6.36E-10
+  - 172.16.104.78_shca_0_symbol_ber_lane2 8.12E-10
+  - 172.16.104.78_shca_0_symbol_ber_lane3 1.63E-08
+  - 172.16.104.79_shca_0_symbol_ber_lane0 1.09E-08
+  - 172.16.104.79_shca_0_symbol_ber_lane1 2.55E-08
+  - 172.16.104.79_shca_0_symbol_ber_lane2 4.70E-08
+  - 172.16.104.79_shca_0_symbol_ber_lane3 6.09E-09
+  - 172.16.104.83_shca_0_symbol_ber_lane0 6.13E-08
+  - 172.16.104.83_shca_0_symbol_ber_lane1 2.10E-08
+  - 172.16.104.83_shca_0_symbol_ber_lane2 5.25E-09
+  - 172.16.104.83_shca_0_symbol_ber_lane3 8.41E-08
+  - 172.16.104.88_shca_0_symbol_ber_lane0 1.67E-10
+  - 172.16.104.88_shca_0_symbol_ber_lane1 3.43E-09
+  - 172.16.104.88_shca_0_symbol_ber_lane2 1.03E-09
+  - 172.16.104.88_shca_0_symbol_ber_lane3 3.00E-07
+  - 172.16.104.84_shca_0_symbol_ber_lane0 2.19E-08
+  - 172.16.104.84_shca_0_symbol_ber_lane1 1.74E-09
+  - 172.16.104.84_shca_0_symbol_ber_lane2 5.84E-09
+  - 172.16.104.84_shca_0_symbol_ber_lane3 4.74E-10
+  - 172.16.104.90_shca_0_symbol_ber_lane0 7.88E-09
+  - 172.16.104.90_shca_0_symbol_ber_lane1 7.81E-12
+  - 172.16.104.90_shca_0_symbol_ber_lane2 2.85E-09
+  - 172.16.104.90_shca_0_symbol_ber_lane3 7.11E-09
+  - 172.16.104.75_shca_0_symbol_ber_lane0 2.82E-10
+  - 172.16.104.75_shca_0_symbol_ber_lane1 4.56E-09
+  - 172.16.104.75_shca_0_symbol_ber_lane2 1.57E-10
+  - 172.16.104.75_shca_0_symbol_ber_lane3 1.17E-10
+  - 172.16.104.80_shca_0_symbol_ber_lane0 2.16E-09
+  - 172.16.104.80_shca_0_symbol_ber_lane1 2.68E-09
+  - 172.16.104.80_shca_0_symbol_ber_lane2 4.66E-07
+  - 172.16.104.80_shca_0_symbol_ber_lane3 1.25E-09
+  - 172.16.104.76_shca_0_symbol_ber_lane0 3.19E-09
+  - 172.16.104.76_shca_0_symbol_ber_lane1 4.47E-10
+  - 172.16.104.76_shca_0_symbol_ber_lane2 2.71E-09
+  - 172.16.104.76_shca_0_symbol_ber_lane3 1.72E-09
+  - 172.16.104.71_shca_0_symbol_ber_lane0 2.13E-09
+  - 172.16.104.71_shca_0_symbol_ber_lane1 1.74E-09
+  - 172.16.104.71_shca_0_symbol_ber_lane2 1.05E-10
+  - 172.16.104.71_shca_0_symbol_ber_lane3 4.65E-08
+  - 172.16.104.85_shca_0_symbol_ber_lane0 1.56E-08
+  - 172.16.104.85_shca_0_symbol_ber_lane1 7.40E-08
+  - 172.16.104.85_shca_0_symbol_ber_lane2 1.49E-07
+  - 172.16.104.85_shca_0_symbol_ber_lane3 8.29E-09
+  - 172.16.104.89_shca_0_symbol_ber_lane0 6.06E-12
+  - 172.16.104.89_shca_0_symbol_ber_lane1 7.88E-11
+  - 172.16.104.89_shca_0_symbol_ber_lane2 1.02E-07
+  - 172.16.104.89_shca_0_symbol_ber_lane3 4.66E-09
+天龙shca_1每条lan的symbol_ber:
+  - 172.16.104.81_shca_1_symbol_ber_lane0 1.00E-09
+  - 172.16.104.81_shca_1_symbol_ber_lane1 1.60E-09
+  - 172.16.104.81_shca_1_symbol_ber_lane2 9.76E-10
+  - 172.16.104.81_shca_1_symbol_ber_lane3 2.17E-09
+  - 172.16.104.77_shca_1_symbol_ber_lane0 1.28E-08
+  - 172.16.104.77_shca_1_symbol_ber_lane1 1.13E-09
+  - 172.16.104.77_shca_1_symbol_ber_lane2 3.25E-08
+  - 172.16.104.77_shca_1_symbol_ber_lane3 2.56E-10
+  - 172.16.104.90_shca_1_symbol_ber_lane0 5.95E-10
+  - 172.16.104.90_shca_1_symbol_ber_lane1 2.98E-09
+  - 172.16.104.90_shca_1_symbol_ber_lane2 5.08E-10
+  - 172.16.104.90_shca_1_symbol_ber_lane3 6.04E-11
+  - 172.16.104.82_shca_1_symbol_ber_lane0 1.37E-08
+  - 172.16.104.82_shca_1_symbol_ber_lane1 2.91E-09
+  - 172.16.104.82_shca_1_symbol_ber_lane2 6.11E-10
+  - 172.16.104.82_shca_1_symbol_ber_lane3 1.99E-09
+  - 172.16.104.72_shca_1_symbol_ber_lane0 2.12E-08
+  - 172.16.104.72_shca_1_symbol_ber_lane1 3.88E-06
+  - 172.16.104.72_shca_1_symbol_ber_lane2 3.55E-09
+  - 172.16.104.72_shca_1_symbol_ber_lane3 1.86E-08
+  - 172.16.104.73_shca_1_symbol_ber_lane0 3.20E-09
+  - 172.16.104.73_shca_1_symbol_ber_lane1 2.85E-08
+  - 172.16.104.73_shca_1_symbol_ber_lane2 2.05E-09
+  - 172.16.104.73_shca_1_symbol_ber_lane3 1.03E-08
+  - 172.16.104.87_shca_1_symbol_ber_lane0 4.30E-09
+  - 172.16.104.87_shca_1_symbol_ber_lane1 1.68E-09
+  - 172.16.104.87_shca_1_symbol_ber_lane2 1.06E-09
+  - 172.16.104.87_shca_1_symbol_ber_lane3 1.10E-08
+  - 172.16.104.78_shca_1_symbol_ber_lane0 4.04E-09
+  - 172.16.104.78_shca_1_symbol_ber_lane1 1.96E-08
+  - 172.16.104.78_shca_1_symbol_ber_lane2 1.03E-08
+  - 172.16.104.78_shca_1_symbol_ber_lane3 2.49E-09
+  - 172.16.104.83_shca_1_symbol_ber_lane0 7.62E-09
+  - 172.16.104.83_shca_1_symbol_ber_lane1 7.96E-08
+  - 172.16.104.83_shca_1_symbol_ber_lane2 2.07E-08
+  - 172.16.104.83_shca_1_symbol_ber_lane3 1.18E-06
+  - 172.16.104.74_shca_1_symbol_ber_lane0 3.86E-08
+  - 172.16.104.74_shca_1_symbol_ber_lane1 1.75E-08
+  - 172.16.104.74_shca_1_symbol_ber_lane2 8.12E-08
+  - 172.16.104.74_shca_1_symbol_ber_lane3 2.40E-08
+  - 172.16.104.79_shca_1_symbol_ber_lane0 3.70E-09
+  - 172.16.104.79_shca_1_symbol_ber_lane1 2.15E-09
+  - 172.16.104.79_shca_1_symbol_ber_lane2 7.93E-10
+  - 172.16.104.79_shca_1_symbol_ber_lane3 1.06E-08
+  - 172.16.104.86_shca_1_symbol_ber_lane0 1.89E-09
+  - 172.16.104.86_shca_1_symbol_ber_lane1 4.15E-09
+  - 172.16.104.86_shca_1_symbol_ber_lane2 6.96E-09
+  - 172.16.104.86_shca_1_symbol_ber_lane3 6.57E-08
+  - 172.16.104.84_shca_1_symbol_ber_lane0 1.57E-09
+  - 172.16.104.84_shca_1_symbol_ber_lane1 5.76E-10
+  - 172.16.104.84_shca_1_symbol_ber_lane2 1.36E-09
+  - 172.16.104.84_shca_1_symbol_ber_lane3 3.58E-10
+  - 172.16.104.88_shca_1_symbol_ber_lane0 3.49E-10
+  - 172.16.104.88_shca_1_symbol_ber_lane1 1.36E-09
+  - 172.16.104.88_shca_1_symbol_ber_lane2 3.48E-08
+  - 172.16.104.88_shca_1_symbol_ber_lane3 2.43E-09
+  - 172.16.104.75_shca_1_symbol_ber_lane0 3.54E-09
+  - 172.16.104.75_shca_1_symbol_ber_lane1 1.13E-08
+  - 172.16.104.75_shca_1_symbol_ber_lane2 9.87E-08
+  - 172.16.104.75_shca_1_symbol_ber_lane3 7.99E-10
+  - 172.16.104.80_shca_1_symbol_ber_lane0 2.39E-10
+  - 172.16.104.80_shca_1_symbol_ber_lane1 2.15E-10
+  - 172.16.104.80_shca_1_symbol_ber_lane2 1.45E-09
+  - 172.16.104.80_shca_1_symbol_ber_lane3 2.33E-10
+  - 172.16.104.76_shca_1_symbol_ber_lane0 4.75E-10
+  - 172.16.104.76_shca_1_symbol_ber_lane1 1.11E-08
+  - 172.16.104.76_shca_1_symbol_ber_lane2 3.75E-09
+  - 172.16.104.76_shca_1_symbol_ber_lane3 5.94E-09
+  - 172.16.104.85_shca_1_symbol_ber_lane0 2.11E-08
+  - 172.16.104.85_shca_1_symbol_ber_lane1 7.05E-09
+  - 172.16.104.85_shca_1_symbol_ber_lane2 1.34E-09
+  - 172.16.104.85_shca_1_symbol_ber_lane3 2.98E-10
+  - 172.16.104.89_shca_1_symbol_ber_lane0 5.30E-09
+  - 172.16.104.89_shca_1_symbol_ber_lane1 3.55E-08
+  - 172.16.104.89_shca_1_symbol_ber_lane2 1.47E-08
+  - 172.16.104.89_shca_1_symbol_ber_lane3 4.20E-07
+  - 172.16.104.71_shca_1_symbol_ber_lane0 2.58E-12
+  - 172.16.104.71_shca_1_symbol_ber_lane1 1.46E-10
+  - 172.16.104.71_shca_1_symbol_ber_lane2 1.14E-09
+  - 172.16.104.71_shca_1_symbol_ber_lane3 2.89E-07
+2025-11-26 13:10:55 --> check_ca_symbol_ber_lane --> 检查天龙每条lan的symbol_ber --> succeed
+all_reduce_perf测试 OK
+正常退出, code: 0
+start to upload ==> ftp://ftp.sims.com/log/6102216807828646/2177_20251126130822_greport.log
+upload /tmp/dats_package/508_high_speed_network_ib_all_reduce_perf_test/high_speed_network_ib_all_reduce_perf_test_sims_exec_20251126130855.log complete
+python /tmp/dats_package/508_high_speed_network_ib_all_reduce_perf_test/gv_ib_switch_parser.py 8 -S 6102216807828646 -f /tmp/dats_package/508_high_speed_network_ib_all_reduce_perf_test/high_speed_network_ib_all_reduce_perf_test_sims_exec_20251126130855.log -d ib
+[-INFO-]: /tmp/dats_package/508_high_speed_network_ib_all_reduce_perf_test/gv_ib_switch_parser.py exec OK
+[-O K-]:  - high_speed_network_ib_all_reduce_perf_test: python -u /tmp/dats_package/508_high_speed_network_ib_all_reduce_perf_test/test_sheshou_508.py -f /tmp/dats_package/508_high_speed_network_ib_all_reduce_perf_test/iplist.cfg -s 8 -n 6102216807828646 -l 2 >/tmp/dats_package/508_high_speed_network_ib_all_reduce_perf_test/high_speed_network_ib_all_reduce_perf_test_sims_exec_20251126130855.log 2>&1 - <OK>.
+
+RESULT: 
+		##########
+		## PASS ##
+		##########
+End at 2025-11-26 13:10:56
+

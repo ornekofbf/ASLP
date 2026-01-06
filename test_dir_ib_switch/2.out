@@ -1,0 +1,20 @@
+使用天龙：
+  - shca_1 numa1
+  - shca_2 numa4
+2025-08-01 20:28:05 --> board_information_collection --> 板卡信息收集 --> start
+fwinfo:
+  - MACAddress: 40:92:49:1d:85:ac
+  - chip_sn: Unknown
+  - fwVersion: 0.9.3.14
+  - chip_guid: 0xe508e8611a46118d
+  - chip_id: 0Z0027500043
+  - board_sn: 2500266800000002
+  - leftIBPTBoard_sn: 2500265100000010
+  - rightIBPTBoard_sn: 2500265100000005
+  - board_port_cpld: 1.4
+  - board_power_cpld: 1.8
+  - left_port_cpld: 0.2
+  - left_power_cpld: 1.0
+  - right_port_cpld: 0.2
+  - right_power_cpld: 1.0
+2025-08-01 20:28:06 --> board_information_collection --> 板卡信息收集 --> succeed

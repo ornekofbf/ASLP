@@ -1,0 +1,11 @@
+2025-08-01 21:17:20 --> get_sw_info --> 板卡信息收集 --> start
+fwinfo:
+  - MACAddress: 24:9d:2a:90:00:09
+  - PN: 25002718
+  - fwVersion: 0.9.3.14
+  - guid: 0xd02f09b249
+  - chip_id: 0Z0029100032
+  - SN: P020600130000004
+  - cpld1: V0.5
+  - cpld2: V0.5
+2025-08-01 21:17:20 --> get_sw_info --> 板卡信息收集 --> succeed

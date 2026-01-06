@@ -1,0 +1,17 @@
+2025-08-01 21:17:21 --> check_sol_link --> sol连通性检查 --> start
+Set in progress                 : set-complete
+Enabled                         : true
+Force Encryption                : true
+Force Authentication            : true
+Privilege Level                 : USER
+Character Accumulate Level (ms) : 5
+Character Send Threshold        : 1
+Retry Count                     : 7
+Retry Interval (ms)             : 500
+Volatile Bit Rate (kbps)        : 115.2
+Non-Volatile Bit Rate (kbps)    : 115.2
+Payload Channel                 : 1 (0x01)
+Payload Port                    : 623
+2025-08-01 21:17:21 --> check_sol_link --> sol连通性检查 --> succeed
+CaPerfqueryError, check ca perfquery, 172.16.100.75 shca_1: 期望->0，实际->PortRcvErrors:...................12, failed
+

@@ -1,0 +1,449 @@
+节点天龙个数:
+  - 172.16.100.77_shca_num -> 4
+  - 172.16.100.83_shca_num -> 4
+  - 172.16.100.88_shca_num -> 4
+  - 172.16.100.73_shca_num -> 4
+  - 172.16.100.89_shca_num -> 4
+  - 172.16.100.78_shca_num -> 4
+  - 172.16.100.90_shca_num -> 4
+  - 172.16.100.74_shca_num -> 4
+  - 172.16.100.80_shca_num -> 4
+  - 172.16.100.75_shca_num -> 4
+  - 172.16.100.76_shca_num -> 4
+  - 172.16.100.87_shca_num -> 4
+  - 172.16.100.81_shca_num -> 4
+  - 172.16.100.82_shca_num -> 4
+  - 172.16.100.85_shca_num -> 4
+  - 172.16.100.84_shca_num -> 4
+PCIE带宽、速率:
+  - 172.16.100.77_pcie -> Speed 32GT/s (ok), Width x16 (ok)
+  - 172.16.100.88_pcie -> Speed 32GT/s (ok), Width x16 (ok)
+  - 172.16.100.83_pcie -> Speed 32GT/s (ok), Width x16 (ok)
+  - 172.16.100.73_pcie -> Speed 32GT/s (ok), Width x16 (ok)
+  - 172.16.100.77_pcie -> Speed 32GT/s (ok), Width x16 (ok)
+  - 172.16.100.88_pcie -> Speed 32GT/s (ok), Width x16 (ok)
+  - 172.16.100.89_pcie -> Speed 32GT/s (ok), Width x16 (ok)
+  - 172.16.100.78_pcie -> Speed 32GT/s (ok), Width x16 (ok)
+  - 172.16.100.83_pcie -> Speed 32GT/s (ok), Width x16 (ok)
+  - 172.16.100.73_pcie -> Speed 32GT/s (ok), Width x16 (ok)
+  - 172.16.100.90_pcie -> Speed 32GT/s (ok), Width x16 (ok)
+  - 172.16.100.77_pcie -> Speed 32GT/s (ok), Width x16 (ok)
+  - 172.16.100.88_pcie -> Speed 32GT/s (ok), Width x16 (ok)
+  - 172.16.100.80_pcie -> Speed 32GT/s (ok), Width x16 (ok)
+  - 172.16.100.74_pcie -> Speed 32GT/s (ok), Width x16 (ok)
+  - 172.16.100.89_pcie -> Speed 32GT/s (ok), Width x16 (ok)
+  - 172.16.100.78_pcie -> Speed 32GT/s (ok), Width x16 (ok)
+  - 172.16.100.75_pcie -> Speed 32GT/s (ok), Width x16 (ok)
+  - 172.16.100.83_pcie -> Speed 32GT/s (ok), Width x16 (ok)
+  - 172.16.100.87_pcie -> Speed 32GT/s (ok), Width x16 (ok)
+  - 172.16.100.82_pcie -> Speed 32GT/s (ok), Width x16 (ok)
+  - 172.16.100.76_pcie -> Speed 32GT/s (ok), Width x16 (ok)
+  - 172.16.100.81_pcie -> Speed 32GT/s (ok), Width x16 (ok)
+  - 172.16.100.73_pcie -> Speed 32GT/s (ok), Width x16 (ok)
+  - 172.16.100.77_pcie -> Speed 32GT/s (ok), Width x16 (ok)
+  - 172.16.100.90_pcie -> Speed 32GT/s (ok), Width x16 (ok)
+  - 172.16.100.88_pcie -> Speed 32GT/s (ok), Width x16 (ok)
+  - 172.16.100.85_pcie -> Speed 32GT/s (ok), Width x16 (ok)
+  - 172.16.100.80_pcie -> Speed 32GT/s (ok), Width x16 (ok)
+  - 172.16.100.74_pcie -> Speed 32GT/s (ok), Width x16 (ok)
+  - 172.16.100.89_pcie -> Speed 32GT/s (ok), Width x16 (ok)
+  - 172.16.100.78_pcie -> Speed 32GT/s (ok), Width x16 (ok)
+  - 172.16.100.75_pcie -> Speed 32GT/s (ok), Width x16 (ok)
+  - 172.16.100.83_pcie -> Speed 32GT/s (ok), Width x16 (ok)
+  - 172.16.100.87_pcie -> Speed 32GT/s (ok), Width x16 (ok)
+  - 172.16.100.82_pcie -> Speed 32GT/s (ok), Width x16 (ok)
+  - 172.16.100.76_pcie -> Speed 32GT/s (ok), Width x16 (ok)
+  - 172.16.100.81_pcie -> Speed 32GT/s (ok), Width x16 (ok)
+  - 172.16.100.73_pcie -> Speed 32GT/s (ok), Width x16 (ok)
+  - 172.16.100.90_pcie -> Speed 32GT/s (ok), Width x16 (ok)
+  - 172.16.100.80_pcie -> Speed 32GT/s (ok), Width x16 (ok)
+  - 172.16.100.85_pcie -> Speed 32GT/s (ok), Width x16 (ok)
+  - 172.16.100.74_pcie -> Speed 32GT/s (ok), Width x16 (ok)
+  - 172.16.100.89_pcie -> Speed 32GT/s (ok), Width x16 (ok)
+  - 172.16.100.75_pcie -> Speed 32GT/s (ok), Width x16 (ok)
+  - 172.16.100.78_pcie -> Speed 32GT/s (ok), Width x16 (ok)
+  - 172.16.100.82_pcie -> Speed 32GT/s (ok), Width x16 (ok)
+  - 172.16.100.87_pcie -> Speed 32GT/s (ok), Width x16 (ok)
+  - 172.16.100.76_pcie -> Speed 32GT/s (ok), Width x16 (ok)
+  - 172.16.100.81_pcie -> Speed 32GT/s (ok), Width x16 (ok)
+  - 172.16.100.90_pcie -> Speed 32GT/s (ok), Width x16 (ok)
+  - 172.16.100.80_pcie -> Speed 32GT/s (ok), Width x16 (ok)
+  - 172.16.100.85_pcie -> Speed 32GT/s (ok), Width x16 (ok)
+  - 172.16.100.74_pcie -> Speed 32GT/s (ok), Width x16 (ok)
+  - 172.16.100.84_pcie -> Speed 32GT/s (ok), Width x16 (ok)
+  - 172.16.100.75_pcie -> Speed 32GT/s (ok), Width x16 (ok)
+  - 172.16.100.82_pcie -> Speed 32GT/s (ok), Width x16 (ok)
+  - 172.16.100.87_pcie -> Speed 32GT/s (ok), Width x16 (ok)
+  - 172.16.100.76_pcie -> Speed 32GT/s (ok), Width x16 (ok)
+  - 172.16.100.81_pcie -> Speed 32GT/s (ok), Width x16 (ok)
+  - 172.16.100.85_pcie -> Speed 32GT/s (ok), Width x16 (ok)
+  - 172.16.100.84_pcie -> Speed 32GT/s (ok), Width x16 (ok)
+  - 172.16.100.84_pcie -> Speed 32GT/s (ok), Width x16 (ok)
+  - 172.16.100.84_pcie -> Speed 32GT/s (ok), Width x16 (ok)
+PCIE天龙bus_ids:
+  - 172.16.100.73_pcie_busid -> 03:00.0 73:00.0 86:00.0 f6:00.0
+  - 172.16.100.89_pcie_busid -> 03:00.0 73:00.0 86:00.0 f6:00.0
+  - 172.16.100.78_pcie_busid -> 03:00.0 73:00.0 86:00.0 f6:00.0
+  - 172.16.100.90_pcie_busid -> 03:00.0 73:00.0 86:00.0 f6:00.0
+  - 172.16.100.80_pcie_busid -> 03:00.0 73:00.0 86:00.0 f6:00.0
+  - 172.16.100.74_pcie_busid -> 03:00.0 73:00.0 86:00.0 f6:00.0
+  - 172.16.100.75_pcie_busid -> 03:00.0 73:00.0 86:00.0 f6:00.0
+  - 172.16.100.87_pcie_busid -> 03:00.0 73:00.0 86:00.0 f6:00.0
+  - 172.16.100.81_pcie_busid -> 03:00.0 73:00.0 86:00.0 f6:00.0
+  - 172.16.100.76_pcie_busid -> 03:00.0 73:00.0 86:00.0 f6:00.0
+  - 172.16.100.85_pcie_busid -> 03:00.0 73:00.0 86:00.0 f6:00.0
+  - 172.16.100.82_pcie_busid -> 03:00.0 73:00.0 86:00.0 f6:00.0
+  - 172.16.100.77_pcie_busid -> 03:00.0 73:00.0 86:00.0 f6:00.0
+  - 172.16.100.83_pcie_busid -> 03:00.0 73:00.0 86:00.0 f6:00.0
+  - 172.16.100.88_pcie_busid -> 03:00.0 73:00.0 86:00.0 f6:00.0
+  - 172.16.100.84_pcie_busid -> 03:00.0 73:00.0 86:00.0 f6:00.0
+天龙type检查:
+  - 172.16.100.77_SHCA_type_num 2
+  - 172.16.100.88_SHCA_type_num 2
+  - 172.16.100.83_SHCA_type_num 2
+  - 172.16.100.73_SHCA_type_num 2
+  - 172.16.100.89_SHCA_type_num 2
+  - 172.16.100.78_SHCA_type_num 2
+  - 172.16.100.90_SHCA_type_num 2
+  - 172.16.100.74_SHCA_type_num 2
+  - 172.16.100.80_SHCA_type_num 2
+  - 172.16.100.75_SHCA_type_num 2
+  - 172.16.100.87_SHCA_type_num 2
+  - 172.16.100.81_SHCA_type_num 2
+  - 172.16.100.76_SHCA_type_num 2
+  - 172.16.100.82_SHCA_type_num 2
+  - 172.16.100.85_SHCA_type_num 2
+  - 172.16.100.84_SHCA_type_num 2
+天龙active检查:
+  - 172.16.100.88_ca_active_num -> 2
+  - 172.16.100.77_ca_active_num -> 2
+  - 172.16.100.83_ca_active_num -> 2
+  - 172.16.100.73_ca_active_num -> 2
+  - 172.16.100.89_ca_active_num -> 2
+  - 172.16.100.78_ca_active_num -> 2
+  - 172.16.100.90_ca_active_num -> 2
+  - 172.16.100.80_ca_active_num -> 2
+  - 172.16.100.74_ca_active_num -> 2
+  - 172.16.100.87_ca_active_num -> 2
+  - 172.16.100.75_ca_active_num -> 2
+  - 172.16.100.81_ca_active_num -> 2
+  - 172.16.100.76_ca_active_num -> 2
+  - 172.16.100.82_ca_active_num -> 2
+  - 172.16.100.85_ca_active_num -> 2
+  - 172.16.100.84_ca_active_num -> 2
+天龙rate检查:
+  - 172.16.100.77_ca_rate_400_num -> 2
+  - 172.16.100.88_ca_rate_400_num -> 2
+  - 172.16.100.83_ca_rate_400_num -> 2
+  - 172.16.100.73_ca_rate_400_num -> 2
+  - 172.16.100.89_ca_rate_400_num -> 2
+  - 172.16.100.78_ca_rate_400_num -> 2
+  - 172.16.100.90_ca_rate_400_num -> 2
+  - 172.16.100.80_ca_rate_400_num -> 2
+  - 172.16.100.74_ca_rate_400_num -> 2
+  - 172.16.100.75_ca_rate_400_num -> 2
+  - 172.16.100.87_ca_rate_400_num -> 2
+  - 172.16.100.76_ca_rate_400_num -> 2
+  - 172.16.100.81_ca_rate_400_num -> 2
+  - 172.16.100.82_ca_rate_400_num -> 2
+  - 172.16.100.85_ca_rate_400_num -> 2
+  - 172.16.100.84_ca_rate_400_num -> 2
+天龙固件检查:
+  - 172.16.100.77_ca_fw_1.500.8_B132_num -> 2
+  - 172.16.100.88_ca_fw_1.500.8_B132_num -> 2
+  - 172.16.100.73_ca_fw_1.500.8_B132_num -> 2
+  - 172.16.100.83_ca_fw_1.500.8_B132_num -> 2
+  - 172.16.100.89_ca_fw_1.500.8_B132_num -> 2
+  - 172.16.100.78_ca_fw_1.500.8_B132_num -> 2
+  - 172.16.100.90_ca_fw_1.500.8_B132_num -> 2
+  - 172.16.100.80_ca_fw_1.500.8_B132_num -> 2
+  - 172.16.100.74_ca_fw_1.500.8_B132_num -> 2
+  - 172.16.100.75_ca_fw_1.500.8_B132_num -> 2
+  - 172.16.100.81_ca_fw_1.500.8_B132_num -> 2
+  - 172.16.100.87_ca_fw_1.500.8_B132_num -> 2
+  - 172.16.100.76_ca_fw_1.500.8_B132_num -> 2
+  - 172.16.100.82_ca_fw_1.500.8_B132_num -> 2
+  - 172.16.100.85_ca_fw_1.500.8_B132_num -> 2
+  - 172.16.100.84_ca_fw_1.500.8_B132_num -> 2
+天龙驱动检查:
+  - 172.16.100.88_1.500.8_B132_rpm_num 1
+  - 172.16.100.83_1.500.8_B132_rpm_num 1
+  - 172.16.100.77_1.500.8_B132_rpm_num 1
+  - 172.16.100.73_1.500.8_B132_rpm_num 1
+  - 172.16.100.89_1.500.8_B132_rpm_num 1
+  - 172.16.100.78_1.500.8_B132_rpm_num 1
+  - 172.16.100.74_1.500.8_B132_rpm_num 1
+  - 172.16.100.90_1.500.8_B132_rpm_num 1
+  - 172.16.100.80_1.500.8_B132_rpm_num 1
+  - 172.16.100.87_1.500.8_B132_rpm_num 1
+  - 172.16.100.75_1.500.8_B132_rpm_num 1
+  - 172.16.100.81_1.500.8_B132_rpm_num 1
+  - 172.16.100.76_1.500.8_B132_rpm_num 1
+  - 172.16.100.85_1.500.8_B132_rpm_num 1
+  - 172.16.100.82_1.500.8_B132_rpm_num 1
+  - 172.16.100.84_1.500.8_B132_rpm_num 1
+天龙shca_1温度检查:
+  - 172.16.100.77_shca_1_temp -> 46°C
+  - 172.16.100.88_shca_1_temp -> 46°C
+  - 172.16.100.83_shca_1_temp -> 45°C
+  - 172.16.100.73_shca_1_temp -> 46°C
+  - 172.16.100.89_shca_1_temp -> 46°C
+  - 172.16.100.78_shca_1_temp -> 47°C
+  - 172.16.100.74_shca_1_temp -> 46°C
+  - 172.16.100.90_shca_1_temp -> 46°C
+  - 172.16.100.80_shca_1_temp -> 46°C
+  - 172.16.100.75_shca_1_temp -> 45°C
+  - 172.16.100.87_shca_1_temp -> 47°C
+  - 172.16.100.76_shca_1_temp -> 46°C
+  - 172.16.100.81_shca_1_temp -> 46°C
+  - 172.16.100.82_shca_1_temp -> 46°C
+  - 172.16.100.85_shca_1_temp -> 47°C
+  - 172.16.100.84_shca_1_temp -> 47°C
+天龙shca_2温度检查:
+  - 172.16.100.88_shca_2_temp -> 46°C
+  - 172.16.100.83_shca_2_temp -> 46°C
+  - 172.16.100.77_shca_2_temp -> 47°C
+  - 172.16.100.73_shca_2_temp -> 47°C
+  - 172.16.100.89_shca_2_temp -> 48°C
+  - 172.16.100.78_shca_2_temp -> 44°C
+  - 172.16.100.90_shca_2_temp -> 46°C
+  - 172.16.100.74_shca_2_temp -> 48°C
+  - 172.16.100.80_shca_2_temp -> 47°C
+  - 172.16.100.87_shca_2_temp -> 46°C
+  - 172.16.100.75_shca_2_temp -> 47°C
+  - 172.16.100.81_shca_2_temp -> 46°C
+  - 172.16.100.82_shca_2_temp -> 49°C
+  - 172.16.100.85_shca_2_temp -> 47°C
+  - 172.16.100.76_shca_2_temp -> 48°C
+  - 172.16.100.84_shca_2_temp -> 46°C
+天龙shca_1原始误码率检查:
+  - 172.16.100.88_shca_1_raw_ber 4.19E-10
+  - 172.16.100.77_shca_1_raw_ber 1.87E-08
+  - 172.16.100.73_shca_1_raw_ber 1.48E-08
+  - 172.16.100.83_shca_1_raw_ber 7.79E-09
+  - 172.16.100.89_shca_1_raw_ber 8.72E-10
+  - 172.16.100.78_shca_1_raw_ber 2.95E-08
+  - 172.16.100.74_shca_1_raw_ber 5.15E-10
+  - 172.16.100.90_shca_1_raw_ber 3.82E-10
+  - 172.16.100.80_shca_1_raw_ber 1.68E-09
+  - 172.16.100.75_shca_1_raw_ber 1.93E-08
+  - 172.16.100.87_shca_1_raw_ber 1.85E-07
+  - 172.16.100.81_shca_1_raw_ber 2.66E-07
+  - 172.16.100.76_shca_1_raw_ber 2.21E-07
+  - 172.16.100.82_shca_1_raw_ber 8.96E-08
+  - 172.16.100.85_shca_1_raw_ber 8.25E-08
+  - 172.16.100.84_shca_1_raw_ber 1.68E-10
+天龙shca_2原始误码率检查:
+  - 172.16.100.88_shca_2_raw_ber 2.43E-08
+  - 172.16.100.77_shca_2_raw_ber 7.49E-09
+  - 172.16.100.83_shca_2_raw_ber 1.72E-07
+  - 172.16.100.73_shca_2_raw_ber 1.97E-09
+  - 172.16.100.89_shca_2_raw_ber 5.28E-08
+  - 172.16.100.78_shca_2_raw_ber 5.55E-08
+  - 172.16.100.90_shca_2_raw_ber 9.12E-08
+  - 172.16.100.74_shca_2_raw_ber 8.55E-10
+  - 172.16.100.80_shca_2_raw_ber 7.34E-08
+  - 172.16.100.87_shca_2_raw_ber 4.60E-07
+  - 172.16.100.75_shca_2_raw_ber 5.91E-07
+  - 172.16.100.82_shca_2_raw_ber 2.72E-09
+  - 172.16.100.76_shca_2_raw_ber 5.35E-09
+  - 172.16.100.81_shca_2_raw_ber 5.69E-08
+  - 172.16.100.85_shca_2_raw_ber 1.67E-08
+  - 172.16.100.84_shca_2_raw_ber 1.86E-09
+天龙shca_1有效误码率检查:
+  - 172.16.100.77_shca_1_eff_ber 15E-255
+  - 172.16.100.88_shca_1_eff_ber 15E-255
+  - 172.16.100.83_shca_1_eff_ber 15E-255
+  - 172.16.100.73_shca_1_eff_ber 15E-255
+  - 172.16.100.89_shca_1_eff_ber 15E-255
+  - 172.16.100.78_shca_1_eff_ber 15E-255
+  - 172.16.100.90_shca_1_eff_ber 15E-255
+  - 172.16.100.74_shca_1_eff_ber 15E-255
+  - 172.16.100.80_shca_1_eff_ber 15E-255
+  - 172.16.100.75_shca_1_eff_ber 15E-255
+  - 172.16.100.87_shca_1_eff_ber 15E-255
+  - 172.16.100.81_shca_1_eff_ber 15E-255
+  - 172.16.100.82_shca_1_eff_ber 15E-255
+  - 172.16.100.76_shca_1_eff_ber 15E-255
+  - 172.16.100.85_shca_1_eff_ber 15E-255
+  - 172.16.100.84_shca_1_eff_ber 15E-255
+天龙shca_2有效误码率检查:
+  - 172.16.100.77_shca_2_eff_ber 15E-255
+  - 172.16.100.88_shca_2_eff_ber 15E-255
+  - 172.16.100.83_shca_2_eff_ber 15E-255
+  - 172.16.100.73_shca_2_eff_ber 15E-255
+  - 172.16.100.89_shca_2_eff_ber 15E-255
+  - 172.16.100.78_shca_2_eff_ber 15E-255
+  - 172.16.100.90_shca_2_eff_ber 15E-255
+  - 172.16.100.80_shca_2_eff_ber 15E-255
+  - 172.16.100.74_shca_2_eff_ber 15E-255
+  - 172.16.100.75_shca_2_eff_ber 15E-255
+  - 172.16.100.87_shca_2_eff_ber 15E-255
+  - 172.16.100.81_shca_2_eff_ber 15E-255
+  - 172.16.100.82_shca_2_eff_ber 15E-255
+  - 172.16.100.76_shca_2_eff_ber 15E-255
+  - 172.16.100.85_shca_2_eff_ber 15E-255
+  - 172.16.100.84_shca_2_eff_ber 15E-255
+天龙shca_1计数器检查:
+  - 172.16.100.88_shca_1_LinkDownedCounter -> 0
+  - 172.16.100.88_shca_1_PortRcvErrors -> 0
+  - 172.16.100.88_shca_1_PortXmitDiscards -> 0
+  - 172.16.100.88_shca_1_VL15Dropped -> 0
+  - 172.16.100.88_shca_1_QP1Dropped -> 0
+  - 172.16.100.77_shca_1_LinkDownedCounter -> 0
+  - 172.16.100.77_shca_1_PortRcvErrors -> 0
+  - 172.16.100.77_shca_1_PortXmitDiscards -> 0
+  - 172.16.100.77_shca_1_VL15Dropped -> 0
+  - 172.16.100.77_shca_1_QP1Dropped -> 0
+  - 172.16.100.83_shca_1_LinkDownedCounter -> 0
+  - 172.16.100.83_shca_1_PortRcvErrors -> 0
+  - 172.16.100.83_shca_1_PortXmitDiscards -> 0
+  - 172.16.100.83_shca_1_VL15Dropped -> 0
+  - 172.16.100.83_shca_1_QP1Dropped -> 0
+  - 172.16.100.73_shca_1_LinkDownedCounter -> 0
+  - 172.16.100.73_shca_1_PortRcvErrors -> 0
+  - 172.16.100.73_shca_1_PortXmitDiscards -> 0
+  - 172.16.100.73_shca_1_VL15Dropped -> 0
+  - 172.16.100.73_shca_1_QP1Dropped -> 0
+  - 172.16.100.89_shca_1_LinkDownedCounter -> 0
+  - 172.16.100.89_shca_1_PortRcvErrors -> 0
+  - 172.16.100.89_shca_1_PortXmitDiscards -> 0
+  - 172.16.100.89_shca_1_VL15Dropped -> 0
+  - 172.16.100.89_shca_1_QP1Dropped -> 0
+  - 172.16.100.78_shca_1_LinkDownedCounter -> 0
+  - 172.16.100.78_shca_1_PortRcvErrors -> 0
+  - 172.16.100.78_shca_1_PortXmitDiscards -> 0
+  - 172.16.100.78_shca_1_VL15Dropped -> 0
+  - 172.16.100.78_shca_1_QP1Dropped -> 0
+  - 172.16.100.90_shca_1_LinkDownedCounter -> 0
+  - 172.16.100.90_shca_1_PortRcvErrors -> 0
+  - 172.16.100.90_shca_1_PortXmitDiscards -> 0
+  - 172.16.100.90_shca_1_VL15Dropped -> 0
+  - 172.16.100.90_shca_1_QP1Dropped -> 0
+  - 172.16.100.80_shca_1_LinkDownedCounter -> 0
+  - 172.16.100.80_shca_1_PortRcvErrors -> 0
+  - 172.16.100.80_shca_1_PortXmitDiscards -> 0
+  - 172.16.100.80_shca_1_VL15Dropped -> 0
+  - 172.16.100.80_shca_1_QP1Dropped -> 0
+  - 172.16.100.74_shca_1_LinkDownedCounter -> 0
+  - 172.16.100.74_shca_1_PortRcvErrors -> 0
+  - 172.16.100.74_shca_1_PortXmitDiscards -> 0
+  - 172.16.100.74_shca_1_VL15Dropped -> 0
+  - 172.16.100.74_shca_1_QP1Dropped -> 0
+  - 172.16.100.87_shca_1_LinkDownedCounter -> 0
+  - 172.16.100.87_shca_1_PortRcvErrors -> 0
+  - 172.16.100.87_shca_1_PortXmitDiscards -> 0
+  - 172.16.100.87_shca_1_VL15Dropped -> 0
+  - 172.16.100.87_shca_1_QP1Dropped -> 0
+  SwRawBerError, check sw raw_ber, P[17] raw_ber: 期望->小于0.01，实际->NAN, failed
+  - 172.16.100.75_shca_1_LinkDownedCounter -> 0
+  - 172.16.100.75_shca_1_PortRcvErrors -> 0
+  - 172.16.100.75_shca_1_PortXmitDiscards -> 0
+  - 172.16.100.75_shca_1_VL15Dropped -> 0
+  - 172.16.100.75_shca_1_QP1Dropped -> 0
+  - 172.16.100.76_shca_1_LinkDownedCounter -> 0
+  - 172.16.100.76_shca_1_PortRcvErrors -> 0
+  - 172.16.100.76_shca_1_PortXmitDiscards -> 0
+  - 172.16.100.76_shca_1_VL15Dropped -> 0
+  - 172.16.100.76_shca_1_QP1Dropped -> 0
+  - 172.16.100.81_shca_1_LinkDownedCounter -> 0
+  - 172.16.100.81_shca_1_PortRcvErrors -> 0
+  - 172.16.100.81_shca_1_PortXmitDiscards -> 0
+  - 172.16.100.81_shca_1_VL15Dropped -> 0
+  - 172.16.100.81_shca_1_QP1Dropped -> 0
+  - 172.16.100.82_shca_1_LinkDownedCounter -> 0
+  - 172.16.100.82_shca_1_PortRcvErrors -> 0
+  - 172.16.100.82_shca_1_PortXmitDiscards -> 0
+  - 172.16.100.82_shca_1_VL15Dropped -> 0
+  - 172.16.100.82_shca_1_QP1Dropped -> 0
+  - 172.16.100.85_shca_1_LinkDownedCounter -> 0
+  - 172.16.100.85_shca_1_PortRcvErrors -> 0
+  - 172.16.100.85_shca_1_PortXmitDiscards -> 0
+  - 172.16.100.85_shca_1_VL15Dropped -> 0
+  - 172.16.100.85_shca_1_QP1Dropped -> 0
+  - 172.16.100.84_shca_1_LinkDownedCounter -> 0
+  - 172.16.100.84_shca_1_PortRcvErrors -> 0
+  - 172.16.100.84_shca_1_PortXmitDiscards -> 0
+  - 172.16.100.84_shca_1_VL15Dropped -> 0
+  - 172.16.100.84_shca_1_QP1Dropped -> 0
+天龙shca_2计数器检查:
+  - 172.16.100.73_shca_2_LinkDownedCounter -> 0
+  - 172.16.100.73_shca_2_PortRcvErrors -> 0
+  - 172.16.100.73_shca_2_PortXmitDiscards -> 0
+  - 172.16.100.73_shca_2_VL15Dropped -> 0
+  - 172.16.100.73_shca_2_QP1Dropped -> 0
+  - 172.16.100.89_shca_2_LinkDownedCounter -> 0
+  - 172.16.100.89_shca_2_PortRcvErrors -> 0
+  - 172.16.100.89_shca_2_PortXmitDiscards -> 0
+  - 172.16.100.89_shca_2_VL15Dropped -> 0
+  - 172.16.100.89_shca_2_QP1Dropped -> 0
+  - 172.16.100.78_shca_2_LinkDownedCounter -> 0
+  - 172.16.100.78_shca_2_PortRcvErrors -> 0
+  - 172.16.100.78_shca_2_PortXmitDiscards -> 0
+  - 172.16.100.78_shca_2_VL15Dropped -> 0
+  - 172.16.100.78_shca_2_QP1Dropped -> 0
+  - 172.16.100.90_shca_2_LinkDownedCounter -> 0
+  - 172.16.100.90_shca_2_PortRcvErrors -> 0
+  - 172.16.100.90_shca_2_PortXmitDiscards -> 0
+  - 172.16.100.90_shca_2_VL15Dropped -> 0
+  - 172.16.100.90_shca_2_QP1Dropped -> 0
+  - 172.16.100.80_shca_2_LinkDownedCounter -> 0
+  - 172.16.100.80_shca_2_PortRcvErrors -> 0
+  - 172.16.100.80_shca_2_PortXmitDiscards -> 0
+  - 172.16.100.80_shca_2_VL15Dropped -> 0
+  - 172.16.100.80_shca_2_QP1Dropped -> 0
+  - 172.16.100.74_shca_2_LinkDownedCounter -> 0
+  - 172.16.100.74_shca_2_PortRcvErrors -> 0
+  - 172.16.100.74_shca_2_PortXmitDiscards -> 0
+  - 172.16.100.74_shca_2_VL15Dropped -> 0
+  - 172.16.100.74_shca_2_QP1Dropped -> 0
+  - 172.16.100.75_shca_2_LinkDownedCounter -> 0
+  - 172.16.100.75_shca_2_PortRcvErrors -> 0
+  - 172.16.100.75_shca_2_PortXmitDiscards -> 0
+  - 172.16.100.75_shca_2_VL15Dropped -> 0
+  - 172.16.100.75_shca_2_QP1Dropped -> 0
+  - 172.16.100.85_shca_2_LinkDownedCounter -> 0
+  - 172.16.100.85_shca_2_PortRcvErrors -> 0
+  - 172.16.100.85_shca_2_PortXmitDiscards -> 0
+  - 172.16.100.85_shca_2_VL15Dropped -> 0
+  - 172.16.100.85_shca_2_QP1Dropped -> 0
+  - 172.16.100.87_shca_2_LinkDownedCounter -> 0
+  - 172.16.100.87_shca_2_PortRcvErrors -> 0
+  - 172.16.100.87_shca_2_PortXmitDiscards -> 0
+  - 172.16.100.87_shca_2_VL15Dropped -> 0
+  - 172.16.100.87_shca_2_QP1Dropped -> 0
+  - 172.16.100.81_shca_2_LinkDownedCounter -> 0
+  - 172.16.100.81_shca_2_PortRcvErrors -> 0
+  - 172.16.100.81_shca_2_PortXmitDiscards -> 0
+  - 172.16.100.81_shca_2_VL15Dropped -> 0
+  - 172.16.100.81_shca_2_QP1Dropped -> 0
+  - 172.16.100.76_shca_2_LinkDownedCounter -> 0
+  - 172.16.100.76_shca_2_PortRcvErrors -> 0
+  - 172.16.100.76_shca_2_PortXmitDiscards -> 0
+  - 172.16.100.76_shca_2_VL15Dropped -> 0
+  - 172.16.100.76_shca_2_QP1Dropped -> 0
+  - 172.16.100.82_shca_2_LinkDownedCounter -> 0
+  - 172.16.100.82_shca_2_PortRcvErrors -> 0
+  - 172.16.100.82_shca_2_PortXmitDiscards -> 0
+  - 172.16.100.82_shca_2_VL15Dropped -> 0
+  - 172.16.100.82_shca_2_QP1Dropped -> 0
+  - 172.16.100.77_shca_2_LinkDownedCounter -> 0
+  - 172.16.100.77_shca_2_PortRcvErrors -> 0
+  - 172.16.100.77_shca_2_PortXmitDiscards -> 0
+  - 172.16.100.77_shca_2_VL15Dropped -> 0
+  - 172.16.100.77_shca_2_QP1Dropped -> 0
+  - 172.16.100.88_shca_2_LinkDownedCounter -> 0
+  - 172.16.100.88_shca_2_PortRcvErrors -> 0
+  - 172.16.100.88_shca_2_PortXmitDiscards -> 0
+  - 172.16.100.88_shca_2_VL15Dropped -> 0
+  - 172.16.100.88_shca_2_QP1Dropped -> 0
+  - 172.16.100.83_shca_2_LinkDownedCounter -> 0
+  - 172.16.100.83_shca_2_PortRcvErrors -> 0
+  - 172.16.100.83_shca_2_PortXmitDiscards -> 0
+  - 172.16.100.83_shca_2_VL15Dropped -> 0
+  - 172.16.100.83_shca_2_QP1Dropped -> 0
+  - 172.16.100.84_shca_2_LinkDownedCounter -> 0
+  - 172.16.100.84_shca_2_PortRcvErrors -> 0
+  - 172.16.100.84_shca_2_PortXmitDiscards -> 0
+  - 172.16.100.84_shca_2_VL15Dropped -> 0
+  - 172.16.100.84_shca_2_QP1Dropped -> 0

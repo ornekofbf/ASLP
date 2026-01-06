@@ -1,0 +1,49 @@
+使用天龙：
+  - shca_1 numa1
+  - shca_2 numa4
+前置准备 check
+2025-08-01 20:27:50 --> check_env --> 依赖环境检查 --> start
+2025-08-01 20:27:53 --> check_env --> 依赖环境检查 --> succeed
+2025-08-01 20:27:53 --> check_cmm_link --> cmm连通性检查 --> start
+Set in progress                 : set-complete
+Enabled                         : true
+Force Encryption                : true
+Force Authentication            : true
+Privilege Level                 : USER
+Character Accumulate Level (ms) : 5
+Character Send Threshold        : 1
+Retry Count                     : 7
+Retry Interval (ms)             : 500
+Volatile Bit Rate (kbps)        : 115.2
+Non-Volatile Bit Rate (kbps)    : 115.2
+Payload Channel                 : 1 (0x01)
+Payload Port                    : 623
+2025-08-01 20:27:53 --> check_cmm_link --> cmm连通性检查 --> succeed
+2025-08-01 20:27:53 --> kill_opensm --> kill opensm --> start
+kill: not enough arguments
+2025-08-01 20:27:55 --> kill_opensm --> kill opensm --> succeed
+2025-08-01 20:27:55 --> generated_opensm_cfg --> 配置opensm --> start
+2025-08-01 20:27:55 --> generated_opensm_cfg --> 配置opensm --> succeed
+2025-08-01 20:27:55 --> start_opensm --> 启动opensm --> start
+-------------------------------------------------
+OpenSM 1.500.8_B134
+Config file is `/etc/opensm/opensm.conf`:
+ Reading Cached Option File: /etc/opensm/opensm.conf
+ Loading Cached Option:guid = 0xe508e8611a461524
+ Loading Cached Option:max_op_vls = 2
+ Loading Cached Option:sm_priority = 15
+ Loading Cached Option:max_wire_smps = 32
+ Loading Cached Option:max_wire_smps2 = 32
+ Loading Cached Option:transaction_timeout = 5000
+ Loading Cached Option:long_transaction_timeout = 5000
+ Loading Cached Option:log_flags = 67
+ Loading Cached Option:force_log_flush = TRUE
+ Loading Cached Option:qos = TRUE
+ Loading Cached Option:qos_sl2vl = 1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+ Warning: Cached Option qos_sl2vl: < 16 VLs listed
+Command Line Arguments:
+ Daemon mode
+ Log File: /var/log/opensm_0xe508e8611a461524.log
+-------------------------------------------------
+ Warning: Cached Option qos_sl2vl: < 16 VLs listed
+2025-08-01 20:28:05 --> start_opensm --> 启动opensm --> succeed

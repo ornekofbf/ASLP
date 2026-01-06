@@ -1,0 +1,331 @@
+2025-11-26 12:58:46,369 test_sheshou_508.py[line:2115] INFO =========> stage: 1 <=========
+SN: 6102216807828647
+BMC ip: 172.17.118.214
+host ip: 172.16.118.71,172.16.118.72,172.16.118.73,172.16.118.74,172.16.118.75,172.16.118.76,172.16.118.77,172.16.118.78,172.16.118.79,172.16.118.80,172.16.118.81,172.16.118.82,172.16.118.83,172.16.118.84,172.16.118.85,172.16.118.86,172.16.118.87,172.16.118.88,172.16.118.89,172.16.118.90
+2025-11-26 12:58:46,370 test_sheshou_508.py[line:243] INFO 使用天龙：
+  - shca_0 numa1
+  - shca_1 numa4
+2025-11-26 12:58:46,370 test_sheshou_508.py[line:243] INFO 前置准备 check
+2025-11-26 12:58:46,370 test_sheshou_508.py[line:243] INFO 2025-11-26 12:58:46 --> shca_pcs_init --> None --> start
+2025-11-26 12:59:19,368 test_sheshou_508.py[line:243] INFO 2025-11-26 12:59:19 --> shca_pcs_init --> None --> succeed
+2025-11-26 12:59:19,368 test_sheshou_508.py[line:243] INFO 2025-11-26 12:59:19 --> check_env --> 依赖环境检查 --> start
+2025-11-26 12:59:22,065 test_sheshou_508.py[line:243] INFO 2025-11-26 12:59:22 --> check_env --> 依赖环境检查 --> succeed
+2025-11-26 12:59:22,065 test_sheshou_508.py[line:243] INFO 2025-11-26 12:59:22 --> check_cmm_link --> cmm连通性检查 --> start
+2025-11-26 12:59:22,172 test_sheshou_508.py[line:243] INFO Set in progress                 : set-complete
+Enabled                         : true
+Force Encryption                : true
+Force Authentication            : true
+Privilege Level                 : USER
+Character Accumulate Level (ms) : 5
+Character Send Threshold        : 1
+Retry Count                     : 7
+Retry Interval (ms)             : 500
+Volatile Bit Rate (kbps)        : 115.2
+Non-Volatile Bit Rate (kbps)    : 115.2
+Payload Channel                 : 1 (0x01)
+Payload Port                    : 623
+2025-11-26 12:59:22,172 test_sheshou_508.py[line:243] INFO 2025-11-26 12:59:22 --> check_cmm_link --> cmm连通性检查 --> succeed
+2025-11-26 12:59:22,172 test_sheshou_508.py[line:243] INFO 2025-11-26 12:59:22 --> kill_opensm --> kill opensm --> start
+2025-11-26 12:59:22,235 test_sheshou_508.py[line:243] INFO 2025-11-26 12:59:22 --> kill_opensm --> kill opensm --> succeed
+2025-11-26 12:59:22,235 test_sheshou_508.py[line:243] INFO 2025-11-26 12:59:22 --> generated_opensm_cfg --> 配置opensm --> start
+2025-11-26 12:59:22,263 test_sheshou_508.py[line:243] INFO 2025-11-26 12:59:22 --> generated_opensm_cfg --> 配置opensm --> succeed
+2025-11-26 12:59:22,263 test_sheshou_508.py[line:243] INFO 2025-11-26 12:59:22 --> start_opensm --> 启动opensm --> start
+2025-11-26 12:59:43,551 test_sheshou_508.py[line:243] INFO 2025-11-26 12:59:43 --> start_opensm --> 启动opensm --> succeed
+2025-11-26 12:59:43,551 test_sheshou_508.py[line:243] INFO 前置检查 OK
+2025-11-26 12:59:43,551 test_sheshou_508.py[line:243] INFO 正常退出, code: 0
+2025-11-26 13:00:25,031 test_sheshou_508.py[line:2115] INFO =========> stage: 2 <=========
+SN: 6102216807828647
+BMC ip: 172.17.118.214
+host ip: 172.16.118.71,172.16.118.72,172.16.118.73,172.16.118.74,172.16.118.75,172.16.118.76,172.16.118.77,172.16.118.78,172.16.118.79,172.16.118.80,172.16.118.81,172.16.118.82,172.16.118.83,172.16.118.84,172.16.118.85,172.16.118.86,172.16.118.87,172.16.118.88,172.16.118.89,172.16.118.90
+2025-11-26 13:00:25,031 test_sheshou_508.py[line:243] INFO 使用天龙：
+  - shca_0 numa1
+  - shca_1 numa4
+2025-11-26 13:00:25,031 test_sheshou_508.py[line:243] INFO 2025-11-26 13:00:25 --> board_information_collection --> 板卡信息收集 --> start
+2025-11-26 13:00:25,408 test_sheshou_508.py[line:243] INFO fwinfo:
+  - MACAddress: 40:92:49:1d:9e:4b
+  - fwVersion: 2.0.0.25
+  - chip_guid: 0xe508e8611a4b3184
+  - chip_id: 000085700026
+  - board_sn: 2400449430000169
+  - leftIBPTBoard_sn: 2400458730000547
+  - rightIBPTBoard_sn: 2400458730000465
+  - board_port_cpld: 1.5
+  - board_power_cpld: 2.0
+  - left_port_cpld: 0.2
+  - left_power_cpld: 1.5
+  - right_port_cpld: 0.2
+  - right_power_cpld: 1.5
+2025-11-26 13:00:25,408 test_sheshou_508.py[line:243] INFO 2025-11-26 13:00:25 --> board_information_collection --> 板卡信息收集 --> succeed
+2025-11-26 13:00:25,408 test_sheshou_508.py[line:243] INFO 板卡信息收集 OK
+2025-11-26 13:01:06,809 test_sheshou_508.py[line:2115] INFO =========> stage: 3 <=========
+SN: 6102216807828647
+BMC ip: 172.17.118.214
+host ip: 172.16.118.71,172.16.118.72,172.16.118.73,172.16.118.74,172.16.118.75,172.16.118.76,172.16.118.77,172.16.118.78,172.16.118.79,172.16.118.80,172.16.118.81,172.16.118.82,172.16.118.83,172.16.118.84,172.16.118.85,172.16.118.86,172.16.118.87,172.16.118.88,172.16.118.89,172.16.118.90
+2025-11-26 13:01:06,809 test_sheshou_508.py[line:243] INFO 使用天龙：
+  - shca_0 numa1
+  - shca_1 numa4
+2025-11-26 13:01:06,809 test_sheshou_508.py[line:783] INFO 直通模块信息收集 check
+2025-11-26 13:01:06,809 test_sheshou_508.py[line:243] INFO 2025-11-26 13:01:06 --> get_chip_id --> 读取天龙chip id --> start
+2025-11-26 13:01:07,946 test_sheshou_508.py[line:243] INFO 天龙chipid:
+2025-11-26 13:01:07,946 test_sheshou_508.py[line:243] INFO   - 172.16.118.77_shca_0_chipid -> 000074000413
+2025-11-26 13:01:07,946 test_sheshou_508.py[line:243] INFO   - 172.16.118.81_shca_0_chipid -> 000070800430
+2025-11-26 13:01:07,946 test_sheshou_508.py[line:243] INFO   - 172.16.118.82_shca_0_chipid -> 000070800434
+2025-11-26 13:01:07,946 test_sheshou_508.py[line:243] INFO   - 172.16.118.90_shca_0_chipid -> 000070800410
+2025-11-26 13:01:07,946 test_sheshou_508.py[line:243] INFO   - 172.16.118.73_shca_0_chipid -> 000074000918
+2025-11-26 13:01:07,946 test_sheshou_508.py[line:243] INFO   - 172.16.118.72_shca_0_chipid -> 000074001033
+2025-11-26 13:01:07,946 test_sheshou_508.py[line:243] INFO   - 172.16.118.83_shca_0_chipid -> 000070800408
+2025-11-26 13:01:07,946 test_sheshou_508.py[line:243] INFO   - 172.16.118.87_shca_0_chipid -> 000070800435
+2025-11-26 13:01:07,946 test_sheshou_508.py[line:243] INFO   - 172.16.118.86_shca_0_chipid -> 000070800406
+2025-11-26 13:01:07,946 test_sheshou_508.py[line:243] INFO   - 172.16.118.74_shca_0_chipid -> 000074000689
+2025-11-26 13:01:07,946 test_sheshou_508.py[line:243] INFO   - 172.16.118.78_shca_0_chipid -> 000074000107
+2025-11-26 13:01:07,946 test_sheshou_508.py[line:243] INFO   - 172.16.118.84_shca_0_chipid -> 000070800033
+2025-11-26 13:01:07,946 test_sheshou_508.py[line:243] INFO   - 172.16.118.88_shca_0_chipid -> 000070800437
+2025-11-26 13:01:07,946 test_sheshou_508.py[line:243] INFO   - 172.16.118.85_shca_0_chipid -> 000070800402
+2025-11-26 13:01:07,946 test_sheshou_508.py[line:243] INFO   - 172.16.118.75_shca_0_chipid -> 000074000367
+2025-11-26 13:01:07,946 test_sheshou_508.py[line:243] INFO   - 172.16.118.79_shca_0_chipid -> 000074000865
+2025-11-26 13:01:07,946 test_sheshou_508.py[line:243] INFO   - 172.16.118.89_shca_0_chipid -> 000070800421
+2025-11-26 13:01:07,946 test_sheshou_508.py[line:243] INFO   - 172.16.118.80_shca_0_chipid -> 000074001009
+2025-11-26 13:01:07,946 test_sheshou_508.py[line:243] INFO   - 172.16.118.76_shca_0_chipid -> 000074000275
+2025-11-26 13:01:07,946 test_sheshou_508.py[line:243] INFO   - 172.16.118.71_shca_0_chipid -> 000074000579
+2025-11-26 13:01:07,946 test_sheshou_508.py[line:243] INFO   - 172.16.118.77_shca_1_chipid -> 000074000249
+2025-11-26 13:01:07,947 test_sheshou_508.py[line:243] INFO   - 172.16.118.81_shca_1_chipid -> 000070800128
+2025-11-26 13:01:07,947 test_sheshou_508.py[line:243] INFO   - 172.16.118.90_shca_1_chipid -> 000070800427
+2025-11-26 13:01:07,947 test_sheshou_508.py[line:243] INFO   - 172.16.118.82_shca_1_chipid -> 000070800010
+2025-11-26 13:01:07,947 test_sheshou_508.py[line:243] INFO   - 172.16.118.87_shca_1_chipid -> 000070800411
+2025-11-26 13:01:07,947 test_sheshou_508.py[line:243] INFO   - 172.16.118.72_shca_1_chipid -> 000074000818
+2025-11-26 13:01:07,947 test_sheshou_508.py[line:243] INFO   - 172.16.118.73_shca_1_chipid -> 000074000293
+2025-11-26 13:01:07,947 test_sheshou_508.py[line:243] INFO   - 172.16.118.78_shca_1_chipid -> 000074001137
+2025-11-26 13:01:07,947 test_sheshou_508.py[line:243] INFO   - 172.16.118.86_shca_1_chipid -> 000070800472
+2025-11-26 13:01:07,947 test_sheshou_508.py[line:243] INFO   - 172.16.118.83_shca_1_chipid -> 000070800405
+2025-11-26 13:01:07,947 test_sheshou_508.py[line:243] INFO   - 172.16.118.74_shca_1_chipid -> 000074000495
+2025-11-26 13:01:07,947 test_sheshou_508.py[line:243] INFO   - 172.16.118.88_shca_1_chipid -> 000070800426
+2025-11-26 13:01:07,947 test_sheshou_508.py[line:243] INFO   - 172.16.118.84_shca_1_chipid -> 000070800409
+2025-11-26 13:01:07,947 test_sheshou_508.py[line:243] INFO   - 172.16.118.79_shca_1_chipid -> 000074000571
+2025-11-26 13:01:07,947 test_sheshou_508.py[line:243] INFO   - 172.16.118.75_shca_1_chipid -> 000074000824
+2025-11-26 13:01:07,947 test_sheshou_508.py[line:243] INFO   - 172.16.118.85_shca_1_chipid -> 000070800677
+2025-11-26 13:01:07,947 test_sheshou_508.py[line:243] INFO   - 172.16.118.89_shca_1_chipid -> 000070800450
+2025-11-26 13:01:07,947 test_sheshou_508.py[line:243] INFO   - 172.16.118.80_shca_1_chipid -> 000074000334
+2025-11-26 13:01:07,947 test_sheshou_508.py[line:243] INFO   - 172.16.118.76_shca_1_chipid -> 000074000716
+2025-11-26 13:01:07,947 test_sheshou_508.py[line:243] INFO   - 172.16.118.71_shca_1_chipid -> 000074000520
+2025-11-26 13:01:07,947 test_sheshou_508.py[line:243] INFO 2025-11-26 13:01:07 --> get_chip_id --> 读取天龙chip id --> succeed
+2025-11-26 13:01:07,947 test_sheshou_508.py[line:243] INFO 2025-11-26 13:01:07 --> get_sheshou_guid --> 获取射手guid --> start
+2025-11-26 13:01:08,447 test_sheshou_508.py[line:243] INFO 射手guid:
+  - 0xe508e8611a64f6c1
+2025-11-26 13:01:08,447 test_sheshou_508.py[line:243] INFO 2025-11-26 13:01:08 --> get_sheshou_guid --> 获取射手guid --> succeed
+2025-11-26 13:01:08,447 test_sheshou_508.py[line:243] INFO 2025-11-26 13:01:08 --> get_ca_guid --> 获取天龙guid --> start
+2025-11-26 13:01:09,534 test_sheshou_508.py[line:243] INFO 天龙guid:
+2025-11-26 13:01:09,534 test_sheshou_508.py[line:243] INFO   - 172.16.118.81_shca_0_guid -> 0xe508e8611a64fd2f
+2025-11-26 13:01:09,534 test_sheshou_508.py[line:243] INFO   - 172.16.118.73_shca_0_guid -> 0xe508e8611a64f6b7
+2025-11-26 13:01:09,534 test_sheshou_508.py[line:243] INFO   - 172.16.118.82_shca_0_guid -> 0xe508e8611a64fd29
+2025-11-26 13:01:09,534 test_sheshou_508.py[line:243] INFO   - 172.16.118.87_shca_0_guid -> 0xe508e8611a64fd22
+2025-11-26 13:01:09,534 test_sheshou_508.py[line:243] INFO   - 172.16.118.72_shca_0_guid -> 0xe508e8611a64f6c7
+2025-11-26 13:01:09,534 test_sheshou_508.py[line:243] INFO   - 172.16.118.78_shca_0_guid -> 0xe508e8611a64f6b4
+2025-11-26 13:01:09,534 test_sheshou_508.py[line:243] INFO   - 172.16.118.83_shca_0_guid -> 0xe508e8611a64fd21
+2025-11-26 13:01:09,534 test_sheshou_508.py[line:243] INFO   - 172.16.118.77_shca_0_guid -> 0xe508e8611a64f6ba
+2025-11-26 13:01:09,534 test_sheshou_508.py[line:243] INFO   - 172.16.118.74_shca_0_guid -> 0xe508e8611a64f6b9
+2025-11-26 13:01:09,534 test_sheshou_508.py[line:243] INFO   - 172.16.118.86_shca_0_guid -> 0xe508e8611a64fd28
+2025-11-26 13:01:09,534 test_sheshou_508.py[line:243] INFO   - 172.16.118.88_shca_0_guid -> 0xe508e8611a64fd1c
+2025-11-26 13:01:09,534 test_sheshou_508.py[line:243] INFO   - 172.16.118.84_shca_0_guid -> 0xe508e8611a64fd1f
+2025-11-26 13:01:09,534 test_sheshou_508.py[line:243] INFO   - 172.16.118.79_shca_0_guid -> 0xe508e8611a64f6c6
+2025-11-26 13:01:09,534 test_sheshou_508.py[line:243] INFO   - 172.16.118.90_shca_0_guid -> 0xe508e8611a64fd24
+2025-11-26 13:01:09,534 test_sheshou_508.py[line:243] INFO   - 172.16.118.75_shca_0_guid -> 0xe508e8611a64f6bf
+2025-11-26 13:01:09,534 test_sheshou_508.py[line:243] INFO   - 172.16.118.89_shca_0_guid -> 0xe508e8611a64fd27
+2025-11-26 13:01:09,534 test_sheshou_508.py[line:243] INFO   - 172.16.118.85_shca_0_guid -> 0xe508e8611a64fd2e
+2025-11-26 13:01:09,534 test_sheshou_508.py[line:243] INFO   - 172.16.118.80_shca_0_guid -> 0xe508e8611a64f6c0
+2025-11-26 13:01:09,534 test_sheshou_508.py[line:243] INFO   - 172.16.118.76_shca_0_guid -> 0xe508e8611a64f6be
+2025-11-26 13:01:09,535 test_sheshou_508.py[line:243] INFO   - 172.16.118.71_shca_0_guid -> 0xe508e8611a64f6c1
+2025-11-26 13:01:09,535 test_sheshou_508.py[line:243] INFO   - 172.16.118.82_shca_1_guid -> 0xe508e8611a64fd2d
+2025-11-26 13:01:09,535 test_sheshou_508.py[line:243] INFO   - 172.16.118.73_shca_1_guid -> 0xe508e8611a64f6bb
+2025-11-26 13:01:09,535 test_sheshou_508.py[line:243] INFO   - 172.16.118.72_shca_1_guid -> 0xe508e8611a64f6c3
+2025-11-26 13:01:09,535 test_sheshou_508.py[line:243] INFO   - 172.16.118.81_shca_1_guid -> 0xe508e8611a64fd2b
+2025-11-26 13:01:09,535 test_sheshou_508.py[line:243] INFO   - 172.16.118.87_shca_1_guid -> 0xe508e8611a64fd20
+2025-11-26 13:01:09,535 test_sheshou_508.py[line:243] INFO   - 172.16.118.78_shca_1_guid -> 0xe508e8611a64f6b6
+2025-11-26 13:01:09,535 test_sheshou_508.py[line:243] INFO   - 172.16.118.77_shca_1_guid -> 0xe508e8611a64f6b8
+2025-11-26 13:01:09,535 test_sheshou_508.py[line:243] INFO   - 172.16.118.83_shca_1_guid -> 0xe508e8611a64fd23
+2025-11-26 13:01:09,535 test_sheshou_508.py[line:243] INFO   - 172.16.118.86_shca_1_guid -> 0xe508e8611a64fd2a
+2025-11-26 13:01:09,535 test_sheshou_508.py[line:243] INFO   - 172.16.118.74_shca_1_guid -> 0xe508e8611a64f6b5
+2025-11-26 13:01:09,535 test_sheshou_508.py[line:243] INFO   - 172.16.118.88_shca_1_guid -> 0xe508e8611a64fd1e
+2025-11-26 13:01:09,535 test_sheshou_508.py[line:243] INFO   - 172.16.118.79_shca_1_guid -> 0xe508e8611a64f6c4
+2025-11-26 13:01:09,535 test_sheshou_508.py[line:243] INFO   - 172.16.118.84_shca_1_guid -> 0xe508e8611a64fd1d
+2025-11-26 13:01:09,535 test_sheshou_508.py[line:243] INFO   - 172.16.118.90_shca_1_guid -> 0xe508e8611a64fd25
+2025-11-26 13:01:09,535 test_sheshou_508.py[line:243] INFO   - 172.16.118.75_shca_1_guid -> 0xe508e8611a64f6bc
+2025-11-26 13:01:09,535 test_sheshou_508.py[line:243] INFO   - 172.16.118.89_shca_1_guid -> 0xe508e8611a64fd26
+2025-11-26 13:01:09,535 test_sheshou_508.py[line:243] INFO   - 172.16.118.85_shca_1_guid -> 0xe508e8611a64fd2c
+2025-11-26 13:01:09,535 test_sheshou_508.py[line:243] INFO   - 172.16.118.71_shca_1_guid -> 0xe508e8611a64f6c5
+2025-11-26 13:01:09,535 test_sheshou_508.py[line:243] INFO   - 172.16.118.80_shca_1_guid -> 0xe508e8611a64f6c2
+2025-11-26 13:01:09,535 test_sheshou_508.py[line:243] INFO   - 172.16.118.76_shca_1_guid -> 0xe508e8611a64f6bd
+2025-11-26 13:01:09,535 test_sheshou_508.py[line:243] INFO 2025-11-26 13:01:09 --> get_ca_guid --> 获取天龙guid --> succeed
+2025-11-26 13:01:09,535 test_sheshou_508.py[line:243] INFO 直通模块信息收集 OK
+2025-11-26 13:01:09,535 test_sheshou_508.py[line:243] INFO 正常退出, code: 0
+2025-11-26 13:01:51,156 test_sheshou_508.py[line:2115] INFO =========> stage: 4 <=========
+SN: 6102216807828647
+BMC ip: 172.17.118.214
+host ip: 172.16.118.71,172.16.118.72,172.16.118.73,172.16.118.74,172.16.118.75,172.16.118.76,172.16.118.77,172.16.118.78,172.16.118.79,172.16.118.80,172.16.118.81,172.16.118.82,172.16.118.83,172.16.118.84,172.16.118.85,172.16.118.86,172.16.118.87,172.16.118.88,172.16.118.89,172.16.118.90
+2025-11-26 13:01:51,156 test_sheshou_508.py[line:243] INFO 使用天龙：
+  - shca_0 numa1
+  - shca_1 numa4
+2025-11-26 13:01:51,156 test_sheshou_508.py[line:1024] INFO 直通模块信息检查 check
+2025-11-26 13:01:51,156 test_sheshou_508.py[line:243] INFO 2025-11-26 13:01:51 --> kill_opensm --> kill opensm --> start
+2025-11-26 13:01:51,221 test_sheshou_508.py[line:243] INFO 2025-11-26 13:01:51 --> kill_opensm --> kill opensm --> succeed
+2025-11-26 13:01:51,221 test_sheshou_508.py[line:243] INFO 2025-11-26 13:01:51 --> start_opensm --> 启动opensm --> start
+2025-11-26 13:02:12,525 test_sheshou_508.py[line:243] INFO 2025-11-26 13:02:12 --> start_opensm --> 启动opensm --> succeed
+2025-11-26 13:02:12,525 test_sheshou_508.py[line:243] INFO 2025-11-26 13:02:12 --> check_shca_num --> 获取节点天龙个数 --> start
+2025-11-26 13:02:13,112 test_sheshou_508.py[line:243] INFO 节点天龙个数:
+2025-11-26 13:02:13,112 test_sheshou_508.py[line:243] INFO   - 172.16.118.83_shca_num -> 2
+2025-11-26 13:02:13,112 test_sheshou_508.py[line:243] INFO   - 172.16.118.78_shca_num -> 2
+2025-11-26 13:02:13,112 test_sheshou_508.py[line:243] INFO   - 172.16.118.74_shca_num -> 2
+2025-11-26 13:02:13,112 test_sheshou_508.py[line:243] INFO   - 172.16.118.82_shca_num -> 2
+2025-11-26 13:02:13,112 test_sheshou_508.py[line:243] INFO   - 172.16.118.73_shca_num -> 2
+2025-11-26 13:02:13,112 test_sheshou_508.py[line:243] INFO   - 172.16.118.88_shca_num -> 2
+2025-11-26 13:02:13,112 test_sheshou_508.py[line:243] INFO   - 172.16.118.84_shca_num -> 2
+2025-11-26 13:02:13,112 test_sheshou_508.py[line:243] INFO   - 172.16.118.87_shca_num -> 2
+2025-11-26 13:02:13,112 test_sheshou_508.py[line:243] INFO   - 172.16.118.79_shca_num -> 2
+2025-11-26 13:02:13,112 test_sheshou_508.py[line:243] INFO   - 172.16.118.80_shca_num -> 2
+2025-11-26 13:02:13,112 test_sheshou_508.py[line:243] INFO   - 172.16.118.85_shca_num -> 2
+2025-11-26 13:02:13,112 test_sheshou_508.py[line:243] INFO   - 172.16.118.89_shca_num -> 2
+2025-11-26 13:02:13,112 test_sheshou_508.py[line:243] INFO   - 172.16.118.75_shca_num -> 2
+2025-11-26 13:02:13,112 test_sheshou_508.py[line:243] INFO   - 172.16.118.90_shca_num -> 2
+2025-11-26 13:02:13,112 test_sheshou_508.py[line:243] INFO   - 172.16.118.71_shca_num -> 2
+2025-11-26 13:02:13,112 test_sheshou_508.py[line:243] INFO   - 172.16.118.81_shca_num -> 2
+2025-11-26 13:02:13,112 test_sheshou_508.py[line:243] INFO   - 172.16.118.77_shca_num -> 2
+2025-11-26 13:02:13,112 test_sheshou_508.py[line:243] INFO   - 172.16.118.76_shca_num -> 2
+2025-11-26 13:02:13,112 test_sheshou_508.py[line:243] INFO   - 172.16.118.86_shca_num -> 2
+2025-11-26 13:02:13,112 test_sheshou_508.py[line:243] INFO   - 172.16.118.72_shca_num -> 2
+2025-11-26 13:02:13,112 test_sheshou_508.py[line:243] INFO 2025-11-26 13:02:13 --> check_shca_num --> 获取节点天龙个数 --> succeed
+2025-11-26 13:02:13,113 test_sheshou_508.py[line:243] INFO 2025-11-26 13:02:13 --> check_pcie_speed_width --> 检查PCIe键连带宽和速率 --> start
+2025-11-26 13:02:13,722 test_sheshou_508.py[line:243] INFO PCIE带宽、速率:
+2025-11-26 13:02:13,722 test_sheshou_508.py[line:243] INFO   - 172.16.118.81_pcie -> Speed 32GT/s (ok), Width x16 (ok)
+2025-11-26 13:02:13,722 test_sheshou_508.py[line:243] INFO   - 172.16.118.90_pcie -> Speed 32GT/s (ok), Width x16 (ok)
+2025-11-26 13:02:13,722 test_sheshou_508.py[line:243] INFO   - 172.16.118.82_pcie -> Speed 32GT/s (ok), Width x16 (ok)
+2025-11-26 13:02:13,722 test_sheshou_508.py[line:243] INFO   - 172.16.118.81_pcie -> Speed 32GT/s (ok), Width x16 (ok)
+2025-11-26 13:02:13,722 test_sheshou_508.py[line:243] INFO   - 172.16.118.90_pcie -> Speed 32GT/s (ok), Width x16 (ok)
+2025-11-26 13:02:13,722 test_sheshou_508.py[line:243] INFO   - 172.16.118.72_pcie -> Speed 32GT/s (ok), Width x16 (ok)
+2025-11-26 13:02:13,722 test_sheshou_508.py[line:243] INFO   - 172.16.118.73_pcie -> Speed 32GT/s (ok), Width x16 (ok)
+2025-11-26 13:02:13,722 test_sheshou_508.py[line:243] INFO   - 172.16.118.82_pcie -> Speed 32GT/s (ok), Width x16 (ok)
+2025-11-26 13:02:13,722 test_sheshou_508.py[line:243] INFO   - 172.16.118.87_pcie -> Speed 32GT/s (ok), Width x16 (ok)
+2025-11-26 13:02:13,722 test_sheshou_508.py[line:243] INFO   - 172.16.118.86_pcie -> Speed 32GT/s (ok), Width x16 (ok)
+2025-11-26 13:02:13,722 test_sheshou_508.py[line:243] INFO   - 172.16.118.83_pcie -> Speed 32GT/s (ok), Width x16 (ok)
+2025-11-26 13:02:13,722 test_sheshou_508.py[line:243] INFO   - 172.16.118.77_pcie -> Speed 32GT/s (ok), Width x16 (ok)
+2025-11-26 13:02:13,722 test_sheshou_508.py[line:243] INFO   - 172.16.118.78_pcie -> Speed 32GT/s (ok), Width x16 (ok)
+2025-11-26 13:02:13,722 test_sheshou_508.py[line:243] INFO   - 172.16.118.74_pcie -> Speed 32GT/s (ok), Width x16 (ok)
+2025-11-26 13:02:13,722 test_sheshou_508.py[line:243] INFO   - 172.16.118.72_pcie -> Speed 32GT/s (ok), Width x16 (ok)
+2025-11-26 13:02:13,723 test_sheshou_508.py[line:243] INFO   - 172.16.118.73_pcie -> Speed 32GT/s (ok), Width x16 (ok)
+2025-11-26 13:02:13,723 test_sheshou_508.py[line:243] INFO   - 172.16.118.88_pcie -> Speed 32GT/s (ok), Width x16 (ok)
+2025-11-26 13:02:13,723 test_sheshou_508.py[line:243] INFO   - 172.16.118.84_pcie -> Speed 32GT/s (ok), Width x16 (ok)
+2025-11-26 13:02:13,723 test_sheshou_508.py[line:243] INFO   - 172.16.118.79_pcie -> Speed 32GT/s (ok), Width x16 (ok)
+2025-11-26 13:02:13,723 test_sheshou_508.py[line:243] INFO   - 172.16.118.87_pcie -> Speed 32GT/s (ok), Width x16 (ok)
+2025-11-26 13:02:13,723 test_sheshou_508.py[line:243] INFO   - 172.16.118.86_pcie -> Speed 32GT/s (ok), Width x16 (ok)
+2025-11-26 13:02:13,723 test_sheshou_508.py[line:243] INFO   - 172.16.118.83_pcie -> Speed 32GT/s (ok), Width x16 (ok)
+2025-11-26 13:02:13,723 test_sheshou_508.py[line:243] INFO   - 172.16.118.77_pcie -> Speed 32GT/s (ok), Width x16 (ok)
+2025-11-26 13:02:13,723 test_sheshou_508.py[line:243] INFO   - 172.16.118.78_pcie -> Speed 32GT/s (ok), Width x16 (ok)
+2025-11-26 13:02:13,723 test_sheshou_508.py[line:243] INFO   - 172.16.118.80_pcie -> Speed 32GT/s (ok), Width x16 (ok)
+2025-11-26 13:02:13,723 test_sheshou_508.py[line:243] INFO   - 172.16.118.74_pcie -> Speed 32GT/s (ok), Width x16 (ok)
+2025-11-26 13:02:13,723 test_sheshou_508.py[line:243] INFO   - 172.16.118.89_pcie -> Speed 32GT/s (ok), Width x16 (ok)
+2025-11-26 13:02:13,723 test_sheshou_508.py[line:243] INFO   - 172.16.118.85_pcie -> Speed 32GT/s (ok), Width x16 (ok)
+2025-11-26 13:02:13,723 test_sheshou_508.py[line:243] INFO   - 172.16.118.75_pcie -> Speed 32GT/s (ok), Width x16 (ok)
+2025-11-26 13:02:13,723 test_sheshou_508.py[line:243] INFO   - 172.16.118.71_pcie -> Speed 32GT/s (ok), Width x16 (ok)
+2025-11-26 13:02:13,723 test_sheshou_508.py[line:243] INFO   - 172.16.118.88_pcie -> Speed 32GT/s (ok), Width x16 (ok)
+2025-11-26 13:02:13,723 test_sheshou_508.py[line:243] INFO   - 172.16.118.84_pcie -> Speed 32GT/s (ok), Width x16 (ok)
+2025-11-26 13:02:13,723 test_sheshou_508.py[line:243] INFO   - 172.16.118.79_pcie -> Speed 32GT/s (ok), Width x16 (ok)
+2025-11-26 13:02:13,723 test_sheshou_508.py[line:243] INFO   - 172.16.118.76_pcie -> Speed 32GT/s (ok), Width x16 (ok)
+2025-11-26 13:02:13,723 test_sheshou_508.py[line:243] INFO   - 172.16.118.80_pcie -> Speed 32GT/s (ok), Width x16 (ok)
+2025-11-26 13:02:13,723 test_sheshou_508.py[line:243] INFO   - 172.16.118.89_pcie -> Speed 32GT/s (ok), Width x16 (ok)
+2025-11-26 13:02:13,723 test_sheshou_508.py[line:243] INFO   - 172.16.118.85_pcie -> Speed 32GT/s (ok), Width x16 (ok)
+2025-11-26 13:02:13,723 test_sheshou_508.py[line:243] INFO   - 172.16.118.75_pcie -> Speed 32GT/s (ok), Width x16 (ok)
+2025-11-26 13:02:13,723 test_sheshou_508.py[line:243] INFO   - 172.16.118.71_pcie -> Speed 32GT/s (ok), Width x16 (ok)
+2025-11-26 13:02:13,723 test_sheshou_508.py[line:243] INFO   - 172.16.118.76_pcie -> Speed 32GT/s (ok), Width x16 (ok)
+2025-11-26 13:02:13,723 test_sheshou_508.py[line:243] INFO 2025-11-26 13:02:13 --> check_pcie_speed_width --> 检查PCIe键连带宽和速率 --> succeed
+2025-11-26 13:02:13,723 test_sheshou_508.py[line:243] INFO 2025-11-26 13:02:13 --> check_bus_ids --> 检查busid一致性 --> start
+2025-11-26 13:02:14,305 test_sheshou_508.py[line:243] INFO PCIE天龙bus_ids:
+2025-11-26 13:02:14,305 test_sheshou_508.py[line:243] INFO   - 172.16.118.77_pcie_busid -> 73:00.0 86:00.0
+2025-11-26 13:02:14,305 test_sheshou_508.py[line:243] INFO   - 172.16.118.81_pcie_busid -> 73:00.0 86:00.0
+2025-11-26 13:02:14,305 test_sheshou_508.py[line:243] INFO   - 172.16.118.73_pcie_busid -> 73:00.0 86:00.0
+2025-11-26 13:02:14,305 test_sheshou_508.py[line:243] INFO   - 172.16.118.82_pcie_busid -> 73:00.0 86:00.0
+2025-11-26 13:02:14,305 test_sheshou_508.py[line:243] INFO   - 172.16.118.78_pcie_busid -> 73:00.0 86:00.0
+2025-11-26 13:02:14,305 test_sheshou_508.py[line:243] INFO   - 172.16.118.87_pcie_busid -> 73:00.0 86:00.0
+2025-11-26 13:02:14,305 test_sheshou_508.py[line:243] INFO   - 172.16.118.83_pcie_busid -> 73:00.0 86:00.0
+2025-11-26 13:02:14,305 test_sheshou_508.py[line:243] INFO   - 172.16.118.74_pcie_busid -> 73:00.0 86:00.0
+2025-11-26 13:02:14,305 test_sheshou_508.py[line:243] INFO   - 172.16.118.72_pcie_busid -> 73:00.0 86:00.0
+2025-11-26 13:02:14,305 test_sheshou_508.py[line:243] INFO   - 172.16.118.88_pcie_busid -> 73:00.0 86:00.0
+2025-11-26 13:02:14,305 test_sheshou_508.py[line:243] INFO   - 172.16.118.86_pcie_busid -> 73:00.0 86:00.0
+2025-11-26 13:02:14,305 test_sheshou_508.py[line:243] INFO   - 172.16.118.84_pcie_busid -> 73:00.0 86:00.0
+2025-11-26 13:02:14,305 test_sheshou_508.py[line:243] INFO   - 172.16.118.79_pcie_busid -> 73:00.0 86:00.0
+2025-11-26 13:02:14,305 test_sheshou_508.py[line:243] INFO   - 172.16.118.90_pcie_busid -> 73:00.0 86:00.0
+2025-11-26 13:02:14,305 test_sheshou_508.py[line:243] INFO   - 172.16.118.80_pcie_busid -> 73:00.0 86:00.0
+2025-11-26 13:02:14,305 test_sheshou_508.py[line:243] INFO   - 172.16.118.85_pcie_busid -> 73:00.0 86:00.0
+2025-11-26 13:02:14,305 test_sheshou_508.py[line:243] INFO   - 172.16.118.89_pcie_busid -> 73:00.0 86:00.0
+2025-11-26 13:02:14,305 test_sheshou_508.py[line:243] INFO   - 172.16.118.75_pcie_busid -> 73:00.0 86:00.0
+2025-11-26 13:02:14,305 test_sheshou_508.py[line:243] INFO   - 172.16.118.71_pcie_busid -> 73:00.0 86:00.0
+2025-11-26 13:02:14,305 test_sheshou_508.py[line:243] INFO   - 172.16.118.76_pcie_busid -> 73:00.0 86:00.0
+2025-11-26 13:02:14,305 test_sheshou_508.py[line:243] INFO 2025-11-26 13:02:14 --> check_bus_ids --> 检查busid一致性 --> succeed
+2025-11-26 13:02:14,306 test_sheshou_508.py[line:243] INFO 2025-11-26 13:02:14 --> check_ca_type --> 检查天龙类型 --> start
+2025-11-26 13:02:14,855 test_sheshou_508.py[line:243] INFO 天龙type检查:
+2025-11-26 13:02:14,855 test_sheshou_508.py[line:243] INFO   - 172.16.118.77_SHCA_type_num 2
+2025-11-26 13:02:14,855 test_sheshou_508.py[line:243] INFO   - 172.16.118.73_SHCA_type_num 2
+2025-11-26 13:02:14,855 test_sheshou_508.py[line:243] INFO   - 172.16.118.81_SHCA_type_num 2
+2025-11-26 13:02:14,855 test_sheshou_508.py[line:243] INFO   - 172.16.118.82_SHCA_type_num 2
+2025-11-26 13:02:14,855 test_sheshou_508.py[line:243] INFO   - 172.16.118.78_SHCA_type_num 2
+2025-11-26 13:02:14,855 test_sheshou_508.py[line:243] INFO   - 172.16.118.72_SHCA_type_num 2
+2025-11-26 13:02:14,855 test_sheshou_508.py[line:243] INFO   - 172.16.118.87_SHCA_type_num 2
+2025-11-26 13:02:14,855 test_sheshou_508.py[line:243] INFO   - 172.16.118.83_SHCA_type_num 2
+2025-11-26 13:02:14,855 test_sheshou_508.py[line:243] INFO   - 172.16.118.74_SHCA_type_num 2
+2025-11-26 13:02:14,855 test_sheshou_508.py[line:243] INFO   - 172.16.118.86_SHCA_type_num 2
+2025-11-26 13:02:14,856 test_sheshou_508.py[line:243] INFO   - 172.16.118.88_SHCA_type_num 2
+2025-11-26 13:02:14,856 test_sheshou_508.py[line:243] INFO   - 172.16.118.84_SHCA_type_num 2
+2025-11-26 13:02:14,856 test_sheshou_508.py[line:243] INFO   - 172.16.118.79_SHCA_type_num 2
+2025-11-26 13:02:14,856 test_sheshou_508.py[line:243] INFO   - 172.16.118.80_SHCA_type_num 2
+2025-11-26 13:02:14,856 test_sheshou_508.py[line:243] INFO   - 172.16.118.75_SHCA_type_num 2
+2025-11-26 13:02:14,856 test_sheshou_508.py[line:243] INFO   - 172.16.118.89_SHCA_type_num 2
+2025-11-26 13:02:14,856 test_sheshou_508.py[line:243] INFO   - 172.16.118.71_SHCA_type_num 2
+2025-11-26 13:02:14,856 test_sheshou_508.py[line:243] INFO   - 172.16.118.90_SHCA_type_num 2
+2025-11-26 13:02:14,856 test_sheshou_508.py[line:243] INFO   - 172.16.118.76_SHCA_type_num 2
+2025-11-26 13:02:14,856 test_sheshou_508.py[line:243] INFO   - 172.16.118.85_SHCA_type_num 2
+2025-11-26 13:02:14,856 test_sheshou_508.py[line:243] INFO 2025-11-26 13:02:14 --> check_ca_type --> 检查天龙类型 --> succeed
+2025-11-26 13:02:14,856 test_sheshou_508.py[line:243] INFO 2025-11-26 13:02:14 --> check_ca_status --> 检查天龙端口状态 --> start
+2025-11-26 13:02:15,403 test_sheshou_508.py[line:243] INFO 天龙active检查:
+2025-11-26 13:02:15,403 test_sheshou_508.py[line:243] INFO   - 172.16.118.77_ca_active_num -> 2
+2025-11-26 13:02:15,403 test_sheshou_508.py[line:243] INFO   - 172.16.118.81_ca_active_num -> 2
+2025-11-26 13:02:15,403 test_sheshou_508.py[line:243] INFO   - 172.16.118.82_ca_active_num -> 2
+2025-11-26 13:02:15,403 test_sheshou_508.py[line:243] INFO   - 172.16.118.73_ca_active_num -> 2
+2025-11-26 13:02:15,403 test_sheshou_508.py[line:243] INFO   - 172.16.118.72_ca_active_num -> 2
+2025-11-26 13:02:15,403 test_sheshou_508.py[line:243] INFO   - 172.16.118.87_ca_active_num -> 2
+2025-11-26 13:02:15,403 test_sheshou_508.py[line:243] INFO   - 172.16.118.78_ca_active_num -> 2
+2025-11-26 13:02:15,404 test_sheshou_508.py[line:243] INFO   - 172.16.118.83_ca_active_num -> 2
+2025-11-26 13:02:15,404 test_sheshou_508.py[line:243] INFO   - 172.16.118.74_ca_active_num -> 2
+2025-11-26 13:02:15,404 test_sheshou_508.py[line:243] INFO   - 172.16.118.86_ca_active_num -> 2
+2025-11-26 13:02:15,404 test_sheshou_508.py[line:243] INFO   - 172.16.118.88_ca_active_num -> 2
+2025-11-26 13:02:15,404 test_sheshou_508.py[line:243] INFO   - 172.16.118.84_ca_active_num -> 2
+2025-11-26 13:02:15,404 test_sheshou_508.py[line:243] INFO   - 172.16.118.79_ca_active_num -> 2
+2025-11-26 13:02:15,404 test_sheshou_508.py[line:243] INFO   - 172.16.118.90_ca_active_num -> 2
+2025-11-26 13:02:15,404 test_sheshou_508.py[line:243] INFO   - 172.16.118.80_ca_active_num -> 2
+2025-11-26 13:02:15,404 test_sheshou_508.py[line:243] INFO   - 172.16.118.75_ca_active_num -> 2
+2025-11-26 13:02:15,404 test_sheshou_508.py[line:243] INFO   - 172.16.118.89_ca_active_num -> 2
+2025-11-26 13:02:15,404 test_sheshou_508.py[line:243] INFO   - 172.16.118.71_ca_active_num -> 2
+2025-11-26 13:02:15,404 test_sheshou_508.py[line:243] INFO   - 172.16.118.85_ca_active_num -> 2
+2025-11-26 13:02:15,404 test_sheshou_508.py[line:243] INFO   - 172.16.118.76_ca_active_num -> 2
+2025-11-26 13:02:15,404 test_sheshou_508.py[line:243] INFO 2025-11-26 13:02:15 --> check_ca_status --> 检查天龙端口状态 --> succeed
+2025-11-26 13:02:15,404 test_sheshou_508.py[line:243] INFO 2025-11-26 13:02:15 --> check_ca_rate --> 检查天龙速率 --> start
+2025-11-26 13:02:15,951 test_sheshou_508.py[line:243] INFO 天龙rate检查:
+2025-11-26 13:02:15,951 test_sheshou_508.py[line:243] INFO   - 172.16.118.77_ca_rate_400_num -> 2
+2025-11-26 13:02:15,951 test_sheshou_508.py[line:243] INFO   - 172.16.118.82_ca_rate_400_num -> 2
+2025-11-26 13:02:15,951 test_sheshou_508.py[line:243] INFO   - 172.16.118.81_ca_rate_400_num -> 2
+2025-11-26 13:02:15,951 test_sheshou_508.py[line:243] INFO   - 172.16.118.90_ca_rate_400_num -> 2
+2025-11-26 13:02:15,951 test_sheshou_508.py[line:243] INFO   - 172.16.118.73_ca_rate_400_num -> 2
+2025-11-26 13:02:15,951 test_sheshou_508.py[line:243] INFO   - 172.16.118.72_ca_rate_400_num -> 2
+2025-11-26 13:02:15,951 test_sheshou_508.py[line:243] INFO   - 172.16.118.87_ca_rate_400_num -> 2
+2025-11-26 13:02:15,951 test_sheshou_508.py[line:243] INFO   - 172.16.118.86_ca_rate_400_num -> 2
+2025-11-26 13:02:15,951 test_sheshou_508.py[line:243] INFO   - 172.16.118.83_ca_rate_400_num -> 2
+2025-11-26 13:02:15,951 test_sheshou_508.py[line:243] INFO   - 172.16.118.78_ca_rate_400_num -> 2
+2025-11-26 13:02:15,951 test_sheshou_508.py[line:243] INFO   - 172.16.118.74_ca_rate_400_num -> 2
+2025-11-26 13:02:15,951 test_sheshou_508.py[line:243] INFO   - 172.16.118.88_ca_rate_400_num -> 2
+2025-11-26 13:02:15,952 test_sheshou_508.py[line:243] INFO   - 172.16.118.79_ca_rate_400_num -> 2
+2025-11-26 13:02:15,952 test_sheshou_508.py[line:243] INFO   - 172.16.118.84_ca_rate_400_num -> 2
+2025-11-26 13:02:15,952 test_sheshou_508.py[line:243] INFO   - 172.16.118.80_ca_rate_400_num -> 2
+2025-11-26 13:02:15,952 test_sheshou_508.py[line:243] INFO   - 172.16.118.75_ca_rate_400_num -> 2
+2025-11-26 13:02:15,952 test_sheshou_508.py[line:243] INFO   - 172.16.118.89_ca_rate_400_num -> 2
+2025-11-26 13:02:15,952 test_sheshou_508.py[line:243] INFO   - 172.16.118.85_ca_rate_400_num -> 2
+2025-11-26 13:02:15,952 test_sheshou_508.py[line:243] INFO   - 172.16.118.71_ca_rate_400_num -> 1
+2025-11-26 13:02:15,952 test_sheshou_508.py[line:209] ERROR CaRateError, check ca rate, 172.16.118.71 ca rate_400 num: 期望->2，实际->1, failed
+2025-11-26 13:02:15,952 test_sheshou_508.py[line:243] INFO   - 172.16.118.76_ca_rate_400_num -> 2
+2025-11-26 13:02:15,952 test_sheshou_508.py[line:243] INFO 2025-11-26 13:02:15 --> check_ca_rate --> 检查天龙速率 --> failed
+2025-11-26 13:02:15,952 test_sheshou_508.py[line:243] INFO 异常退出, code: 1012
